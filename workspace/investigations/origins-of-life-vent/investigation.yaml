@@ -452,6 +452,41 @@ scientific_argument:
   - The stages currently run as separate composites with hand-carried parameters and a division
     counter rather than one persistent world whose bigraph restructures, so "a boundary forms" and
     "an individual divides" are scalar readouts, not changes in the composition itself.
+  claims:
+  - claim: Alkaline hydrothermal vents sustain a natural proton gradient across thin inorganic 
+      (Fe/Ni-sulfide) walls — a geologically free energy source a nascent cell could tap before 
+      evolving its own membrane and pumps.
+    cites: [russell1997emergence, martin2007origin, lane2012origin, sojo2016origin]
+  - claim: Serpentinization of olivine delivers a sustained supply of H2, the reducing power that 
+      drives prebiotic chemistry at the vent.
+    cites: [kelley2005serpentinite, proskurowski2008abiogenic, schwander2023serpentinization]
+  - claim: That H2 reduces CO2 to organic carbon on native-metal and mineral catalysts without 
+      enzymes, reproducing the acetyl-CoA–like chemistry thought ancestral to life.
+    cites: [preiner2020hydrogen, varma2018native, huber1997activated, martin2008hydrothermal]
+  - claim: Nonenzymatic reaction networks (reductive-TCA fragments) can persist and self-amplify under
+      continuous vent flow, a precursor to metabolism.
+    cites: [muchowska2019synthesis, muchowska2017metals]
+  - claim: Thermal gradients in vent pores concentrate molecules by thermophoresis — a route to 
+      localized, individual-like accumulations against dilution.
+    cites: [baaske2007extreme, mast2010thermal]
+  - claim: Fatty-acid vesicles can assemble and persist under vent-like temperature and pH, giving the
+      chemistry a compartment.
+    cites: [jordan2019promotion]
+  - claim: The classical favorable picture is contested — in-situ pH, sulfide availability and vent 
+      longevity may be far less favorable than classical models assume, so each step is run against 
+      that challenge.
+    cites: [tutolo2026rethinking, jackson2016natural, weiss2016physiology]
+  competing_frameworks:
+  - name: Classical alkaline-vent (Russell/Martin/Lane/Sojo)
+    relation: primary-lens
+  - name: 2026 unfavorable reassessment (Tutolo; Jackson)
+    relation: challenger
+  - name: Shallow-vent (Barge & Price)
+    relation: alternative-environment
+  - name: Terrestrial geothermal (Mulkidjanian)
+    relation: alternative-environment
+  - name: Cyanosulfidic/photochemical (Sutherland)
+    relation: alternative-environment
 biological_story: |
   Cells did not switch on in a single spark. This campaign reads their origin as an ordered
   chain of nonequilibrium transitions at an alkaline hydrothermal vent, and it treats each
@@ -739,41 +774,6 @@ guidelines:
 # The origin-of-cells thesis, broken into the claims the campaign tests — each
 # tied to the literature it rests on (bibkeys resolve against references/papers.bib).
 # The report renders these as cited bullets so every top-level claim traces to a source.
-key_claims:
-- claim: Alkaline hydrothermal vents sustain a natural proton gradient across thin inorganic 
-    (Fe/Ni-sulfide) walls — a geologically free energy source a nascent cell could tap before 
-    evolving its own membrane and pumps.
-  cites: [russell1997emergence, martin2007origin, lane2012origin, sojo2016origin]
-- claim: Serpentinization of olivine delivers a sustained supply of H2, the reducing power that 
-    drives prebiotic chemistry at the vent.
-  cites: [kelley2005serpentinite, proskurowski2008abiogenic, schwander2023serpentinization]
-- claim: That H2 reduces CO2 to organic carbon on native-metal and mineral catalysts without 
-    enzymes, reproducing the acetyl-CoA–like chemistry thought ancestral to life.
-  cites: [preiner2020hydrogen, varma2018native, huber1997activated, martin2008hydrothermal]
-- claim: Nonenzymatic reaction networks (reductive-TCA fragments) can persist and self-amplify under
-    continuous vent flow, a precursor to metabolism.
-  cites: [muchowska2019synthesis, muchowska2017metals]
-- claim: Thermal gradients in vent pores concentrate molecules by thermophoresis — a route to 
-    localized, individual-like accumulations against dilution.
-  cites: [baaske2007extreme, mast2010thermal]
-- claim: Fatty-acid vesicles can assemble and persist under vent-like temperature and pH, giving the
-    chemistry a compartment.
-  cites: [jordan2019promotion]
-- claim: The classical favorable picture is contested — in-situ pH, sulfide availability and vent 
-    longevity may be far less favorable than classical models assume, so each step is run against 
-    that challenge.
-  cites: [tutolo2026rethinking, jackson2016natural, weiss2016physiology]
-competing_frameworks:
-- name: Classical alkaline-vent (Russell/Martin/Lane/Sojo)
-  relation: primary-lens
-- name: 2026 unfavorable reassessment (Tutolo; Jackson)
-  relation: challenger
-- name: Shallow-vent (Barge & Price)
-  relation: alternative-environment
-- name: Terrestrial geothermal (Mulkidjanian)
-  relation: alternative-environment
-- name: Cyanosulfidic/photochemical (Sutherland)
-  relation: alternative-environment
 inputs:
   datasets: []
   references:
