@@ -58,7 +58,6 @@ executive:
   objective: Which combinations of already-evolved cellular capabilities can make a new cellular individual, and what must change for a metabolic association to become a structurally viable, physiologically integrated, heritable cell? Which barriers to that transition are necessary, which contingent, and which bypassable, and what novel collective functions emerge when they are crossed? Do not assume eukaryogenesis required phagocytosis, wall loss, or any universal order of events.
   central_gap: The M-track demonstrates that metabolic exchange can select for proximity, that enclosure is mechanically reachable, and that partners can be transmitted, in a reduced regime. It does not model the cell envelope as a mechanical object (wall rigidity, membrane tension, osmotic balance, cortex stabilization), does not represent the gene-integration arc (symbiont gene loss, host transfer, protein targeting and import, host regulatory control), and does not treat stable ectosymbiosis or a permanent non-organelle endosymbiont as serious alternative endpoints. A chain of feasibility results is not evidence that one physically consistent system crosses the structural and integration barriers.
   mandate: Find at least one feasible structural-and-integration pathway AND at least one decisive failure regime or stable alternative endpoint. Compare competing structural routes and competing innovation orderings under shared initial conditions, mass and energy conservation, explicit osmotic and mechanical constraints, and preregistered decision rules. Keep organelle-grade integration a hypothesis to be tested, not an assumed outcome.
-competing_frameworks: 'The campaign tests five hypothesis families head to head rather than assuming one history, each authored so the cycle can hold them in tension: H1 Syntrophy-first — metabolic complementarity selects for proximity before enclosure (discriminator: selection for adhesion / encounter persistence under diffusion-limited exchange; cf. Imachi 2020 entangle-engulf-endogenize). H2 Host-complexity-first — protrusions and compartmental machinery partially precede symbiosis (discriminator: enclosure accessibility as a function of pre-existing host morphology; cf. Baum & Baum 2014 inside-out topology). H3 Respiratory-capable host — the host already possesses substantial energy metabolism (discriminator: marginal ATP / fitness advantage of internalization across O2 and redox regimes). H4 Community / sequential association — multiple partners or earlier ecological guilds precede stable integration (discriminator: two-species vs multispecies histories, including partner replacement). H5 Stable ectosymbiosis — intimate contact remains favored without internalization (discriminator: persistent surface association beats enclosure over part of parameter space, the explicit null to organellogenesis).'
 transition_barriers:
   - gate: G0
     barrier: Reconstruct
@@ -831,6 +830,30 @@ scientific_argument:
     - All models are reduced coupled models measuring the discriminating observable directly; each records an explicit inferential scope.
     - 'Named deferrals (not yet modelled): spatial membrane PDE / full enclosure geometry, ATP/energy accounting, genome-scale metabolic stoichiometry, 3-D geometry.'
     - 'Verdicts are provisional: discrimination is demonstrated in the reduced models'' regimes, not calibrated to a specific organism pair.'
+  competing_frameworks:
+    - name: Syntrophy-first
+      relation: >-
+        Metabolic complementarity selects for proximity before enclosure.
+        Discriminator: selection for adhesion / encounter persistence under
+        diffusion-limited exchange (cf. Imachi 2020, entangle–engulf–endogenize).
+    - name: Host-complexity-first
+      relation: >-
+        Protrusions and compartmental machinery partially precede symbiosis.
+        Discriminator: enclosure accessibility as a function of pre-existing
+        host morphology (cf. Baum & Baum 2014, inside-out topology).
+    - name: Respiratory-capable host
+      relation: >-
+        The host already possesses substantial energy metabolism. Discriminator:
+        marginal ATP / fitness advantage of internalization across O₂ and redox regimes.
+    - name: Community / sequential association
+      relation: >-
+        Multiple partners or earlier ecological guilds precede stable integration.
+        Discriminator: two-species vs multispecies histories, incl. partner replacement.
+    - name: Stable ectosymbiosis
+      relation: >-
+        Intimate contact remains favored without internalization. Discriminator:
+        persistent surface association beats enclosure over part of parameter space —
+        the explicit null to organellogenesis.
 closed_at: '2026-11-01T04:43:57Z'
 report_url: report.html
 model_versions:
