@@ -22,7 +22,6 @@ key_assumptions:
 - "P-sensitivity sweep: reactive-P availability (net production > 0) holds across most of the mineral-sink (loss_rate) × pore-enrichment grid; the bottleneck is the low-enrichment/high-sink corner (precipitation dominates), so pore concentration rescues P from the mineral sink; total P conserved (|residual| ~2e-6). pH is NOT a parameter of this composite, so pH-sensitivity is not representable without a model change (flagged owner future-work) - the sweep is mineral-sink × concentration × temperature, not pH."
 evidence_tier: mechanistic_prediction
 program: consolidated
-plan_id: 38
 title: 'Nutrient Bottlenecks: Are Nitrogen and Phosphorus Available with Carbon?'
 concept: >-
   Whether carbon, nitrogen and phosphorus are available JOINTLY at the vent — not just each non-carbon

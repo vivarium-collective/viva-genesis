@@ -49,7 +49,6 @@ result: >-
   not concentrating the set a protocell needs together.
 builds_on:
 - 29
-plan_id: 3
 handoff:
   emits:
   - to: 30

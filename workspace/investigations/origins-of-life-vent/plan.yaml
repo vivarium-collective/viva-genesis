@@ -1,0 +1,103 @@
+# plan.yaml — campaign-seed / authoring blocks relocated out of investigation.yaml.
+# No tool reads these (verified: 0 engine + 0 workbench field-reads); kept for human
+# reference. Part of the schema dead-field cleanup.
+
+plan_acts:
+  - act: I
+    name: Geological engine
+    primary_question: >-
+      Do observed vent-like conditions deliver useful reactants and energy?
+    decisive_exit_condition: >-
+      A calibrated, time-varying feed with uncertainty, closed carbon/electron budgets, and a
+      documented reactor lifetime.
+    member_studies:
+      - og-vent-environment
+      - og-vent-interface
+    gates: []                     # vent feasibility (1A) feeds gate A1; the evolving interface (1B) feeds carbon/network; no distinct campaign gate of its own
+    upstream_state_consumed: []   # root act — draws on geochemical priors (inputs), not an upstream act
+  - act: II
+    name: Chemical organization
+    primary_question: >-
+      Does realistic driven chemistry persist, amplify, and benefit from spatial structure?
+    decisive_exit_condition: >-
+      Persistence distinguished from endogenous amplification, with pore rescue and mixed-solute
+      fractionation reported.
+    member_studies:
+      - og-carbon-fixation
+      - og-network-persistence
+      - og-spatial-concentration
+      - og-network-rescue
+      - og-precursor-pool
+    gates: [A1, B]                # A1 network persistence; B spatial (rests on og-network-rescue, which holds og30-pore-ignites-vs-control)
+    off_spine_gates: [A2]         # endogenous autocatalysis — tested and refuted, never a spine prerequisite
+    upstream_state_consumed:
+      - from: og-vent-environment
+        relation: builds-on
+        provides: >-
+          the calibrated vent feed posterior (dissolved inorganic carbon and H2 with uncertainty),
+          pH, temperature, and the documented reactor lifetime
+      - from: og-vent-interface
+        relation: builds-on
+        provides: >-
+          the time-dependent H2 / inorganic-carbon flux and maintained pH/redox gradient delivered by the
+          evolving mineral interface, within its bounded DIC window
+  - act: III
+    name: Chemical individuality
+    primary_question: >-
+      Can the network generate a boundary that feeds back on its own persistence?
+    decisive_exit_condition: >-
+      Closure of precursor-to-amphiphile synthesis and an experimentally grounded
+      permeability-retention feedback.
+    member_studies:
+      - og-self-compartmentation
+      - og-nutrient-bottlenecks
+      - og-operating-window
+      - og-self-maintaining-individual
+    gates: [C]
+    off_spine_gates: [C2]         # reciprocal self-maintenance — tested and refuted (endogenous closure fails); never a spine prerequisite
+    upstream_state_consumed:
+      - from: og-network-rescue
+        relation: builds-on
+        provides: >-
+          the pore-concentrated, carbon-fixing persistent network at the calibrated setting (species
+          pool, standing concentrations, net fixation flux) within the bounded porosity window
+  - act: IV
+    name: Reproduction and evolution
+    primary_question: >-
+      Can a boundary grow, divide physically, and transmit selectable organization?
+    decisive_exit_condition: >-
+      Physical division propensity plus chemical novelty, transmission, and multigeneration selection.
+    member_studies:
+      - og-reproduction
+      - og-heredity
+      - og-evolvability
+      - og-evolvable-lineages
+    gates: [D]
+    pending_studies:
+      - {slug: mem-m4-growth-division-propensity, title: 'Membrane Division: Can a Vesicle Grow and Divide?', scaffolded: true, planned: true, program: membrane-md}
+    upstream_state_consumed:
+      - from: og-self-compartmentation
+        relation: builds-on
+        provides: >-
+          the self-maintaining protocell (membrane composition -> permeability -> retention, standing
+          metabolite pool, net amphiphile production rate, integrity window)
+  - act: V
+    name: Robustness and autonomy
+    primary_question: >-
+      Which buffering, community and internalization mechanisms survive reduced geological support?
+    decisive_exit_condition: >-
+      A robustness / productivity frontier and a graded support-withdrawal analysis, not an assumed
+      vent escape.
+    member_studies:
+      - og-energetics
+      - og-ecology
+      - og-independence
+      - og-vent-specificity
+    gates: [E]
+    upstream_state_consumed:
+      - from: og-evolvability
+        relation: builds-on
+        provides: >-
+          the reproducing, inheriting lineage (division geometry, the inherited compositional trait and
+          its selectable fitness difference, the multi-generation lineage)
+

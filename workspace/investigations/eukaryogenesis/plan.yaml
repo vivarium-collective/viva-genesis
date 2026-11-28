@@ -1,0 +1,182 @@
+# plan.yaml — campaign-seed / authoring blocks relocated out of investigation.yaml.
+# No tool reads these (verified: 0 engine + 0 workbench field-reads); kept for human
+# reference. Part of the schema dead-field cleanup.
+
+transition_barriers:
+  - gate: G0
+    barrier: Reconstruct
+    study: s0-ancestral-reconstruction
+    status: proposed
+    method: Phylogenetic ancestral-state reconstruction; orthology-informed metabolic reconstruction; gap-fill ensembles
+    required_evidence: two or more host-partner ensembles with explicit, gap-filled metabolic uncertainty across anaerobic / microaerobic / oxygen-tolerant scenarios
+    failure_alternative: unconstrained ancestral reconstruction -> widen the uncertainty, do not select a favorite
+  - gate: G1
+    barrier: Exchange
+    study: s1-metabolic-partnership
+    status: built
+    method: Genome-scale metabolic modeling (GEM/FBA) + thermodynamic FBA (TFA) + dynamic FBA (dFBA)
+    required_evidence: a growth or viability benefit to at least one partner, with mass, charge, electron, and thermodynamic (feasible dG) audits
+    failure_alternative: competitive, neutral, or thermodynamically infeasible exchange
+  - gate: G2
+    barrier: Proximity
+    study: s2-ecology-to-proximity
+    status: built
+    method: Spatial agent-based modeling (ABM) + reaction-diffusion PDE substrate fields
+    required_evidence: a heritable contact / adhesion trait gains invasion fitness under spatial structure, robust to a high-diffusion control
+    failure_alternative: stable free-living coexistence, or no selection for contact
+  - gate: G3
+    barrier: Enclosure
+    study: s3-protrusions-to-enclosure
+    status: built
+    method: Membrane mechanics / phase-field (Helfrich bending, tension, adhesion) or Cellular Potts (viva-cpm) + stochastic closure events
+    required_evidence: dynamic wrapping / topology closure reached mechanically (not imposed by a threshold) plus post-enclosure survival within measured force and area budgets
+    failure_alternative: persistent ectosymbiosis, partial wrapping, or failed closure
+    note: A Cellular Potts spike in viva-cpm already demonstrates a sharp differential-adhesion wrapping transition (stable full enclosure when host-symbiont adhesion beats the combined surface-tension cost, J_hs < J_sM - J_hM), with real spatial boundaries — the candidate composite B, partly realized.
+  - gate: G4
+    barrier: Physiology
+    study: s4-compartmental-energetic-coupling
+    status: built
+    method: Chemiosmotic / bioenergetic ODEs (proton motive force, ATP synthase, transport) + genome-scale metabolic constraints
+    required_evidence: the internalized configuration improves host-lineage fitness after transport and maintenance costs, versus the best viable external configuration
+    failure_alternative: symbiont burden, cheating, or a superior external configuration
+  - gate: G5
+    barrier: Individuality
+    study: s5-symbiont-to-organelle
+    status: built
+    method: Stochastic evolutionary ABM + population genetics + metabolic genotype-phenotype mapping
+    required_evidence: stable co-transmission, gene loss / targeting compatibility, and multigenerational function (no assumed universal error threshold)
+    failure_alternative: segregation loss, conflict, parasitism, or dependency collapse
+  - gate: G6
+    barrier: Complexity
+    study: s6-emergence-of-complexity
+    status: proposed
+    method: Controlled evolutionary trajectories in a multiobjective, resource-limited phenotype space
+    required_evidence: quantitative expansion of a cellular capability compared with matched viable ancestral controls, with a mechanistic explanation
+    failure_alternative: integrated symbiosis without any added higher-order capability
+
+candidate_composites:
+  - id: A
+    title: Thermodynamic metabolism + spatial ecology
+    stack: TFA / dFBA + reaction-diffusion PDE + spatial ABM
+    tests: whether metabolic syntrophy creates a selective advantage for living in contact rather than separately; explicitly models H2, formate, acetate, CO2, nutrients, and environmental redox
+    discovery_target: conditions where physical proximity becomes evolutionarily favorable because of metabolism
+    serves:
+      - s1-metabolic-partnership
+      - s2-ecology-to-proximity
+    ecosystem: COBRApy / MICOM / COMETS + spatio-flux (spatial FBA)
+  - id: B
+    title: Active membrane mechanics + stochastic encounters
+    stack: Helfrich mechanics + phase field + cytoskeletal forces + stochastic dynamics
+    tests: archaeal protrusions, bacterial adhesion, membrane deformation, enclosure and possible scission; compares classical engulfment, inside-out, and persistent external symbiosis
+    discovery_target: physical parameter regimes that permit viable internalization without assuming it occurs
+    serves:
+      - s3-protrusions-to-enclosure
+    ecosystem: viva-cpm (Cellular Potts; wrapping transition demonstrated) / Mem3DG (continuum membrane)
+  - id: C
+    title: Chemiosmosis + genome-scale metabolism
+    stack: bioenergetic ODE + GEM + membrane transport
+    tests: proton motive force, respiratory electron transport, ATP synthesis, and host-partner metabolite exchange; internalized symbiont vs an external partner with matched metabolic capabilities
+    discovery_target: when endosymbiosis produces a genuine net fitness or energetic advantage
+    serves:
+      - s4-compartmental-energetic-coupling
+    ecosystem: Tellurium / COPASI (kinetics) + COBRApy
+  - id: D
+    title: Multilevel selection + metabolic dependency
+    stack: evolutionary ABM + stochastic inheritance + metabolic networks
+    tests: hosts and symbionts reproduce, mutate, compete, transfer genes, lose functions, and segregate at division; fitness computed separately at host, symbiont, and integrated-lineage levels
+    discovery_target: the conditions under which selection stabilizes an integrated lineage rather than maintaining two independent organisms
+    serves:
+      - s5-symbiont-to-organelle
+    ecosystem: custom stochastic ABM / Gillespie processes
+
+candidate_software:
+  - layer: Genome-scale metabolism
+    software:
+      - COBRApy
+      - MICOM
+    role: reconstruction, metabolic feasibility, community exchange
+  - layer: Spatial microbial ecology
+    software:
+      - COMETS
+      - custom Vivarium ABM
+      - spatio-flux
+    role: population growth and metabolite diffusion
+  - layer: Biochemical kinetics
+    software:
+      - Tellurium
+      - COPASI
+    role: chemiosmosis, redox balances, ATP dynamics
+  - layer: Membrane mechanics
+    software:
+      - viva-cpm
+      - Mem3DG
+      - phase-field solvers
+    role: deformation, protrusions, bending energy, enclosure
+  - layer: Particle reactions
+    software:
+      - ReaDDy
+      - Smoldyn
+    role: local stochastic molecular interactions
+  - layer: Evolution and inheritance
+    software:
+      - custom stochastic ABM
+      - Gillespie processes
+    role: division, symbiont segregation, conflict, gene loss
+
+final_deliverable: 'The campaign''s capstone is a phase diagram of endosymbiosis: a map over metabolic, physical, ecological, and evolutionary conditions that separates five outcome regimes — independent organisms, stable ectosymbiosis, transient internalization, parasitic association, and stable inherited endosymbiosis. Each regime is defined by how far a parameter set travels through the gate chain: independent organisms fail G1/G2 (no exchange benefit, no contact selection); stable ectosymbiosis clears G1-G2 but not G3 (favored contact without enclosure, hypothesis H5); transient internalization clears G3 but fails G4/G5 (enclosed but not net-beneficial or not heritable); parasitic association is negative-sum at G4/G5 (one partner exploited, conflict wins); and stable inherited endosymbiosis crosses G1-G5 to a coordinated, heritable lineage. The product is therefore not a single simulation of "the" endosymbiotic theory but a systematic search — endosymbiosis put to the test — for the conditions under which its proposed transitions can and cannot work, reported with quantitative uncertainty and explicit unresolved historical alternatives.'
+
+regimes:
+  - independent organisms
+  - stable ectosymbiosis
+  - transient internalization
+  - parasitic association
+  - stable inherited endosymbiosis
+
+flagship_studies:
+  - framing: Can syntrophy drive physical association?
+    studies:
+      - s1-metabolic-partnership
+      - s2-ecology-to-proximity
+    composite: A
+    why: bridges S1 and S2 into a tractable, testable first result — does improved metabolic exchange actually select for sustained cell-cell contact when adhesion is an evolving trait?
+  - framing: Can archaeal protrusions produce endosymbiosis?
+    studies:
+      - s3-protrusions-to-enclosure
+    composite: B
+    why: the most visually compelling study — with realistic size, force, adhesion and surface-area constraints, when does a partner become enclosed, what membrane topology results, and does the host remain viable? (a viva-cpm spike already shows the wrapping transition.)
+  - framing: When do two organisms become one evolutionary individual?
+    studies:
+      - s5-symbiont-to-organelle
+    composite: D
+    why: the deepest evolutionary question — couples metabolic dependency to multigenerational population genetics with symbiont transmission, gene loss, protein import, and competition between integrated and unintegrated lineages.
+
+synthesis:
+  headline: 'The syntrophy->enclosure eukaryogenesis path is feasible, retained, and mechanistically proximity-driven only within a MULTIPLY-bounded region: selection+sealing+persistence must align to establish it, fidelity+benefit must outrun loss to keep it, exchange must be proximity-screened to drive it, and (for obligate bidirectional syntrophy) reciprocal production must be balanced for the mutualism to pay — each shown by a coupled model that measures the axis.'
+  evidence_chain:
+    - study: study-selection-for-proximity
+      model: proto_endosymbiosis_hybrid (M1)
+      result: selection_coefficient_for_adhesion +0.63 under exchange vs -0.36 no-exchange control — exchange necessary to select contact.
+    - study: study-enclosure-mechanics
+      model: proto_endosymbiosis_enclosure (M2)
+      result: probability_of_stable_enclosure 0.95 when adhesion beats the bending barrier and survives perturbation vs 0.14 under conflict.
+    - study: study-contact-to-enclosure-coupling
+      model: proto_endosymbiosis_coupled (M3)
+      result: joint_feasibility_region 0.91 aligned vs 0.075 decoupled — the two co-succeed only when all three conditions hold.
+    - study: study-vertical-transmission-stability
+      model: proto_endosymbiosis_transmission (M5)
+      result: endosymbiont_retention_fraction 0.78 (stable) vs 0.03 (high conflict) — establishment does not guarantee evolutionary permanence; retention needs fidelity+benefit to outrun loss.
+    - study: study-spatial-exchange-proximity
+      model: proto_endosymbiosis_spatial (M6)
+      result: realised_exchange_level 49x higher at contact than distal (screened regime) — M1's contact-scales-exchange premise is mechanistically justified, collapsing only when well-mixed.
+    - study: study-bidirectional-syntrophy
+      model: proto_endosymbiosis_multimetab (M7)
+      result: mutualistic_exchange_benefit 1.52 balanced vs 0.30 asymmetric (Liebig-capped) — obligate bidirectional syntrophy adds a metabolic-reciprocity requirement beyond proximity.
+  phase_diagram:
+    figure: figures/transition_phase_diagram.html
+    data: figures/transition_phase_data.json
+    model: proto_endosymbiosis_coupled (M4 sweep, 242 real runs)
+    reads: Feasible region (joint_feasibility ~0.9) occupies high-benefit/low-bending/low-perturbation corner; collapses to ~0 as benefit<cost (no selection substrate), bending exceeds adhesion (no sealing), or perturbation dominates (no persistence). net_lineage_fitness is positive only inside the feasible region, neutral elsewhere.
+  inferential_scope: Reduced coupled models measuring the discriminating observables directly (not the identity/prerequisite baselines the original 5 studies graded). Spatial membrane PDE, full energy accounting, explicit vertical-transmission and conflict dynamics are named deferrals (higher-fidelity M4+).
+  answer_to_reopening: 'Which combinations work: selection+sealing+persistence together. Which fail: any single axis failing (shown directly). Why: contact provides the adhesion enclosure needs and enclosure locks in the exchange benefit that keeps contact selected — the feedback is self-reinforcing only inside the narrow aligned region.'
+  premise_check: 'M6 validates the exchange-access premise M1-M5 rest on: realised exchange is proximity-dependent wherever the metabolite is screened; the whole syntrophy-first path would weaken only in a well-mixed regime.'
+

@@ -21,7 +21,6 @@ key_assumptions:
 - "Parameters are labelled proposed_input"
 evidence_tier: mechanistic_prediction
 program: consolidated
-plan_id: 36
 title: 'Protocell Ecology: Does Community Function Precede the Cell?'
 concept: >-
   Whether protocell-era chemistry is ecological before it is cellular — a cross-feeding community that

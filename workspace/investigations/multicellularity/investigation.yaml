@@ -3,7 +3,6 @@ name: multicellularity
 title: From Cells to Organisms
 created: '2026-11-01'
 status: running
-seed_id: VG-MULTI-001
 question: Under what physical, metabolic, ecological, developmental, and evolutionary conditions can independent cells become a persistent, integrated, self-reproducing multicellular evolutionary individual? The existence of adherent cells is not sufficient to establish a major transition; a defensible investigation must identify a SEQUENCE of separately measurable properties — collective formation, physiological coordination, reproducible group reproduction, heritable group-level traits, and adaptation at the collective level — which may evolve in different orders and need not all appear in every lineage.
 hypothesis: 'The transition is persuasive only when each property is demonstrated on plausible mechanistic terms and the combination is shown sufficient for persistence and further complexity. Discriminating objective: determine WHEN size-dependent ecological selection and elementary adhesion explain observed group formation, and WHEN metabolism, development, heritable life cycles, or conflict suppression are NECESSARY for persistence and further complexity. No single mechanism is assumed universally sufficient.'
 lead: This investigation is a falsifiable simulation-and-evidence program for the emergence of multicellularity, synthesizing Morowitz's emergence framework with experimental evolution (snowflake yeast, predator-selected Chlamydomonas; volvocine algae and filamentous cyanobacteria as comparative systems) and biophysical modeling. It distinguishes well-supported observations from hypotheses, proposes interoperable mechanistic models compiled into process-bigraph composites, and specifies a first discovery cycle capable of REJECTING explanations. The first deliverable is a validated minimal cell-collective simulator and a claim-evidence graph.
@@ -46,96 +45,6 @@ executive:
       result: passing
     unmet: []
     diverges_from_authored: false
-transition_barriers:
-- barrier: Adhesion and topology
-  mechanistic_implication: Group stability depends on cell-cell bond formation, geometry and fragmentation.
-  testable_measurement: Bond lifetime, group connectivity, propagule distributions.
-- barrier: Transport and metabolic demand
-  mechanistic_implication: Increasing group size can impose nutrient, oxygen and waste gradients.
-  testable_measurement: Growth/viability versus radius, diffusion length, uptake flux.
-- barrier: Ecological selection
-  mechanistic_implication: Predation and settling can reward size even without specialization.
-  testable_measurement: Fitness advantage under predator/settling treatments.
-- barrier: Coordination and differentiation
-  mechanistic_implication: Signals, local gradients and regulatory plasticity may create distinct cell states.
-  testable_measurement: Spatial fate maps, group productivity, phenotypic stability.
-- barrier: Heritability and conflict
-  mechanistic_implication: Within-collective competition can undermine group-level adaptations.
-  testable_measurement: Between/within-group selection, life-cycle fidelity.
-physical_scalings: 'Baseline checks: for a sphere, surface-to-volume ratio A/V = 3/R; characteristic diffusion time scales as L^2/D. These constrain but do not uniquely predict colony dimensions — shape, metabolism, convection and active transport alter outcomes.'
-candidate_composites:
-- id: A
-  title: Adhesion-only formation
-  stack: agent/particle mechanics (cells + bonds)
-  tests: whether clonal incomplete separation + reversible adhesion alone yield persistent groups and heritable cluster traits (null baseline for the ecological comparison).
-- id: B
-  title: Adhesion + predation/settling ecology
-  stack: model A + size-dependent predation/settling + population dynamics
-  tests: whether ecological selection rewards group formation without added physiology (H1).
-- id: C
-  title: Model B + oxygen-limited growth
-  stack: model B + reaction-diffusion transport (O2/nutrient/waste) coupled to growth
-  tests: whether transport limits reshape size/viability and interact with ecological selection (C3).
-candidate_software:
-- layer: Cell growth/division
-  software:
-  - custom agent process
-  - PhysiCell
-  role: nutrients/state -> biomass, births, lineage edges
-- layer: Mechanics/adhesion
-  software:
-  - Spatio-Flux/Pymunk
-  - viva-cpm
-  - vivarium-tyssue
-  role: geometry/bonds/division -> positions, contact graph, breakage
-- layer: Transport fields
-  software:
-  - Spatio-Flux PDE
-  - Morpheus
-  - CompuCell3D
-  role: cell uptake/secretion -> spatial concentration fields
-- layer: Metabolism
-  software:
-  - COBRApy/dFBA
-  - COMETS
-  role: nutrient boundary conditions -> growth/yields/exchange
-- layer: Cell-state regulation
-  software:
-  - COPASI
-  - Tellurium
-  - Boolean/ODE modules
-  role: signals/metabolites -> phenotype state transitions
-- layer: Evolution/life cycle
-  software:
-  - custom population-genetic process
-  role: heritable traits, propagules, outcomes -> next generation
-- layer: Composition
-  software:
-  - Vivarium / Process Bigraph
-  role: typed shared stores, scheduler, provenance, recording
-model_families:
-- agent-based
-- particle mechanics
-- Cellular Potts
-- vertex
-- reaction-diffusion
-- dFBA
-- regulatory
-- evolutionary population
-regimes:
-- unicellular
-- transient aggregate
-- persistent clonal collective
-- physiologically integrated collective
-- reproducing multicellular individual
-final_deliverable: 'A validated minimal cell-collective simulator and a claim-evidence graph: an evidence-linked narrative of the origins of multicellularity, a reusable suite of interoperable cell/collective model blueprints with backend comparisons, a phase atlas of viable/unstable/selectively-advantageous regimes, quantitative boundaries separating physical aggregation from physiological integration and evolutionary individuality, and a prioritized queue of decisive simulations and testable predictions.'
-flagship_studies:
-- framing: Does ecological selection plus simple clonal adhesion suffice to reproduce group formation, fragmentation, and group-level fitness advantages?
-  studies:
-  - s01-formation
-  - s02-ecological-selection
-  composite: B
-  why: First-cycle priority. Compare three mechanistic models head to head — (A) adhesion only, (B) adhesion + predation/settling ecology, (C) model B + oxygen-limited growth — hold out at least one ecological or metabolic regime for prediction, and use sensitivity analysis and replicate stochastic seeds.
 studies:
 - s01-formation
 - s02-ecological-selection
@@ -235,8 +144,6 @@ hypotheses:
   - H4
   status: supported
   support_note: 'Synthesis: S04 (adhesion->toughness), S05 (O2->specialization) and S06 (clonality->heritable selection) are each regime-dependent — the benefit appears only in a window of its driver and vanishes outside it, so no single mechanism is generally sufficient. H1/H3/H4 are complementary (each bears on a different observable/study), not mutually exclusive, which is why the contest shows support rather than head-to-head discrimination.'
-first_cycle_priority: 'Test whether ecological selection plus simple clonal adhesion suffices to reproduce group formation, fragmentation, and group-level fitness advantages. Compare three mechanistic models: (A) adhesion only, (B) adhesion + predation/settling ecology, (C) model B + oxygen-limited growth. Hold out at least one ecological or metabolic regime for prediction. Use sensitivity analysis and replicate stochastic seeds.'
-promotion_rules: A model is promoted only after reproducing baseline experimental trends, satisfying conservation/unit checks, and predicting at least one held-out observation or cross-condition perturbation. Failed models remain linked to their falsifying evidence. Where multiple models fit equally well, report non-identifiability and select a discriminating intervention rather than announcing discovery.
 references:
 - key: morowitz2002emergence_multicellularity
   url: https://academic.oup.com/book/52761
@@ -432,14 +339,6 @@ scientific_argument:
     refs:
     - knoll2011multiple
     status: unvalidated
-seed_acceptance_checklist:
-- each claim has an evidence status
-- every study has at least one falsifiable prediction and a baseline/null
-- resource URLs resolve
-- physical units and model interfaces are explicit
-- no conclusion is declared established merely from simulation fit
-- competing hypotheses remain visible
-- outputs, failures and provenance can be stored in the investigation graph
 executed_actions:
 - action: test
   source: claim:s04-morphomechanics

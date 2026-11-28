@@ -63,7 +63,6 @@ result: >-
   line.
 builds_on:
 - 1
-plan_id: 2
 handoff:
   emits:
   - to: 29

@@ -52,7 +52,6 @@ result: >-
   (og-06-alt). A heritable chemical difference is transmitted at feasible cost.
 builds_on:
 - 32
-plan_id: 6
 handoff:
   emits:
   - to: 34

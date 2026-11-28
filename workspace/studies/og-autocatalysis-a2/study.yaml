@@ -22,7 +22,6 @@ key_assumptions:
 evidence_tier: mechanistic_prediction
 program: consolidated
 off_spine: true
-plan_id: 29
 title: 'Endogenous Autocatalysis: Does a Self-Amplifying Cycle Form?'
 concept: >-
   Can vent-fed chemistry spontaneously form a balanced, self-amplifying autocatalytic cycle that beats

@@ -24,7 +24,6 @@ key_assumptions:
 - "Requested future simulation (deferred — needs the pbg_openmm MARTINI env): a real coarse-grained MARTINI assembly/stability montage (initial dispersed → aggregate → vesicle → disrupted across pH / protonation / ionic strength, reporting bilayer thickness, area-per-lipid, aggregation number and leakage plus a CAC/CMC feasibility line) is requested but not yet run."
 evidence_tier: mechanistic_prediction
 program: consolidated
-plan_id: 32
 title: 'Self-Compartmentation: Does Metabolism Build Its Own Boundary?'
 concept: >-
   How a vent-born chemical system acquires a self-made boundary and becomes a self-maintaining protocell

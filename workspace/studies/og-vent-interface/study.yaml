@@ -49,7 +49,6 @@ result: >-
   realized DIC-cliff; the remaining og-27 flux / mineral-evolution / ledger findings are planned.
 builds_on:
 - 0
-plan_id: 27
 handoff:
   emits:
   - to: 29
