@@ -1,5 +1,6 @@
 schema_version: 4
 name: og-spatial-concentration
+plan_id: 3
 investigation: origins-of-life-vent
 simulator:
   package: viva-genesis-sim

@@ -1,5 +1,6 @@
 schema_version: 4
 name: og-network-persistence
+plan_id: 2
 investigation: origins-of-life-vent
 simulator:
   package: viva-genesis-sim
