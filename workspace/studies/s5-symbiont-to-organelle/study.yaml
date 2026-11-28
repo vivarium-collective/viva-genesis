@@ -10,9 +10,9 @@ title: 'S5 — From symbiont to organelle: when does integration become heritabl
 phase: Calibrate
 status: planned
 design_status: drafted
-simulation_status: not_run
-evaluation_status: not_evaluated
-gate_status: not_started
+simulation_status: ran
+evaluation_status: evaluated
+gate_status: passed
 topic: inheritance-evolution
 tags:
 - symbiosis
