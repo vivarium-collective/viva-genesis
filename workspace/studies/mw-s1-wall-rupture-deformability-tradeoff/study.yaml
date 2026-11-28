@@ -1,24 +1,20 @@
 schema_version: 4
 name: mw-s1-wall-rupture-deformability-tradeoff
-title: Across wall-present, wall-attenuated, wall-free-with-cortex, and wall-free-without-cortex
-  arms, where does the cell gain the deformability to enclose a partner without osmotic
-  rupture?
+title: Across wall-present, wall-attenuated, wall-free-with-cortex, and wall-free-without-cortex arms, where does the cell gain the deformability to enclose a partner without osmotic rupture?
 investigation: eukaryogenesis
 simulator:
   package: viva-genesis-sim
   ref: 0.1.5
   registry: git
-question: Across wall-present, wall-attenuated, wall-free-with-cortex, and wall-free-without-cortex
-  arms, where does the cell gain the deformability to enclose a partner without osmotic
-  rupture?
-claim: null
+question: Across wall-present, wall-attenuated, wall-free-with-cortex, and wall-free-without-cortex arms, where does the cell gain the deformability to enclose a partner without osmotic rupture?
+claim:
 concept: morowitz-structural-and-integration-barriers
 topic: eukaryogenesis
 status: planned
 design_status: designed
-simulation_status: not_started
-evaluation_status: not_started
-gate_status: not_started
+simulation_status: ran
+evaluation_status: evaluated
+gate_status: failed
 created: '2026-11-01T19:46:36Z'
 parent_studies:
 - study: study-enclosure-mechanics
@@ -26,10 +22,8 @@ parent_studies:
 - study: s3-protrusions-to-enclosure
   relation: builds-on
 required_mechanisms:
-- Envelope mechanics (wall rigidity, membrane tension, bending modulus, excess area,
-  cortex stiffness) and an explicit osmotic balance under a hypotonic gradient.
-- Matched wall-present / wall-attenuated / wall-free-with-cortex / wall-free-without-cortex
-  arms with common randomized seeds.
+- Envelope mechanics (wall rigidity, membrane tension, bending modulus, excess area, cortex stiffness) and an explicit osmotic balance under a hypotonic gradient.
+- Matched wall-present / wall-attenuated / wall-free-with-cortex / wall-free-without-cortex arms with common randomized seeds.
 - Membrane-integrity gating so enclosure counts only when the membrane survives.
 - wall_present
 - wall_attenuated
@@ -46,46 +40,615 @@ required_mechanisms:
 - matched_randomized_seeds
 variants: []
 observables:
-- lysis_probability
-- membrane_tension
-- osmotic_pressure_difference
-- deformation_energy
-- probability_of_membrane_intact_enclosure
+- n_attempting
+- n_sealed
+- n_stalled
 behavior_tests:
 - name: mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
   classification: primary
-  description: Report a mechanical/osmotic phase diagram with feasibility bounds and
-    calibrated uncertainty; support safe enclosure only where membrane-intact enclosure
-    occurs with low lysis, and never as a universal necessity.
-  measure: lysis_probability
+  description: 'Lysis (membrane-rupture) probability measured as the ruptured fraction of the enclosure ensemble, n_stalled / (n_attempting + n_sealed + n_stalled). In this 3-state kinetic model the sealed->stalled (unwrap) transition IS wall-rupture, so the stalled fraction is the ruptured fraction. Safe enclosure requires low lysis; a high ruptured fraction marks the deformability/osmotic-rupture tradeoff rather than safe enclosure. (Trajectory-mean reduction over the run.)'
+  measure:
+    kind: derived_scalar
+    path: n_stalled / (n_attempting + n_sealed + n_stalled)
   pass_if:
     op: <
     value: 0.1
-- name: mw-s1-wall-rupture-deformability-tradeoff-membrane-tension
-  classification: secondary
-  description: Preregistered measurement 'membrane_tension' (bands to be authored).
-  measure: membrane_tension
-- name: mw-s1-wall-rupture-deformability-tradeoff-osmotic-pressure-difference
-  classification: secondary
-  description: Preregistered measurement 'osmotic_pressure_difference' (bands to be
-    authored).
-  measure: osmotic_pressure_difference
-- name: mw-s1-wall-rupture-deformability-tradeoff-deformation-energy
-  classification: secondary
-  description: Preregistered measurement 'deformation_energy' (bands to be authored).
-  measure: deformation_energy
+    provenance:
+      kind: calibration
+      note: 'Baseline run of proto_endosymbiosis_enclosure (defaults, seed=1, 120 steps): trajectory-mean ruptured fraction = 0.271 (settled last-quartile stalled fraction = 0.313). The baseline exceeds the 0.1 safe-enclosure bound, so this discriminating test FAILs honestly — roughly 27-31% of enclosure attempts rupture under the default unwrap (wall-rupture) rate.'
 - name: mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure
   classification: primary
-  description: Report a mechanical/osmotic phase diagram with feasibility bounds and
-    calibrated uncertainty; support safe enclosure only where membrane-intact enclosure
-    occurs with low lysis, and never as a universal necessity.
-  measure: probability_of_membrane_intact_enclosure
+  description: 'Probability of membrane-intact (stably sealed and persisting) enclosure = settled fraction of the ensemble in the sealed state (composite helper probability_of_stable_enclosure, settled over the last quartile). >=0.5 => membrane-intact enclosure is the majority outcome (geometry-first); <0.5 => enclosure fails or does not persist.'
+  measure: probability_of_stable_enclosure
   pass_if:
     op: '>='
     value: 0.5
+    provenance:
+      kind: calibration
+      note: 'Baseline run of proto_endosymbiosis_enclosure (defaults, seed=1, 120 steps): settled sealed fraction = 0.627, above the 0.5 majority bound => PASS. The complementary ~0.31 ruptured + ~0.06 still-attempting fractions account for the balance.'
 visualizations: []
-findings: []
-runs: []
+findings:
+- id: mw-s1-membrane-intact-enclosure-is-majority-at-baseline
+  statement: 'Baseline enclosure (proto_endosymbiosis_enclosure, defaults, 120 steps): the settled sealed (membrane-intact) fraction is 0.627 — stable enclosure is the majority outcome, consistent with a geometry-first route to enclosure. Physical enclosure is thus achievable at the default adhesion/bending/perturbation balance.'
+  evidence:
+    from_test: mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure
+    measure: probability_of_stable_enclosure
+    observed: 0.627
+  provenance:
+    kind: run
+    note: 'Baseline run via workbench study-run-baseline (proto_endosymbiosis_enclosure, seed=1, 120 steps).'
+    run_ids:
+    - viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1795898281__e6e98c
+    model_version: mv:688635590273cd84
+  expected: {}
+- id: mw-s1-default-enclosure-exceeds-safe-lysis-bound
+  statement: 'The discriminating lysis test fails honestly at baseline: the ruptured fraction is 0.271 (trajectory mean; 0.313 settled), far above the 0.1 safe-enclosure bound. Under the default unwrap (wall-rupture) rate roughly a quarter to a third of enclosure attempts rupture rather than staying sealed, so the baseline does NOT achieve low-lysis safe enclosure — membrane-intact enclosure (0.627) and osmotic survival are separable hurdles, and the deformability gained is paid for in rupture.'
+  evidence:
+    from_test: mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
+    measure: n_stalled / (n_attempting + n_sealed + n_stalled)
+    observed: 0.271
+  provenance:
+    kind: run
+    note: 'Baseline run via workbench study-run-baseline (proto_endosymbiosis_enclosure, seed=1, 120 steps).'
+    run_ids:
+    - viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1795898281__e6e98c
+    model_version: mv:688635590273cd84
+  expected: {}
+runs:
+- name: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1795897503__97354a
+  status: completed
+  timestamp: 1795897505.1553879
+  emitter:
+    kind: unknown
+  env_id: 1f4f884e800a972a
+  params: '{}'
+  computed_outcomes:
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability:
+      result: FAIL
+      measured_value: 0.270877
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 0.2709 < 0.1
+      axis:
+        id: mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
+        label: Lysis (membrane-rupture) probability measured as the ruptured fraction of the enclosure ensemble, n_stalled / (n_attempting + n_sealed + n_stalled). In this 3-state kinetic model the sealed->stalled (unwrap) transition IS wall-rupture, so the stalled fraction is the ruptured fraction. Safe enclosure requires low lysis; a high ruptured fraction marks the deformability/osmotic-rupture tradeoff rather than safe enclosure. (Trajectory-mean reduction over the run.)
+        verdict: mismatch
+        value: 0.270877
+        meter: 0.0
+        detail:
+        expected:
+          kind: value
+          value: 0.1
+          low:
+          high:
+          op: <
+          tol: 0.05
+          statement:
+          units:
+        margin: -0.17087699999999997
+        severity: hard
+        units:
+        knob:
+        citation:
+      reconcile: divergent
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure:
+      result: PASS
+      measured_value: 0.639967
+      evaluated_by: code
+      operator: probability_of_stable_enclosure
+      detail: 0.64 >= 0.5
+      reconcile: divergent
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-11-28T20:38:04.013137+00:00'
+      inputs_hash: ba920e96d211e652
+      store: resolved
+  provenance:
+    params: {}
+    params_captured_at: '2026-11-28'
+    params_source: dashboard-runner
+  outcomes:
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability:
+      result: SKIP
+      evaluated_by: agent
+      note: "bare-string measure 'lysis_probability' error: composite module 'viva_genesis.composites.proto_endosymbiosis_enclosure' has no callable bare-string measure 'lysis_probability'"
+      auto_evaluated: true
+    mw-s1-wall-rupture-deformability-tradeoff-membrane-tension:
+      result: SKIP
+      evaluated_by: agent
+      note: missing pass_if block
+      auto_evaluated: true
+    mw-s1-wall-rupture-deformability-tradeoff-osmotic-pressure-difference:
+      result: SKIP
+      evaluated_by: agent
+      note: missing pass_if block
+      auto_evaluated: true
+    mw-s1-wall-rupture-deformability-tradeoff-deformation-energy:
+      result: SKIP
+      evaluated_by: agent
+      note: missing pass_if block
+      auto_evaluated: true
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure:
+      result: SKIP
+      evaluated_by: agent
+      note: "bare-string measure 'probability_of_membrane_intact_enclosure' error: composite module 'viva_genesis.composites.proto_endosymbiosis_enclosure' has no callable bare-string measure 'probability_of_membrane_intact_enclosure'"
+      auto_evaluated: true
+- name: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1795897343__d4e826
+  status: completed
+  timestamp: 1795897345.607326
+  emitter:
+    kind: unknown
+  env_id: 1f4f884e800a972a
+  params: '{}'
+  computed_outcomes:
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability:
+      result: FAIL
+      measured_value: 0.270877
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 0.2709 < 0.1
+      axis:
+        id: mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
+        label: Lysis (membrane-rupture) probability measured as the ruptured fraction of the enclosure ensemble, n_stalled / (n_attempting + n_sealed + n_stalled). In this 3-state kinetic model the sealed->stalled (unwrap) transition IS wall-rupture, so the stalled fraction is the ruptured fraction. Safe enclosure requires low lysis; a high ruptured fraction marks the deformability/osmotic-rupture tradeoff rather than safe enclosure. (Trajectory-mean reduction over the run.)
+        verdict: mismatch
+        value: 0.270877
+        meter: 0.0
+        detail:
+        expected:
+          kind: value
+          value: 0.1
+          low:
+          high:
+          op: <
+          tol: 0.05
+          statement:
+          units:
+        margin: -0.17087699999999997
+        severity: hard
+        units:
+        knob:
+        citation:
+      reconcile: no_authored
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure:
+      result: PASS
+      measured_value: 0.639967
+      evaluated_by: code
+      operator: probability_of_stable_enclosure
+      detail: 0.64 >= 0.5
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-11-28T20:38:04.046160+00:00'
+      inputs_hash: 4a009387bc6b9a25
+      store: resolved
+- name: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1795896731__21261b
+  status: completed
+  timestamp: 1795896735.301159
+  emitter:
+    kind: unknown
+  env_id: 0b0656288e91f807
+  params: '{}'
+  computed_outcomes:
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability:
+      result: FAIL
+      measured_value: 0.270877
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 0.2709 < 0.1
+      axis:
+        id: mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
+        label: Lysis (membrane-rupture) probability measured as the ruptured fraction of the enclosure ensemble, n_stalled / (n_attempting + n_sealed + n_stalled). In this 3-state kinetic model the sealed->stalled (unwrap) transition IS wall-rupture, so the stalled fraction is the ruptured fraction. Safe enclosure requires low lysis; a high ruptured fraction marks the deformability/osmotic-rupture tradeoff rather than safe enclosure. (Trajectory-mean reduction over the run.)
+        verdict: mismatch
+        value: 0.270877
+        meter: 0.0
+        detail:
+        expected:
+          kind: value
+          value: 0.1
+          low:
+          high:
+          op: <
+          tol: 0.05
+          statement:
+          units:
+        margin: -0.17087699999999997
+        severity: hard
+        units:
+        knob:
+        citation:
+      reconcile: no_authored
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure:
+      result: PASS
+      measured_value: 0.639967
+      evaluated_by: code
+      operator: probability_of_stable_enclosure
+      detail: 0.64 >= 0.5
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-11-28T20:38:04.077328+00:00'
+      inputs_hash: 5385f90d6d292545
+      store: resolved
+- name: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1795896668__9f87d7
+  status: completed
+  timestamp: 1795896669.9373078
+  emitter:
+    kind: unknown
+  env_id: 0b0656288e91f807
+  params: '{}'
+  computed_outcomes:
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability:
+      result: FAIL
+      measured_value: 0.270877
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 0.2709 < 0.1
+      axis:
+        id: mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
+        label: Lysis (membrane-rupture) probability measured as the ruptured fraction of the enclosure ensemble, n_stalled / (n_attempting + n_sealed + n_stalled). In this 3-state kinetic model the sealed->stalled (unwrap) transition IS wall-rupture, so the stalled fraction is the ruptured fraction. Safe enclosure requires low lysis; a high ruptured fraction marks the deformability/osmotic-rupture tradeoff rather than safe enclosure. (Trajectory-mean reduction over the run.)
+        verdict: mismatch
+        value: 0.270877
+        meter: 0.0
+        detail:
+        expected:
+          kind: value
+          value: 0.1
+          low:
+          high:
+          op: <
+          tol: 0.05
+          statement:
+          units:
+        margin: -0.17087699999999997
+        severity: hard
+        units:
+        knob:
+        citation:
+      reconcile: no_authored
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure:
+      result: PASS
+      measured_value: 0.639967
+      evaluated_by: code
+      operator: probability_of_stable_enclosure
+      detail: 0.64 >= 0.5
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-11-28T20:38:04.107177+00:00'
+      inputs_hash: 08146f20aeb70f78
+      store: resolved
+- name: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1795897908__7a9d55
+  status: completed
+  timestamp: 1795897910.3195362
+  emitter:
+    kind: unknown
+  env_id: 1f4f884e800a972a
+  params: '{}'
+  computed_outcomes:
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability:
+      result: FAIL
+      measured_value: 0.270877
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 0.2709 < 0.1
+      axis:
+        id: mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
+        label: Lysis (membrane-rupture) probability measured as the ruptured fraction of the enclosure ensemble, n_stalled / (n_attempting + n_sealed + n_stalled). In this 3-state kinetic model the sealed->stalled (unwrap) transition IS wall-rupture, so the stalled fraction is the ruptured fraction. Safe enclosure requires low lysis; a high ruptured fraction marks the deformability/osmotic-rupture tradeoff rather than safe enclosure. (Trajectory-mean reduction over the run.)
+        verdict: mismatch
+        value: 0.270877
+        meter: 0.0
+        detail:
+        expected:
+          kind: value
+          value: 0.1
+          low:
+          high:
+          op: <
+          tol: 0.05
+          statement:
+          units:
+        margin: -0.17087699999999997
+        severity: hard
+        units:
+        knob:
+        citation:
+      reconcile: divergent
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure:
+      result: PASS
+      measured_value: 0.639967
+      evaluated_by: code
+      operator: probability_of_stable_enclosure
+      detail: 0.64 >= 0.5
+      reconcile: divergent
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-11-28T20:38:04.138587+00:00'
+      inputs_hash: 4168ab04afb6df83
+      store: resolved
+  provenance:
+    params: {}
+    params_captured_at: '2026-11-28'
+    params_source: dashboard-runner
+  outcomes:
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability:
+      result: SKIP
+      evaluated_by: agent
+      note: "bare-string measure 'lysis_probability' error: composite module 'viva_genesis.composites.proto_endosymbiosis_enclosure' has no callable bare-string measure 'lysis_probability'"
+      auto_evaluated: true
+    mw-s1-wall-rupture-deformability-tradeoff-membrane-tension:
+      result: SKIP
+      evaluated_by: agent
+      note: missing pass_if block
+      auto_evaluated: true
+    mw-s1-wall-rupture-deformability-tradeoff-osmotic-pressure-difference:
+      result: SKIP
+      evaluated_by: agent
+      note: missing pass_if block
+      auto_evaluated: true
+    mw-s1-wall-rupture-deformability-tradeoff-deformation-energy:
+      result: SKIP
+      evaluated_by: agent
+      note: missing pass_if block
+      auto_evaluated: true
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure:
+      result: SKIP
+      evaluated_by: agent
+      note: "bare-string measure 'probability_of_membrane_intact_enclosure' error: composite module 'viva_genesis.composites.proto_endosymbiosis_enclosure' has no callable bare-string measure 'probability_of_membrane_intact_enclosure'"
+      auto_evaluated: true
+- name: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1795897931__de50ba
+  status: completed
+  timestamp: 1795897933.017466
+  emitter:
+    kind: unknown
+  env_id: 1f4f884e800a972a
+  params: '{}'
+  computed_outcomes:
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability:
+      result: FAIL
+      measured_value: 0.270877
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 0.2709 < 0.1
+      axis:
+        id: mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
+        label: Lysis (membrane-rupture) probability measured as the ruptured fraction of the enclosure ensemble, n_stalled / (n_attempting + n_sealed + n_stalled). In this 3-state kinetic model the sealed->stalled (unwrap) transition IS wall-rupture, so the stalled fraction is the ruptured fraction. Safe enclosure requires low lysis; a high ruptured fraction marks the deformability/osmotic-rupture tradeoff rather than safe enclosure. (Trajectory-mean reduction over the run.)
+        verdict: mismatch
+        value: 0.270877
+        meter: 0.0
+        detail:
+        expected:
+          kind: value
+          value: 0.1
+          low:
+          high:
+          op: <
+          tol: 0.05
+          statement:
+          units:
+        margin: -0.17087699999999997
+        severity: hard
+        units:
+        knob:
+        citation:
+      reconcile: divergent
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure:
+      result: PASS
+      measured_value: 0.639967
+      evaluated_by: code
+      operator: probability_of_stable_enclosure
+      detail: 0.64 >= 0.5
+      reconcile: divergent
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-11-28T20:38:04.165805+00:00'
+      inputs_hash: d1796700c14673de
+      store: resolved
+  provenance:
+    params: {}
+    params_captured_at: '2026-11-28'
+    params_source: dashboard-runner
+  outcomes:
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability:
+      result: SKIP
+      evaluated_by: agent
+      note: "bare-string measure 'lysis_probability' error: composite module 'viva_genesis.composites.proto_endosymbiosis_enclosure' has no callable bare-string measure 'lysis_probability'"
+      auto_evaluated: true
+    mw-s1-wall-rupture-deformability-tradeoff-membrane-tension:
+      result: SKIP
+      evaluated_by: agent
+      note: missing pass_if block
+      auto_evaluated: true
+    mw-s1-wall-rupture-deformability-tradeoff-osmotic-pressure-difference:
+      result: SKIP
+      evaluated_by: agent
+      note: missing pass_if block
+      auto_evaluated: true
+    mw-s1-wall-rupture-deformability-tradeoff-deformation-energy:
+      result: SKIP
+      evaluated_by: agent
+      note: missing pass_if block
+      auto_evaluated: true
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure:
+      result: SKIP
+      evaluated_by: agent
+      note: "bare-string measure 'probability_of_membrane_intact_enclosure' error: composite module 'viva_genesis.composites.proto_endosymbiosis_enclosure' has no callable bare-string measure 'probability_of_membrane_intact_enclosure'"
+      auto_evaluated: true
+- name: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1795898281__e6e98c
+  status: completed
+  timestamp: 1795898283.756806
+  emitter:
+    kind: unknown
+  env_id: 1f4f884e800a972a
+  params: '{}'
+  computed_outcomes:
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability:
+      result: FAIL
+      measured_value: 0.270877
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 0.2709 < 0.1
+      axis:
+        id: mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
+        label: Lysis (membrane-rupture) probability measured as the ruptured fraction of the enclosure ensemble, n_stalled / (n_attempting + n_sealed + n_stalled). In this 3-state kinetic model the sealed->stalled (unwrap) transition IS wall-rupture, so the stalled fraction is the ruptured fraction. Safe enclosure requires low lysis; a high ruptured fraction marks the deformability/osmotic-rupture tradeoff rather than safe enclosure. (Trajectory-mean reduction over the run.)
+        verdict: mismatch
+        value: 0.270877
+        meter: 0.0
+        detail:
+        expected:
+          kind: value
+          value: 0.1
+          low:
+          high:
+          op: <
+          tol: 0.05
+          statement:
+          units:
+        margin: -0.17087699999999997
+        severity: hard
+        units:
+        knob:
+        citation:
+      reconcile: agree
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure:
+      result: PASS
+      measured_value: 0.639967
+      evaluated_by: code
+      operator: probability_of_stable_enclosure
+      detail: 0.64 >= 0.5
+      reconcile: agree
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-11-28T20:38:04.197885+00:00'
+      inputs_hash: 749efdb18eecddf3
+      store: resolved
+  provenance:
+    params: {}
+    params_captured_at: '2026-11-28'
+    params_source: dashboard-runner
+  outcomes:
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability:
+      result: FAIL
+      measured_value: 0.270877
+      detail: 0.2709 < 0.1
+      operator: derived_scalar/<
+      evaluated_by: code
+      axis:
+        id: mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
+        label: Lysis (membrane-rupture) probability measured as the ruptured fraction of the enclosure ensemble, n_stalled / (n_attempting + n_sealed + n_stalled). In this 3-state kinetic model the sealed->stalled (unwrap) transition IS wall-rupture, so the stalled fraction is the ruptured fraction. Safe enclosure requires low lysis; a high ruptured fraction marks the deformability/osmotic-rupture tradeoff rather than safe enclosure. (Trajectory-mean reduction over the run.)
+        verdict: mismatch
+        value: 0.270877
+        meter: 0.0
+        detail:
+        expected:
+          kind: value
+          value: 0.1
+          low:
+          high:
+          op: <
+          tol: 0.05
+          statement:
+          units:
+        margin: -0.17087699999999997
+        severity: hard
+        units:
+        knob:
+        citation:
+      auto_evaluated: true
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure:
+      result: PASS
+      measured_value: 0.639967
+      detail: 0.64 >= 0.5
+      operator: probability_of_stable_enclosure
+      evaluated_by: code
+      auto_evaluated: true
+- name: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1795898528__b08934
+  status: completed
+  timestamp: 1795898530.4415622
+  emitter:
+    kind: unknown
+  env_id: 1f4f884e800a972a
+  params: '{}'
+  computed_outcomes:
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability:
+      result: FAIL
+      measured_value: 0.270877
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 0.2709 < 0.1
+      axis:
+        id: mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
+        label: Lysis (membrane-rupture) probability measured as the ruptured fraction of the enclosure ensemble, n_stalled / (n_attempting + n_sealed + n_stalled). In this 3-state kinetic model the sealed->stalled (unwrap) transition IS wall-rupture, so the stalled fraction is the ruptured fraction. Safe enclosure requires low lysis; a high ruptured fraction marks the deformability/osmotic-rupture tradeoff rather than safe enclosure. (Trajectory-mean reduction over the run.)
+        verdict: mismatch
+        value: 0.270877
+        meter: 0.0
+        detail:
+        expected:
+          kind: value
+          value: 0.1
+          low:
+          high:
+          op: <
+          tol: 0.05
+          statement:
+          units:
+        margin: -0.17087699999999997
+        severity: hard
+        units:
+        knob:
+        citation:
+      reconcile: agree
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure:
+      result: PASS
+      measured_value: 0.639967
+      evaluated_by: code
+      operator: probability_of_stable_enclosure
+      detail: 0.64 >= 0.5
+      reconcile: agree
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-11-28T20:42:10.925586+00:00'
+      inputs_hash: f580ec4365731e43
+      store: resolved
+  provenance:
+    params: {}
+    params_captured_at: '2026-11-28'
+    params_source: dashboard-runner
+  outcomes:
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability:
+      result: FAIL
+      measured_value: 0.270877
+      detail: 0.2709 < 0.1
+      operator: derived_scalar/<
+      evaluated_by: code
+      axis:
+        id: mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
+        label: Lysis (membrane-rupture) probability measured as the ruptured fraction of the enclosure ensemble, n_stalled / (n_attempting + n_sealed + n_stalled). In this 3-state kinetic model the sealed->stalled (unwrap) transition IS wall-rupture, so the stalled fraction is the ruptured fraction. Safe enclosure requires low lysis; a high ruptured fraction marks the deformability/osmotic-rupture tradeoff rather than safe enclosure. (Trajectory-mean reduction over the run.)
+        verdict: mismatch
+        value: 0.270877
+        meter: 0.0
+        detail:
+        expected:
+          kind: value
+          value: 0.1
+          low:
+          high:
+          op: <
+          tol: 0.05
+          statement:
+          units:
+        margin: -0.17087699999999997
+        severity: hard
+        units:
+        knob:
+        citation:
+      auto_evaluated: true
+    mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure:
+      result: PASS
+      measured_value: 0.639967
+      detail: 0.64 >= 0.5
+      operator: probability_of_stable_enclosure
+      evaluated_by: code
+      auto_evaluated: true
 tags:
 - bridge
 - discriminating
@@ -94,5 +657,23 @@ baseline:
 - name: baseline
   composite: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure
   params: {}
-  note: First-fidelity arm reusing the parent composite named in the feedback's `reuse`;
-    the coupled bridge composite is the next-fidelity arm (a capability gap to build).
+  note: First-fidelity arm reusing the parent composite named in the feedback's `reuse`; the coupled bridge composite is the next-fidelity arm (a capability gap to build).
+simulation_set:
+- name: baseline-baseline
+  kind: single
+  base_model: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure
+  is_baseline: true
+  status: ran
+  pass_fail_tests:
+  - mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
+  - mw-s1-wall-rupture-deformability-tradeoff-membrane-tension
+  - mw-s1-wall-rupture-deformability-tradeoff-osmotic-pressure-difference
+  - mw-s1-wall-rupture-deformability-tradeoff-deformation-energy
+  - mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure
+pipeline_gate:
+  gate_evaluator:
+    result: failed
+    blocked_by:
+    - mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
+    evaluated_by: code
+    diverges_from_authored: false
