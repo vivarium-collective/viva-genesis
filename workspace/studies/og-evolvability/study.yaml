@@ -50,7 +50,6 @@ result: >-
 builds_on:
 - 6
 - 33
-plan_id: 34
 handoff:
   emits:
   - to: 35

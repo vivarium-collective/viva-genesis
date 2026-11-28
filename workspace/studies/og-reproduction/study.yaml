@@ -21,7 +21,6 @@ key_assumptions:
 - "Reproduction is scored against nulls where growth is decoupled or division imposed"
 evidence_tier: mechanistic_prediction
 program: consolidated
-plan_id: 33
 title: 'Reproduction: Can Growth and Division Build a Lineage?'
 concept: >-
   How a self-maintaining protocell reproduces — metabolism-driven growth to a measured-geometry division

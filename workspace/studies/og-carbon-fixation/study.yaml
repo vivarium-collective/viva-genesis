@@ -61,7 +61,6 @@ result: >-
   agree only 47% (< 80% gate), so that secondary attribution question is refuted (og-01-cal) and tracked
   for diagnosis (og-01-cal-dx).
 builds_on: []
-plan_id: 1
 handoff:
   emits:
   - to: 2
