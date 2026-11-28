@@ -1,5 +1,6 @@
 schema_version: 4
 name: og-independence
+plan_id: 37
 investigation: origins-of-life-vent
 simulator:
   package: viva-genesis-sim

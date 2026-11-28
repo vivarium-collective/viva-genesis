@@ -1,5 +1,6 @@
 schema_version: 4
 name: og-carbon-fixation
+plan_id: 1
 investigation: origins-of-life-vent
 simulator:
   package: viva-genesis-sim

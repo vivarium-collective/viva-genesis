@@ -1,5 +1,6 @@
 schema_version: 4
 name: og-self-compartmentation
+plan_id: 32
 investigation: origins-of-life-vent
 simulator:
   package: viva-genesis-sim

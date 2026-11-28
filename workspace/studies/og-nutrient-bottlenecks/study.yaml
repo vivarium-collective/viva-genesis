@@ -1,5 +1,6 @@
 schema_version: 4
 name: og-nutrient-bottlenecks
+plan_id: 38
 investigation: origins-of-life-vent
 simulator:
   package: viva-genesis-sim

@@ -1,5 +1,6 @@
 schema_version: 4
 name: og-vent-interface
+plan_id: 27
 investigation: origins-of-life-vent
 simulator:
   package: viva-genesis-sim

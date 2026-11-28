@@ -1,5 +1,6 @@
 schema_version: 4
 name: og-network-rescue
+plan_id: 30
 investigation: origins-of-life-vent
 simulator:
   package: viva-genesis-sim

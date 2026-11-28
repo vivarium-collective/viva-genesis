@@ -1,5 +1,6 @@
 schema_version: 4
 name: og-heredity
+plan_id: 6
 investigation: origins-of-life-vent
 simulator:
   package: viva-genesis-sim
