@@ -487,7 +487,7 @@ scientific_argument:
     relation: alternative-environment
   - name: Cyanosulfidic/photochemical (Sutherland)
     relation: alternative-environment
-biological_story: |
+background: |
   Cells did not switch on in a single spark. This campaign reads their origin as an ordered
   chain of nonequilibrium transitions at an alkaline hydrothermal vent, and it treats each
   link as a step a simulation can pass or fail rather than a story to illustrate. The
