@@ -1031,726 +1031,6 @@ model_versions:
       - study: mw-s5-division-sync-and-conflict-suppression
         arm: baseline
     resolves: false
-revision_proposals:
-  - id: rp:s3-protrusions-to-enclosure:mv:9dc77ccd453840b5:3c473418
-    status: proposed
-    source:
-      kind: model_disagreement
-      study: s3-protrusions-to-enclosure
-      finding: s3-enclosure-feasible-with-favorable-budget
-      observable: settled_enclosure_probability
-    affected_model_version: mv:9dc77ccd453840b5
-    inadequacy: arms {classical_engulfment=0.27, inside_out=0.83, superseded:protrusion_enclosure_cpm (2D =1.0} disagree (spread 0.73) on settled_enclosure_probability
-    candidate_changes:
-      - kind: param
-        name: protrusion_area_um2
-        from: 4.0
-        to:
-          - 2.0
-          - 8.0
-        derived_by: refine_study._default_sweep
-    predicted_effects:
-      - observable: settled_enclosure_probability
-        direction: converge
-        rationale: if the arm gap is a formalism artefact, raising fidelity collapses the spread
-    discriminating_test:
-      behavior_test: enclosure-geometrically-feasible
-      pass_if:
-        op: '>'
-        value: 0.5
-        provenance:
-          kind: calibration
-          note: 'Calibrated (classical engulfment, protrusion_area=4 um^2, adhesion=600 kT, kappa=20 kT, 30 steps): enclosure_probability settles to 0.61 (PASS; inside-out wrapping reaches 0.98). Two failure routes read 0.0: the no-enclosure control and the weak-adhesion control (adhesion below the 8*pi*kappa bending cost).'
-    approval: review
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    evaluated:
-viz_proposals:
-  - id: vp:s1-metabolic-partnership:3666e9b5
-    status: proposed
-    study: s1-metabolic-partnership
-    source:
-      kind: gate_uncovered
-      behavior_test: exchange-mass-balanced
-      observable: exchange_mass_balance_residual
-    suggested:
-      form: band_overlay
-      title: exchange_mass_balance_residual (band overlay)
-      data_source:
-        observable: exchange_mass_balance_residual
-        run_ids:
-          - viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793135900__f172d8
-          - viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793462314__6c7af7
-      address:
-      inputs_map: {}
-      needs_author: true
-      effort: needs-author
-    sharpens:
-      finding:
-      claim: claim:s1-metabolic-partnership
-    approval: review
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: vp:s1-metabolic-partnership:b98acaad
-    status: proposed
-    study: s1-metabolic-partnership
-    source:
-      kind: gate_uncovered
-      behavior_test: community-redundancy-develops
-      observable: settled_metacommunity_robustness
-    suggested:
-      form: band_overlay
-      title: settled_metacommunity_robustness (band overlay)
-      data_source:
-        observable: settled_metacommunity_robustness
-        run_ids:
-          - viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793135900__f172d8
-          - viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793462314__6c7af7
-      address:
-      inputs_map: {}
-      needs_author: true
-      effort: needs-author
-    sharpens:
-      finding: s1-connected-beats-isolated-calibrated
-      claim: claim:s1-metabolic-partnership
-    approval: review
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: vp:s3-protrusions-to-enclosure:0217a0c7
-    status: proposed
-    study: s3-protrusions-to-enclosure
-    source:
-      kind: gate_uncovered
-      behavior_test: enclosure-geometrically-feasible
-      observable: settled_enclosure_probability
-    suggested:
-      form: band_overlay
-      title: settled_enclosure_probability (band overlay)
-      data_source:
-        observable: settled_enclosure_probability
-        run_ids:
-          - viva_genesis.composites.protrusion_enclosure.protrusion_enclosure__1793462387__8918b2
-      address:
-      inputs_map: {}
-      needs_author: true
-      effort: needs-author
-    sharpens:
-      finding: s3-enclosure-feasible-with-favorable-budget
-      claim: claim:s3-protrusions-to-enclosure
-    approval: review
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: vp:s3-protrusions-to-enclosure:640babcb
-    status: proposed
-    study: s3-protrusions-to-enclosure
-    source:
-      kind: gate_uncovered
-      behavior_test: membrane-area-conserved
-      observable: max_membrane_area_residual
-    suggested:
-      form: band_overlay
-      title: max_membrane_area_residual (band overlay)
-      data_source:
-        observable: max_membrane_area_residual
-        run_ids:
-          - viva_genesis.composites.protrusion_enclosure.protrusion_enclosure__1793462387__8918b2
-      address:
-      inputs_map: {}
-      needs_author: true
-      effort: needs-author
-    sharpens:
-      finding:
-      claim: claim:s3-protrusions-to-enclosure
-    approval: review
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: vp:mw-s1-wall-rupture-deformability-tradeoff:cceb2042
-    status: proposed
-    study: mw-s1-wall-rupture-deformability-tradeoff
-    source:
-      kind: discriminating_uncovered
-      hypotheses:
-        - MW-C1-rigid-envelope-constrains-internalization
-        - MW-C3-cortex-compensation-enables-safe-enclosure
-      observable: probability_of_membrane_intact_enclosure
-    suggested:
-      form: prediction_bands
-      title: probability_of_membrane_intact_enclosure (prediction bands)
-      data_source:
-        observable: probability_of_membrane_intact_enclosure
-        run_ids: []
-      address:
-      inputs_map: {}
-      needs_author: true
-      effort: needs-author
-    sharpens:
-      finding:
-      claim: claim:mw-s1-wall-rupture-deformability-tradeoff
-    approval: review
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: vp:mw-s3-emergent-capability-vs-additive-benefit:145f89a4
-    status: proposed
-    study: mw-s3-emergent-capability-vs-additive-benefit
-    source:
-      kind: discriminating_uncovered
-      hypotheses:
-        - MW-C4-symbiosis-creates-emergent-capability
-        - MW-C4null-additive-only
-      observable: emergent_capability_gain
-    suggested:
-      form: prediction_bands
-      title: emergent_capability_gain (prediction bands)
-      data_source:
-        observable: emergent_capability_gain
-        run_ids: []
-      address:
-      inputs_map: {}
-      needs_author: true
-      effort: needs-author
-    sharpens:
-      finding:
-      claim: claim:mw-s3-emergent-capability-vs-additive-benefit
-    approval: review
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: vp:mw-s5-division-sync-and-conflict-suppression:91a07b4c
-    status: proposed
-    study: mw-s5-division-sync-and-conflict-suppression
-    source:
-      kind: discriminating_uncovered
-      hypotheses:
-        - MW-C6-integrated-individual
-        - MW-C6conflict-dominated
-      observable: transmission_fidelity_under_conflict
-    suggested:
-      form: prediction_bands
-      title: transmission_fidelity_under_conflict (prediction bands)
-      data_source:
-        observable: transmission_fidelity_under_conflict
-        run_ids: []
-      address:
-      inputs_map: {}
-      needs_author: true
-      effort: needs-author
-    sharpens:
-      finding:
-      claim: claim:mw-s5-division-sync-and-conflict-suppression
-    approval: review
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: vp:study-contact-to-enclosure-coupling:bc687404
-    status: proposed
-    study: study-contact-to-enclosure-coupling
-    source:
-      kind: discriminating_uncovered
-      hypotheses:
-        - H1-syntrophy-first@study-contact-to-enclosure-coupling
-        - H4-no-integration@study-contact-to-enclosure-coupling
-      observable: joint_feasibility_region
-    suggested:
-      form: prediction_bands
-      title: joint_feasibility_region (prediction bands)
-      data_source:
-        observable: joint_feasibility_region
-        run_ids:
-          - viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled__1793505450__a3acc2
-          - viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled__1793505453__5903e3
-      address:
-      inputs_map: {}
-      needs_author: true
-      effort: needs-author
-    sharpens:
-      finding:
-      claim: claim:study-contact-to-enclosure-coupling
-    approval: review
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: vp:study-enclosure-mechanics:d03851be
-    status: proposed
-    study: study-enclosure-mechanics
-    source:
-      kind: discriminating_uncovered
-      hypotheses:
-        - H2-geometry-first@study-enclosure-mechanics
-        - H3-parasitism-or-conflict@study-enclosure-mechanics
-      observable: probability_of_stable_enclosure
-    suggested:
-      form: prediction_bands
-      title: probability_of_stable_enclosure (prediction bands)
-      data_source:
-        observable: probability_of_stable_enclosure
-        run_ids:
-          - viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1793504999__cab6e8
-          - viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1793505002__c0988c
-      address:
-      inputs_map: {}
-      needs_author: true
-      effort: needs-author
-    sharpens:
-      finding:
-      claim: claim:study-enclosure-mechanics
-    approval: review
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: vp:study-selection-for-proximity:e134dc73
-    status: proposed
-    study: study-selection-for-proximity
-    source:
-      kind: discriminating_uncovered
-      hypotheses:
-        - H1-syntrophy-first@study-selection-for-proximity
-        - H4-no-integration@study-selection-for-proximity
-      observable: selection_coefficient_for_adhesion
-    suggested:
-      form: prediction_bands
-      title: selection_coefficient_for_adhesion (prediction bands)
-      data_source:
-        observable: selection_coefficient_for_adhesion
-        run_ids:
-          - viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793500736__44a285
-          - viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793500792__f940c1
-          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504270__089ae2
-          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504119__2ce2f2
-          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504118__1e2acf
-          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793503925__1f73c1
-          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793503924__c3e4da
-          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504273__121f2b
-          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504552__d24fe1
-          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504484__44469c
-          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504482__1c423b
-          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504556__f930ce
-      address:
-      inputs_map: {}
-      needs_author: true
-      effort: needs-author
-    sharpens:
-      finding:
-      claim: claim:study-selection-for-proximity
-    approval: review
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-capability_gaps:
-  - id: cg:eukaryogenesis:20e31367
-    status: proposed
-    kind: capability_gap
-    op: build_process
-    mechanism: host_regulatory_control
-    study:
-    source:
-      kind: required_mechanism
-      mechanism: host_regulatory_control
-      study:
-      inv: eukaryogenesis
-    suggested:
-      route: build
-      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
-      needs_author: true
-      effort: needs-author
-    approval: review
-    resolution_route:
-      routes:
-        - develop_method
-      mode: all
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: cg:eukaryogenesis:2165201b
-    status: proposed
-    kind: capability_gap
-    op: build_process
-    mechanism: conflict_and_cheater_dynamics
-    study:
-    source:
-      kind: required_mechanism
-      mechanism: conflict_and_cheater_dynamics
-      study:
-      inv: eukaryogenesis
-    suggested:
-      route: build
-      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
-      needs_author: true
-      effort: needs-author
-    approval: review
-    resolution_route:
-      routes:
-        - develop_method
-      mode: all
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: cg:eukaryogenesis:26b96bb4
-    status: proposed
-    kind: capability_gap
-    op: build_process
-    mechanism: Test whether benefit persists after explicit adhesion and membrane costs.
-    study: study-contact-to-enclosure-coupling
-    source:
-      kind: required_mechanism
-      mechanism: Test whether benefit persists after explicit adhesion and membrane costs.
-      study: study-contact-to-enclosure-coupling
-      inv: eukaryogenesis
-    suggested:
-      route: build
-      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
-      needs_author: true
-      effort: needs-author
-    approval: review
-    resolution_route:
-      routes:
-        - develop_method
-      mode: all
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: cg:eukaryogenesis:2ecf673b
-    status: proposed
-    kind: capability_gap
-    op: build_process
-    mechanism: internalized_partner
-    study: mw-s1-wall-rupture-deformability-tradeoff
-    source:
-      kind: required_mechanism
-      mechanism: internalized_partner
-      study: mw-s1-wall-rupture-deformability-tradeoff
-      inv: eukaryogenesis
-    suggested:
-      route: build
-      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
-      needs_author: true
-      effort: needs-author
-    approval: review
-    resolution_route:
-      routes:
-        - develop_method
-      mode: all
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: cg:eukaryogenesis:32230913
-    status: proposed
-    kind: capability_gap
-    op: build_process
-    mechanism: cheater_invasion_allowed
-    study: mw-s1-wall-rupture-deformability-tradeoff
-    source:
-      kind: required_mechanism
-      mechanism: cheater_invasion_allowed
-      study: mw-s1-wall-rupture-deformability-tradeoff
-      inv: eukaryogenesis
-    suggested:
-      route: build
-      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
-      needs_author: true
-      effort: needs-author
-    approval: review
-    resolution_route:
-      routes:
-        - develop_method
-      mode: all
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: cg:eukaryogenesis:33555496
-    status: proposed
-    kind: capability_gap
-    op: build_process
-    mechanism: Compare protrusion/inside-out, active engulfment, and non-enclosing contact.
-    study: study-enclosure-mechanics
-    source:
-      kind: required_mechanism
-      mechanism: Compare protrusion/inside-out, active engulfment, and non-enclosing contact.
-      study: study-enclosure-mechanics
-      inv: eukaryogenesis
-    suggested:
-      route: build
-      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
-      needs_author: true
-      effort: needs-author
-    approval: review
-    resolution_route:
-      routes:
-        - develop_method
-      mode: all
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: cg:eukaryogenesis:3b4f0a3c
-    status: proposed
-    kind: capability_gap
-    op: build_process
-    mechanism: Host-symbiont division synchronization, copy-number segregation, cheater invasion, and a Price-style selection decomposition where feasible.
-    study: mw-s5-division-sync-and-conflict-suppression
-    source:
-      kind: required_mechanism
-      mechanism: Host-symbiont division synchronization, copy-number segregation, cheater invasion, and a Price-style selection decomposition where feasible.
-      study: mw-s5-division-sync-and-conflict-suppression
-      inv: eukaryogenesis
-    suggested:
-      route: build
-      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
-      needs_author: true
-      effort: needs-author
-    approval: review
-    resolution_route:
-      routes:
-        - develop_method
-      mode: all
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: cg:eukaryogenesis:4321cb2f
-    status: proposed
-    kind: capability_gap
-    op: build_process
-    mechanism: Competition between contact-seeking and non-contact-seeking phenotypes.
-    study: study-selection-for-proximity
-    source:
-      kind: required_mechanism
-      mechanism: Competition between contact-seeking and non-contact-seeking phenotypes.
-      study: study-selection-for-proximity
-      inv: eukaryogenesis
-    suggested:
-      route: build
-      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
-      needs_author: true
-      effort: needs-author
-    approval: review
-    resolution_route:
-      routes:
-        - develop_method
-      mode: all
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: cg:eukaryogenesis:4a7c428d
-    status: proposed
-    kind: capability_gap
-    op: build_process
-    mechanism: low_vs_high_diffusion
-    study: study-contact-to-enclosure-coupling
-    source:
-      kind: required_mechanism
-      mechanism: low_vs_high_diffusion
-      study: study-contact-to-enclosure-coupling
-      inv: eukaryogenesis
-    suggested:
-      route: build
-      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
-      needs_author: true
-      effort: needs-author
-    approval: review
-    resolution_route:
-      routes:
-        - develop_method
-      mode: all
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: cg:eukaryogenesis:65853103
-    status: proposed
-    kind: capability_gap
-    op: build_process
-    mechanism: Register matched runs; distinguish contact, partial wrapping, sealing, and survival.
-    study: study-enclosure-mechanics
-    source:
-      kind: required_mechanism
-      mechanism: Register matched runs; distinguish contact, partial wrapping, sealing, and survival.
-      study: study-enclosure-mechanics
-      inv: eukaryogenesis
-    suggested:
-      route: build
-      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
-      needs_author: true
-      effort: needs-author
-    approval: review
-    resolution_route:
-      routes:
-        - develop_method
-      mode: all
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: cg:eukaryogenesis:7b577436
-    status: proposed
-    kind: capability_gap
-    op: build_process
-    mechanism: Multi-generation validation with null controls.
-    study: mw-s5-division-sync-and-conflict-suppression
-    source:
-      kind: required_mechanism
-      mechanism: Multi-generation validation with null controls.
-      study: mw-s5-division-sync-and-conflict-suppression
-      inv: eukaryogenesis
-    suggested:
-      route: build
-      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
-      needs_author: true
-      effort: needs-author
-    approval: review
-    resolution_route:
-      routes:
-        - develop_method
-      mode: all
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: cg:eukaryogenesis:b377e4b9
-    status: proposed
-    kind: capability_gap
-    op: build_process
-    mechanism: Growth under restricted conditions, ATP yield, and survival under perturbation measured against the best single partner.
-    study: mw-s3-emergent-capability-vs-additive-benefit
-    source:
-      kind: required_mechanism
-      mechanism: Growth under restricted conditions, ATP yield, and survival under perturbation measured against the best single partner.
-      study: mw-s3-emergent-capability-vs-additive-benefit
-      inv: eukaryogenesis
-    suggested:
-      route: build
-      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
-      needs_author: true
-      effort: needs-author
-    approval: review
-    resolution_route:
-      routes:
-        - develop_method
-      mode: all
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: cg:eukaryogenesis:cc4c12cc
-    status: proposed
-    kind: capability_gap
-    op: build_process
-    mechanism: Spatial gradients and diffusivity sweeps with common randomized seeds.
-    study: study-selection-for-proximity
-    source:
-      kind: required_mechanism
-      mechanism: Spatial gradients and diffusivity sweeps with common randomized seeds.
-      study: study-selection-for-proximity
-      inv: eukaryogenesis
-    suggested:
-      route: build
-      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
-      needs_author: true
-      effort: needs-author
-    approval: review
-    resolution_route:
-      routes:
-        - develop_method
-      mode: all
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
-  - id: cg:eukaryogenesis:ffecad6a
-    status: proposed
-    kind: capability_gap
-    op: build_process
-    mechanism: The full exchange-mode panel (one-way, balanced reciprocal, parasitism, commensalism, environmental cross-feeding) plus partner exclusion/replacement.
-    study: mw-s3-emergent-capability-vs-additive-benefit
-    source:
-      kind: required_mechanism
-      mechanism: The full exchange-mode panel (one-way, balanced reciprocal, parasitism, commensalism, environmental cross-feeding) plus partner exclusion/replacement.
-      study: mw-s3-emergent-capability-vs-additive-benefit
-      inv: eukaryogenesis
-    suggested:
-      route: build
-      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
-      needs_author: true
-      effort: needs-author
-    approval: review
-    resolution_route:
-      routes:
-        - develop_method
-      mode: all
-    history:
-      - at: '2026-11-01T19:54:49Z'
-        event: proposed
-        by: engine
-    built:
-    derivable: false
 cycle_state:
   generated_at: '2026-11-01T19:54:49+00:00'
   closed: false
@@ -2071,15 +1351,744 @@ decision_log:
     at: '2026-11-20T13:31:43+00:00'
 narrative:
   questions:
-  - id: form
-    question: How does a metabolic partnership form and get selected toward proximity?
-    studies:
-    - s1-metabolic-partnership
-    - s2-ecology-to-proximity
-    - s3-protrusions-to-enclosure
-  - id: organelle
-    question: Once enclosed, how does a symbiont become a heritable organelle?
-    studies:
-    - s3-protrusions-to-enclosure
-    - s4-compartmental-energetic-coupling
-    - s5-symbiont-to-organelle
+    - id: form
+      question: How does a metabolic partnership form and get selected toward proximity?
+      studies:
+        - s1-metabolic-partnership
+        - s2-ecology-to-proximity
+        - s3-protrusions-to-enclosure
+    - id: organelle
+      question: Once enclosed, how does a symbiont become a heritable organelle?
+      studies:
+        - s3-protrusions-to-enclosure
+        - s4-compartmental-energetic-coupling
+        - s5-symbiont-to-organelle
+cycle_proposals:
+  - id: vp:s1-metabolic-partnership:3666e9b5
+    status: proposed
+    study: s1-metabolic-partnership
+    source:
+      kind: gate_uncovered
+      behavior_test: exchange-mass-balanced
+      observable: exchange_mass_balance_residual
+    suggested:
+      form: band_overlay
+      title: exchange_mass_balance_residual (band overlay)
+      data_source:
+        observable: exchange_mass_balance_residual
+        run_ids:
+          - viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793135900__f172d8
+          - viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793462314__6c7af7
+      address:
+      inputs_map: {}
+      needs_author: true
+      effort: needs-author
+    sharpens:
+      finding:
+      claim: claim:s1-metabolic-partnership
+    approval: review
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+    kind: viz
+  - id: vp:s1-metabolic-partnership:b98acaad
+    status: proposed
+    study: s1-metabolic-partnership
+    source:
+      kind: gate_uncovered
+      behavior_test: community-redundancy-develops
+      observable: settled_metacommunity_robustness
+    suggested:
+      form: band_overlay
+      title: settled_metacommunity_robustness (band overlay)
+      data_source:
+        observable: settled_metacommunity_robustness
+        run_ids:
+          - viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793135900__f172d8
+          - viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793462314__6c7af7
+      address:
+      inputs_map: {}
+      needs_author: true
+      effort: needs-author
+    sharpens:
+      finding: s1-connected-beats-isolated-calibrated
+      claim: claim:s1-metabolic-partnership
+    approval: review
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+    kind: viz
+  - id: vp:s3-protrusions-to-enclosure:0217a0c7
+    status: proposed
+    study: s3-protrusions-to-enclosure
+    source:
+      kind: gate_uncovered
+      behavior_test: enclosure-geometrically-feasible
+      observable: settled_enclosure_probability
+    suggested:
+      form: band_overlay
+      title: settled_enclosure_probability (band overlay)
+      data_source:
+        observable: settled_enclosure_probability
+        run_ids:
+          - viva_genesis.composites.protrusion_enclosure.protrusion_enclosure__1793462387__8918b2
+      address:
+      inputs_map: {}
+      needs_author: true
+      effort: needs-author
+    sharpens:
+      finding: s3-enclosure-feasible-with-favorable-budget
+      claim: claim:s3-protrusions-to-enclosure
+    approval: review
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+    kind: viz
+  - id: vp:s3-protrusions-to-enclosure:640babcb
+    status: proposed
+    study: s3-protrusions-to-enclosure
+    source:
+      kind: gate_uncovered
+      behavior_test: membrane-area-conserved
+      observable: max_membrane_area_residual
+    suggested:
+      form: band_overlay
+      title: max_membrane_area_residual (band overlay)
+      data_source:
+        observable: max_membrane_area_residual
+        run_ids:
+          - viva_genesis.composites.protrusion_enclosure.protrusion_enclosure__1793462387__8918b2
+      address:
+      inputs_map: {}
+      needs_author: true
+      effort: needs-author
+    sharpens:
+      finding:
+      claim: claim:s3-protrusions-to-enclosure
+    approval: review
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+    kind: viz
+  - id: vp:mw-s1-wall-rupture-deformability-tradeoff:cceb2042
+    status: proposed
+    study: mw-s1-wall-rupture-deformability-tradeoff
+    source:
+      kind: discriminating_uncovered
+      hypotheses:
+        - MW-C1-rigid-envelope-constrains-internalization
+        - MW-C3-cortex-compensation-enables-safe-enclosure
+      observable: probability_of_membrane_intact_enclosure
+    suggested:
+      form: prediction_bands
+      title: probability_of_membrane_intact_enclosure (prediction bands)
+      data_source:
+        observable: probability_of_membrane_intact_enclosure
+        run_ids: []
+      address:
+      inputs_map: {}
+      needs_author: true
+      effort: needs-author
+    sharpens:
+      finding:
+      claim: claim:mw-s1-wall-rupture-deformability-tradeoff
+    approval: review
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+    kind: viz
+  - id: vp:mw-s3-emergent-capability-vs-additive-benefit:145f89a4
+    status: proposed
+    study: mw-s3-emergent-capability-vs-additive-benefit
+    source:
+      kind: discriminating_uncovered
+      hypotheses:
+        - MW-C4-symbiosis-creates-emergent-capability
+        - MW-C4null-additive-only
+      observable: emergent_capability_gain
+    suggested:
+      form: prediction_bands
+      title: emergent_capability_gain (prediction bands)
+      data_source:
+        observable: emergent_capability_gain
+        run_ids: []
+      address:
+      inputs_map: {}
+      needs_author: true
+      effort: needs-author
+    sharpens:
+      finding:
+      claim: claim:mw-s3-emergent-capability-vs-additive-benefit
+    approval: review
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+    kind: viz
+  - id: vp:mw-s5-division-sync-and-conflict-suppression:91a07b4c
+    status: proposed
+    study: mw-s5-division-sync-and-conflict-suppression
+    source:
+      kind: discriminating_uncovered
+      hypotheses:
+        - MW-C6-integrated-individual
+        - MW-C6conflict-dominated
+      observable: transmission_fidelity_under_conflict
+    suggested:
+      form: prediction_bands
+      title: transmission_fidelity_under_conflict (prediction bands)
+      data_source:
+        observable: transmission_fidelity_under_conflict
+        run_ids: []
+      address:
+      inputs_map: {}
+      needs_author: true
+      effort: needs-author
+    sharpens:
+      finding:
+      claim: claim:mw-s5-division-sync-and-conflict-suppression
+    approval: review
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+    kind: viz
+  - id: vp:study-contact-to-enclosure-coupling:bc687404
+    status: proposed
+    study: study-contact-to-enclosure-coupling
+    source:
+      kind: discriminating_uncovered
+      hypotheses:
+        - H1-syntrophy-first@study-contact-to-enclosure-coupling
+        - H4-no-integration@study-contact-to-enclosure-coupling
+      observable: joint_feasibility_region
+    suggested:
+      form: prediction_bands
+      title: joint_feasibility_region (prediction bands)
+      data_source:
+        observable: joint_feasibility_region
+        run_ids:
+          - viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled__1793505450__a3acc2
+          - viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled__1793505453__5903e3
+      address:
+      inputs_map: {}
+      needs_author: true
+      effort: needs-author
+    sharpens:
+      finding:
+      claim: claim:study-contact-to-enclosure-coupling
+    approval: review
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+    kind: viz
+  - id: vp:study-enclosure-mechanics:d03851be
+    status: proposed
+    study: study-enclosure-mechanics
+    source:
+      kind: discriminating_uncovered
+      hypotheses:
+        - H2-geometry-first@study-enclosure-mechanics
+        - H3-parasitism-or-conflict@study-enclosure-mechanics
+      observable: probability_of_stable_enclosure
+    suggested:
+      form: prediction_bands
+      title: probability_of_stable_enclosure (prediction bands)
+      data_source:
+        observable: probability_of_stable_enclosure
+        run_ids:
+          - viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1793504999__cab6e8
+          - viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1793505002__c0988c
+      address:
+      inputs_map: {}
+      needs_author: true
+      effort: needs-author
+    sharpens:
+      finding:
+      claim: claim:study-enclosure-mechanics
+    approval: review
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+    kind: viz
+  - id: vp:study-selection-for-proximity:e134dc73
+    status: proposed
+    study: study-selection-for-proximity
+    source:
+      kind: discriminating_uncovered
+      hypotheses:
+        - H1-syntrophy-first@study-selection-for-proximity
+        - H4-no-integration@study-selection-for-proximity
+      observable: selection_coefficient_for_adhesion
+    suggested:
+      form: prediction_bands
+      title: selection_coefficient_for_adhesion (prediction bands)
+      data_source:
+        observable: selection_coefficient_for_adhesion
+        run_ids:
+          - viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793500736__44a285
+          - viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793500792__f940c1
+          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504270__089ae2
+          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504119__2ce2f2
+          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504118__1e2acf
+          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793503925__1f73c1
+          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793503924__c3e4da
+          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504273__121f2b
+          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504552__d24fe1
+          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504484__44469c
+          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504482__1c423b
+          - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1793504556__f930ce
+      address:
+      inputs_map: {}
+      needs_author: true
+      effort: needs-author
+    sharpens:
+      finding:
+      claim: claim:study-selection-for-proximity
+    approval: review
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+    kind: viz
+  - id: cg:eukaryogenesis:20e31367
+    status: proposed
+    kind: capability
+    op: build_process
+    mechanism: host_regulatory_control
+    study:
+    source:
+      kind: required_mechanism
+      mechanism: host_regulatory_control
+      study:
+      inv: eukaryogenesis
+    suggested:
+      route: build
+      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
+      needs_author: true
+      effort: needs-author
+    approval: review
+    resolution_route:
+      routes:
+        - develop_method
+      mode: all
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+  - id: cg:eukaryogenesis:2165201b
+    status: proposed
+    kind: capability
+    op: build_process
+    mechanism: conflict_and_cheater_dynamics
+    study:
+    source:
+      kind: required_mechanism
+      mechanism: conflict_and_cheater_dynamics
+      study:
+      inv: eukaryogenesis
+    suggested:
+      route: build
+      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
+      needs_author: true
+      effort: needs-author
+    approval: review
+    resolution_route:
+      routes:
+        - develop_method
+      mode: all
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+  - id: cg:eukaryogenesis:26b96bb4
+    status: proposed
+    kind: capability
+    op: build_process
+    mechanism: Test whether benefit persists after explicit adhesion and membrane costs.
+    study: study-contact-to-enclosure-coupling
+    source:
+      kind: required_mechanism
+      mechanism: Test whether benefit persists after explicit adhesion and membrane costs.
+      study: study-contact-to-enclosure-coupling
+      inv: eukaryogenesis
+    suggested:
+      route: build
+      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
+      needs_author: true
+      effort: needs-author
+    approval: review
+    resolution_route:
+      routes:
+        - develop_method
+      mode: all
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+  - id: cg:eukaryogenesis:2ecf673b
+    status: proposed
+    kind: capability
+    op: build_process
+    mechanism: internalized_partner
+    study: mw-s1-wall-rupture-deformability-tradeoff
+    source:
+      kind: required_mechanism
+      mechanism: internalized_partner
+      study: mw-s1-wall-rupture-deformability-tradeoff
+      inv: eukaryogenesis
+    suggested:
+      route: build
+      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
+      needs_author: true
+      effort: needs-author
+    approval: review
+    resolution_route:
+      routes:
+        - develop_method
+      mode: all
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+  - id: cg:eukaryogenesis:32230913
+    status: proposed
+    kind: capability
+    op: build_process
+    mechanism: cheater_invasion_allowed
+    study: mw-s1-wall-rupture-deformability-tradeoff
+    source:
+      kind: required_mechanism
+      mechanism: cheater_invasion_allowed
+      study: mw-s1-wall-rupture-deformability-tradeoff
+      inv: eukaryogenesis
+    suggested:
+      route: build
+      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
+      needs_author: true
+      effort: needs-author
+    approval: review
+    resolution_route:
+      routes:
+        - develop_method
+      mode: all
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+  - id: cg:eukaryogenesis:33555496
+    status: proposed
+    kind: capability
+    op: build_process
+    mechanism: Compare protrusion/inside-out, active engulfment, and non-enclosing contact.
+    study: study-enclosure-mechanics
+    source:
+      kind: required_mechanism
+      mechanism: Compare protrusion/inside-out, active engulfment, and non-enclosing contact.
+      study: study-enclosure-mechanics
+      inv: eukaryogenesis
+    suggested:
+      route: build
+      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
+      needs_author: true
+      effort: needs-author
+    approval: review
+    resolution_route:
+      routes:
+        - develop_method
+      mode: all
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+  - id: cg:eukaryogenesis:3b4f0a3c
+    status: proposed
+    kind: capability
+    op: build_process
+    mechanism: Host-symbiont division synchronization, copy-number segregation, cheater invasion, and a Price-style selection decomposition where feasible.
+    study: mw-s5-division-sync-and-conflict-suppression
+    source:
+      kind: required_mechanism
+      mechanism: Host-symbiont division synchronization, copy-number segregation, cheater invasion, and a Price-style selection decomposition where feasible.
+      study: mw-s5-division-sync-and-conflict-suppression
+      inv: eukaryogenesis
+    suggested:
+      route: build
+      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
+      needs_author: true
+      effort: needs-author
+    approval: review
+    resolution_route:
+      routes:
+        - develop_method
+      mode: all
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+  - id: cg:eukaryogenesis:4321cb2f
+    status: proposed
+    kind: capability
+    op: build_process
+    mechanism: Competition between contact-seeking and non-contact-seeking phenotypes.
+    study: study-selection-for-proximity
+    source:
+      kind: required_mechanism
+      mechanism: Competition between contact-seeking and non-contact-seeking phenotypes.
+      study: study-selection-for-proximity
+      inv: eukaryogenesis
+    suggested:
+      route: build
+      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
+      needs_author: true
+      effort: needs-author
+    approval: review
+    resolution_route:
+      routes:
+        - develop_method
+      mode: all
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+  - id: cg:eukaryogenesis:4a7c428d
+    status: proposed
+    kind: capability
+    op: build_process
+    mechanism: low_vs_high_diffusion
+    study: study-contact-to-enclosure-coupling
+    source:
+      kind: required_mechanism
+      mechanism: low_vs_high_diffusion
+      study: study-contact-to-enclosure-coupling
+      inv: eukaryogenesis
+    suggested:
+      route: build
+      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
+      needs_author: true
+      effort: needs-author
+    approval: review
+    resolution_route:
+      routes:
+        - develop_method
+      mode: all
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+  - id: cg:eukaryogenesis:65853103
+    status: proposed
+    kind: capability
+    op: build_process
+    mechanism: Register matched runs; distinguish contact, partial wrapping, sealing, and survival.
+    study: study-enclosure-mechanics
+    source:
+      kind: required_mechanism
+      mechanism: Register matched runs; distinguish contact, partial wrapping, sealing, and survival.
+      study: study-enclosure-mechanics
+      inv: eukaryogenesis
+    suggested:
+      route: build
+      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
+      needs_author: true
+      effort: needs-author
+    approval: review
+    resolution_route:
+      routes:
+        - develop_method
+      mode: all
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+  - id: cg:eukaryogenesis:7b577436
+    status: proposed
+    kind: capability
+    op: build_process
+    mechanism: Multi-generation validation with null controls.
+    study: mw-s5-division-sync-and-conflict-suppression
+    source:
+      kind: required_mechanism
+      mechanism: Multi-generation validation with null controls.
+      study: mw-s5-division-sync-and-conflict-suppression
+      inv: eukaryogenesis
+    suggested:
+      route: build
+      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
+      needs_author: true
+      effort: needs-author
+    approval: review
+    resolution_route:
+      routes:
+        - develop_method
+      mode: all
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+  - id: cg:eukaryogenesis:b377e4b9
+    status: proposed
+    kind: capability
+    op: build_process
+    mechanism: Growth under restricted conditions, ATP yield, and survival under perturbation measured against the best single partner.
+    study: mw-s3-emergent-capability-vs-additive-benefit
+    source:
+      kind: required_mechanism
+      mechanism: Growth under restricted conditions, ATP yield, and survival under perturbation measured against the best single partner.
+      study: mw-s3-emergent-capability-vs-additive-benefit
+      inv: eukaryogenesis
+    suggested:
+      route: build
+      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
+      needs_author: true
+      effort: needs-author
+    approval: review
+    resolution_route:
+      routes:
+        - develop_method
+      mode: all
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+  - id: cg:eukaryogenesis:cc4c12cc
+    status: proposed
+    kind: capability
+    op: build_process
+    mechanism: Spatial gradients and diffusivity sweeps with common randomized seeds.
+    study: study-selection-for-proximity
+    source:
+      kind: required_mechanism
+      mechanism: Spatial gradients and diffusivity sweeps with common randomized seeds.
+      study: study-selection-for-proximity
+      inv: eukaryogenesis
+    suggested:
+      route: build
+      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
+      needs_author: true
+      effort: needs-author
+    approval: review
+    resolution_route:
+      routes:
+        - develop_method
+      mode: all
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+  - id: cg:eukaryogenesis:ffecad6a
+    status: proposed
+    kind: capability
+    op: build_process
+    mechanism: The full exchange-mode panel (one-way, balanced reciprocal, parasitism, commensalism, environmental cross-feeding) plus partner exclusion/replacement.
+    study: mw-s3-emergent-capability-vs-additive-benefit
+    source:
+      kind: required_mechanism
+      mechanism: The full exchange-mode panel (one-way, balanced reciprocal, parasitism, commensalism, environmental cross-feeding) plus partner exclusion/replacement.
+      study: mw-s3-emergent-capability-vs-additive-benefit
+      inv: eukaryogenesis
+    suggested:
+      route: build
+      rationale: no catalog component provides this mechanism; draft a mathematical spec + implement + validate
+      needs_author: true
+      effort: needs-author
+    approval: review
+    resolution_route:
+      routes:
+        - develop_method
+      mode: all
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    built:
+    derivable: false
+  - id: rp:s3-protrusions-to-enclosure:mv:9dc77ccd453840b5:3c473418
+    status: proposed
+    source:
+      kind: model_disagreement
+      study: s3-protrusions-to-enclosure
+      finding: s3-enclosure-feasible-with-favorable-budget
+      observable: settled_enclosure_probability
+    affected_model_version: mv:9dc77ccd453840b5
+    inadequacy: arms {classical_engulfment=0.27, inside_out=0.83, superseded:protrusion_enclosure_cpm (2D =1.0} disagree (spread 0.73) on settled_enclosure_probability
+    candidate_changes:
+      - kind: param
+        name: protrusion_area_um2
+        from: 4.0
+        to:
+          - 2.0
+          - 8.0
+        derived_by: refine_study._default_sweep
+    predicted_effects:
+      - observable: settled_enclosure_probability
+        direction: converge
+        rationale: if the arm gap is a formalism artefact, raising fidelity collapses the spread
+    discriminating_test:
+      behavior_test: enclosure-geometrically-feasible
+      pass_if:
+        op: '>'
+        value: 0.5
+        provenance:
+          kind: calibration
+          note: 'Calibrated (classical engulfment, protrusion_area=4 um^2, adhesion=600 kT, kappa=20 kT, 30 steps): enclosure_probability settles to 0.61 (PASS; inside-out wrapping reaches 0.98). Two failure routes read 0.0: the no-enclosure control and the weak-adhesion control (adhesion below the 8*pi*kappa bending cost).'
+    approval: review
+    history:
+      - at: '2026-11-01T19:54:49Z'
+        event: proposed
+        by: engine
+    evaluated:
+    kind: revision
