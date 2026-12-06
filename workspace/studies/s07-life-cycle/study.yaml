@@ -18,15 +18,8 @@ simulation_status: ran
 evaluation_status: evaluated
 gate_status: passed
 question: Can reproduction arise from growth, adhesion and fracture without an imposed reproductive schedule?
-description: Compare clonal incomplete separation, aggregation, mechanical fragmentation and single-cell
-  bottlenecks. Track connected components with persistent lineage IDs; prevent numerical remerging from
-  being counted as reproduction. Run multiple complete life cycles. Anchor to Ratcliff 2015 and Pentz
-  2023.
-claim: 'A clonal cell collective evolves an autonomous, heritable multicellular life cycle: reproduction
-  emerges from growth + adhesion + fracture with no imposed schedule (8937 growth-driven reproduction
-  events; offspring independently viable), and parent-offspring group-trait heritability is 0.85 — collapsing
-  to ~0 under aggregation and absent under imposed fragmentation, so a HERITABLE life cycle requires clonal
-  incomplete separation.'
+description: Compare clonal incomplete separation, aggregation, mechanical fragmentation and single-cell bottlenecks. Track connected components with persistent lineage IDs; prevent numerical remerging from being counted as reproduction. Run multiple complete life cycles. Anchor to Ratcliff 2015 and Pentz 2023.
+claim: 'A clonal cell collective evolves an autonomous, heritable multicellular life cycle: reproduction emerges from growth + adhesion + fracture with no imposed schedule (8937 growth-driven reproduction events; offspring independently viable), and parent-offspring group-trait heritability is 0.85 — collapsing to ~0 under aggregation and absent under imposed fragmentation, so a HERITABLE life cycle requires clonal incomplete separation.'
 parent_studies:
 - study: s01-formation
   relation: builds-on
@@ -37,10 +30,7 @@ behavior_tests:
   cites: &id001
   - ratcliff2015origins
   - pentz2023evolutionary
-  description: 'Reproduction arises from growth + adhesion + fracture WITHOUT an imposed reproductive
-    schedule: at least 3 complete autonomous reproduction events (a connected-component lineage splitting
-    off an independent propagule, tracked by persistent IDs, numerical remerging excluded) occur over
-    the run.'
+  description: 'Reproduction arises from growth + adhesion + fracture WITHOUT an imposed reproductive schedule: at least 3 complete autonomous reproduction events (a connected-component lineage splitting off an independent propagule, tracked by persistent IDs, numerical remerging excluded) occur over the run.'
   measure: autonomous_reproduction_events
   pass_if:
     op: '>='
@@ -49,8 +39,7 @@ behavior_tests:
   classification: primary
   gate_class: acceptance_criterion
   cites: *id001
-  description: 'Independent offspring are viable and themselves grow and reproduce: the fraction of propagules
-    that reach reproductive size and produce a further propagule is a majority.'
+  description: 'Independent offspring are viable and themselves grow and reproduce: the fraction of propagules that reach reproductive size and produce a further propagule is a majority.'
   measure: independent_offspring_viability
   pass_if:
     op: '>='
@@ -59,9 +48,7 @@ behavior_tests:
   classification: discriminating
   gate_class: acceptance_criterion
   cites: *id001
-  description: 'Group-level traits are heritable across the emergent life cycle: parent-offspring group-size
-    correlation is positive under clonal incomplete separation, and collapses toward zero under the single-cell-bottleneck
-    / imposed-fragmentation controls (the discriminating contrast).'
+  description: 'Group-level traits are heritable across the emergent life cycle: parent-offspring group-size correlation is positive under clonal incomplete separation, and collapses toward zero under the single-cell-bottleneck / imposed-fragmentation controls (the discriminating contrast).'
   measure: realized_group_heritability
   pass_if:
     op: '>'
@@ -71,13 +58,11 @@ preregistered:
   date: '2026-12-06'
   criteria:
   - test: s07-autonomous-reproduction
-    prior: clonal incomplete separation + growth-driven fracture yields >=3 complete cycles without an
-      imposed schedule
+    prior: clonal incomplete separation + growth-driven fracture yields >=3 complete cycles without an imposed schedule
   - test: s07-offspring-autonomy
     prior: a majority of propagules are viable and reproduce in turn
   - test: s07-group-heritability
-    prior: parent-offspring group-size correlation >0 under clonal mode, ~0 under single-cell bottleneck
-      / imposed fragmentation
+    prior: parent-offspring group-size correlation >0 under clonal mode, ~0 under single-cell bottleneck / imposed fragmentation
 observables:
 - parent_offspring_links
 - propagule_size
@@ -106,8 +91,7 @@ variants:
     growth_rate: 0.2
     maturity_age: 3
     seed: 1
-  note: Mixed-ancestry aggregation — the heritability control (expect parent-offspring correlation to
-    collapse).
+  note: Mixed-ancestry aggregation — the heritability control (expect parent-offspring correlation to collapse).
 - name: mechanical-fragmentation
   composite: viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle
   params:
@@ -117,8 +101,7 @@ variants:
     growth_rate: 0.2
     maturity_age: 3
     seed: 1
-  note: Imposed-fragmentation null — reproduction is scheduled, not growth-driven (autonomous events expected
-    ~0).
+  note: Imposed-fragmentation null — reproduction is scheduled, not growth-driven (autonomous events expected ~0).
 - name: single-cell-bottleneck
   composite: viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle
   params:
@@ -133,8 +116,7 @@ visualizations:
 - name: life-cycle-propagule-distribution
   status: stub
   config:
-    title: Emergent life cycle — propagule-size and reproductive-timing distributions vs an imposed-fragmentation
-      baseline
+    title: Emergent life cycle — propagule-size and reproductive-timing distributions vs an imposed-fragmentation baseline
   note: Planned figure (Design stage) — to be wired to a renderer once the model runs.
 confidence: Accepted
 requires:
@@ -149,12 +131,7 @@ sourcing:
   - viva_genesis.composites.multicellularity_world
   - viva_genesis.composites.physical_reproduction
   - viva_genesis.composites.heredity_lineage
-  rationale: 'Compose the Cycle-1 CPM growth-driven-fracture + propagule machinery (multicellularity_world),
-    the agent-based multi-generation lineage map (physical_reproduction), and the realized-heritability
-    computation (heredity_lineage). The new coordinating MulticellularLifeCycleProcess adds what no module
-    provides: persistent connected-component lineage IDs tracked across MULTIPLE complete cycles (anti-remerge
-    guard) and the four life-cycle modes (clonal incomplete separation / aggregation / mechanical fragmentation
-    / single-cell bottleneck).'
+  rationale: 'Compose the Cycle-1 CPM growth-driven-fracture + propagule machinery (multicellularity_world), the agent-based multi-generation lineage map (physical_reproduction), and the realized-heritability computation (heredity_lineage). The new coordinating MulticellularLifeCycleProcess adds what no module provides: persistent connected-component lineage IDs tracked across MULTIPLE complete cycles (anti-remerge guard) and the four life-cycle modes (clonal incomplete separation / aggregation / mechanical fragmentation / single-cell bottleneck).'
 catalog:
   viva_genesis.composites.multicellularity_world:
   - growth-driven-fracture
@@ -174,8 +151,7 @@ runs:
   emitter:
     kind: unknown
   env_id: b48b7dd8f14021e8
-  params: '{"mode": "clonal", "fracture_size": 6, "carrying_capacity": 3000, "growth_rate": 0.2, "maturity_age":
-    3, "seed": 1}'
+  params: '{"mode": "clonal", "fracture_size": 6, "carrying_capacity": 3000, "growth_rate": 0.2, "maturity_age": 3, "seed": 1}'
   computed_outcomes:
     s07-autonomous-reproduction:
       result: PASS
@@ -200,8 +176,7 @@ runs:
       reconcile: regraded_from_runs_db
     _grader:
       version: s07-regrade-per-run-runsdb
-      note: Regraded each run against its OWN runs.db trajectory (the auto-evaluate re-grade collapsed
-        all runs to the latest simulation — known readout bug).
+      note: Regraded each run against its OWN runs.db trajectory (the auto-evaluate re-grade collapsed all runs to the latest simulation — known readout bug).
   provenance:
     params:
       carrying_capacity:
@@ -257,8 +232,7 @@ runs:
     kind: unknown
   env_id: b48b7dd8f14021e8
   variant: aggregation
-  params: '{"mode": "aggregation", "fracture_size": 6, "carrying_capacity": 3000, "growth_rate": 0.2,
-    "maturity_age": 3, "seed": 1}'
+  params: '{"mode": "aggregation", "fracture_size": 6, "carrying_capacity": 3000, "growth_rate": 0.2, "maturity_age": 3, "seed": 1}'
   computed_outcomes:
     s07-autonomous-reproduction:
       result: PASS
@@ -283,8 +257,7 @@ runs:
       reconcile: regraded_from_runs_db
     _grader:
       version: s07-regrade-per-run-runsdb
-      note: Regraded each run against its OWN runs.db trajectory (the auto-evaluate re-grade collapsed
-        all runs to the latest simulation — known readout bug).
+      note: Regraded each run against its OWN runs.db trajectory (the auto-evaluate re-grade collapsed all runs to the latest simulation — known readout bug).
   provenance:
     params:
       carrying_capacity:
@@ -337,8 +310,7 @@ runs:
     kind: unknown
   env_id: b48b7dd8f14021e8
   variant: mechanical-fragmentation
-  params: '{"mode": "mechanical_fragmentation", "fracture_size": 6, "carrying_capacity": 3000, "growth_rate":
-    0.2, "maturity_age": 3, "seed": 1}'
+  params: '{"mode": "mechanical_fragmentation", "fracture_size": 6, "carrying_capacity": 3000, "growth_rate": 0.2, "maturity_age": 3, "seed": 1}'
   computed_outcomes:
     s07-autonomous-reproduction:
       result: FAIL
@@ -363,8 +335,7 @@ runs:
       reconcile: regraded_from_runs_db
     _grader:
       version: s07-regrade-per-run-runsdb
-      note: Regraded each run against its OWN runs.db trajectory (the auto-evaluate re-grade collapsed
-        all runs to the latest simulation — known readout bug).
+      note: Regraded each run against its OWN runs.db trajectory (the auto-evaluate re-grade collapsed all runs to the latest simulation — known readout bug).
   provenance:
     params:
       carrying_capacity:
@@ -417,8 +388,7 @@ runs:
     kind: unknown
   env_id: b48b7dd8f14021e8
   variant: single-cell-bottleneck
-  params: '{"mode": "single_cell_bottleneck", "fracture_size": 6, "carrying_capacity": 3000, "growth_rate":
-    0.2, "maturity_age": 3, "seed": 1}'
+  params: '{"mode": "single_cell_bottleneck", "fracture_size": 6, "carrying_capacity": 3000, "growth_rate": 0.2, "maturity_age": 3, "seed": 1}'
   computed_outcomes:
     s07-autonomous-reproduction:
       result: PASS
@@ -443,8 +413,7 @@ runs:
       reconcile: regraded_from_runs_db
     _grader:
       version: s07-regrade-per-run-runsdb
-      note: Regraded each run against its OWN runs.db trajectory (the auto-evaluate re-grade collapsed
-        all runs to the latest simulation — known readout bug).
+      note: Regraded each run against its OWN runs.db trajectory (the auto-evaluate re-grade collapsed all runs to the latest simulation — known readout bug).
   provenance:
     params:
       carrying_capacity:
@@ -552,66 +521,47 @@ pipeline_gate:
 findings:
 - id: s07-autonomous-heritable-life-cycle
   status: confirms
-  statement: 'Under clonal incomplete separation, reproduction arises from growth + adhesion + fracture
-    with no imposed schedule: 8937 growth-driven reproduction events over 250 steps, offspring independently
-    viable (1.0), and a persistent-ID group lineage with parent-offspring heritability 0.85. An autonomous,
-    heritable multicellular life cycle emerges from mechanics alone.'
+  statement: 'Under clonal incomplete separation, reproduction arises from growth + adhesion + fracture with no imposed schedule: 8937 growth-driven reproduction events over 250 steps, offspring independently viable (1.0), and a persistent-ID group lineage with parent-offspring heritability 0.85. An autonomous, heritable multicellular life cycle emerges from mechanics alone.'
   evidence:
     from_test: s07-autonomous-reproduction
     observed: 8937
     from_run: clonal baseline, 250 steps, seed 1
-  inferential_scope: Reduced group-level life-cycle model (persistent-ID lineage over a logistic growth+fracture
-    dynamic); not explicit 3-D mechanics/CPM (that is S08). Viability has no offspring-mortality term,
-    so it measures 'offspring reach reproductive size'; heritability is the parent-offspring group-trait
-    correlation.
+  inferential_scope: Reduced group-level life-cycle model (persistent-ID lineage over a logistic growth+fracture dynamic); not explicit 3-D mechanics/CPM (that is S08). Viability has no offspring-mortality term, so it measures 'offspring reach reproductive size'; heritability is the parent-offspring group-trait correlation.
   provenance:
     kind: run
     run_ids:
     - viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576449__55a25b
 - id: s07-heritability-requires-clonality
   status: confirms
-  statement: 'The heritable life cycle is DISCRIMINATING on clonal incomplete separation: realized group
-    heritability is 0.85 under clonal reproduction but collapses to ~0.0 under aggregation (mixed-ancestry
-    propagules). Mere collective reproduction is not enough for a heritable group individual — clonal
-    incomplete separation is required.'
+  statement: 'The emergent life cycle is discriminating on clonal incomplete separation: realized group heritability is 0.85 under clonal reproduction but collapses to ~0.0 under aggregation (mixed-ancestry propagules). Collective reproduction alone is not sufficient for a heritable group individual — clonal incomplete separation is required.'
   evidence:
     from_test: s07-group-heritability
     observed: 0.0
     from_run: aggregation control vs clonal baseline
-  inferential_scope: Aggregation draws propagule traits from the population pool; the contrast isolates
-    ancestry structure as the cause of heritability.
+  inferential_scope: Aggregation draws propagule traits from the population pool; the contrast isolates ancestry structure as the cause of heritability.
   provenance:
     kind: run
     run_ids:
     - viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576449__55a25b
     - viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576484__ab5884
+  explanation: "The observed 0.0 is the aggregation control arm, not a failure of the claim. The test s07-group-heritability pre-registers a parent-offspring group-size correlation >0 under clonal mode and ~0 under the mixed-ancestry control, so an aggregation value sitting at the pass threshold is the predicted collapse that supplies the discriminating contrast: the claim arm passes (0.85 > 0) while the control falling to 0.0 is what identifies clonality as the cause of heritability. Adversarial read — the inference is weakest in two places. First, the 0.0 is close to a construction artifact: drawing propagule traits from the population pool mechanically severs the parent-offspring correlation, so part of the contrast reflects how the control is built rather than an independent result. Second, the 0.85 rests on a single seed (seed 1) in a reduced logistic-growth+fracture lineage model with persistent IDs and no offspring-mortality term, not explicit mechanics. It would be falsified by the clonal arm losing its positive heritability under added noise or carrying-capacity saturation, or by an aggregation arm that retained heritability through spatial assortment; multi-seed replication is needed before 0.85 is treated as robust. The named higher fidelity is S08's explicit 3-D / Cellular Potts mechanics, against which this reduced group-level correlation should be re-tested."
 - id: s07-reproduction-is-emergent-not-imposed
   status: confirms
-  statement: 'Reproduction here is genuinely EMERGENT, not a scheduled-fragmentation artifact: growth-driven
-    autonomous reproduction events number 8937 under clonal mechanics but 0 under the mechanical-fragmentation
-    null (where fracture is imposed on a fixed interval). The life cycle is produced by the mechanics,
-    not by an imposed reproductive schedule.'
+  statement: 'Reproduction here is genuinely emergent, not a scheduled-fragmentation artifact: growth-driven autonomous reproduction events number 8937 under clonal mechanics but 0 under the mechanical-fragmentation null (where fracture is imposed on a fixed interval). The life cycle is produced by the mechanics, not by an imposed reproductive schedule.'
   evidence:
     from_test: s07-autonomous-reproduction
     observed: 0
     from_run: mechanical-fragmentation null vs clonal baseline
-  inferential_scope: The imposed null shares all parameters except that fracture is scheduled; the contrast
-    isolates emergence.
+  inferential_scope: The imposed null shares all parameters except that fracture is scheduled; the contrast isolates emergence.
   provenance:
     kind: run
     run_ids:
     - viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576449__55a25b
     - viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576492__a41a6a
+  explanation: "The observed 0 is the mechanical-fragmentation null arm, not a failure of the claim. The test s07-autonomous-reproduction counts growth-driven connected-component splits tracked by persistent IDs (numerical remerging excluded) and pre-registers at least 3 such events under clonal mechanics; the null imposes fracture on a fixed schedule, so by construction no growth-driven split is counted and 0 is the predicted contrast that identifies the clonal life cycle as mechanically produced rather than scheduled (clonal arm 8937 >= 3; null arm 0). Adversarial read — the inference is weakest in two places. First, the 0 is close to a definitional artifact: the metric attributes events only to the growth-driven pathway, and the null routes every split through the imposed fracture operator, so part of the gap between 8937 and 0 reflects how 'autonomous' is counted rather than an independent absence of reproduction — the scheduled arm still produces propagules, it just cannot register them on this counter. Second, the 8937 rests on a single seed (seed 1) over 250 steps in a reduced logistic-growth + fracture lineage model with persistent IDs and no offspring-mortality term, not explicit physical mechanics. It would be falsified by a scheduled-fracture null that nevertheless logged growth-driven autonomous splits between its imposed events (a non-zero null), or by the clonal arm losing its large event count under multi-seed replication, added noise, or carrying-capacity saturation; multi-seed replication is needed before the 8937-vs-0 separation is treated as robust. The named higher fidelity is S08's explicit 3-D / Cellular Potts mechanics, where fracture should emerge from physical adhesion and stress rather than a logistic growth-plus-fracture-size rule, and against which this emergent-versus-imposed contrast should be re-tested."
 verdict: supported
 evidence_tier: mechanistic_prediction
-verdict_rationale: All three pre-registered acceptance criteria pass on the clonal claim arm (autonomous
-  reproduction 8937>=3, offspring viability 1.0>=0.5, heritability 0.85>0), and the discriminating controls
-  behave as predicted (heritability collapses under aggregation; autonomous reproduction is 0 under imposed
-  fragmentation). Reduced group-level model — first mechanistic evidence, not empirically calibrated to
-  propagule geometry.
+verdict_rationale: All three pre-registered acceptance criteria pass on the clonal claim arm (autonomous reproduction 8937>=3, offspring viability 1.0>=0.5, heritability 0.85>0), and the discriminating controls behave as predicted (heritability collapses under aggregation; autonomous reproduction is 0 under imposed fragmentation). Reduced group-level model — first mechanistic evidence, not empirically calibrated to propagule geometry.
 conclusion_logic:
-  if_primary_tests_pass: An autonomous, heritable multicellular life cycle emerges from growth+adhesion+fracture
-    under clonal incomplete separation; a heritable group individual requires clonality, and the reproduction
-    is emergent not imposed.
-  if_primary_tests_fail: Growth+adhesion+fracture do not by themselves yield a sustained autonomous life
-    cycle at these parameters; an imposed schedule or additional mechanism would be needed.
+  if_primary_tests_pass: An autonomous, heritable multicellular life cycle emerges from growth+adhesion+fracture under clonal incomplete separation; a heritable group individual requires clonality, and the reproduction is emergent not imposed.
+  if_primary_tests_fail: Growth+adhesion+fracture do not by themselves yield a sustained autonomous life cycle at these parameters; an imposed schedule or additional mechanism would be needed.

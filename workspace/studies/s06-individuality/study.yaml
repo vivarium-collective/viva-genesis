@@ -15,10 +15,23 @@ topic: multicellularity
 tags:
 - multicellularity
 concept: emergence of multicellularity
-question: Does generational group selection on a heritable adhesion trait produce a response that requires clonal group structure (evolutionary individuality)? (Q5)
-hypothesis: Group-level selection on adhesion yields a heritable multi-generation response in clonal groups that vanishes without selection (drift null) and is weakened when groups are mixed (non-clonal).
-claim: |-
-  Clonal group-level selection on a heritable adhesion set-point produces a multi-generation response: mean adhesion rises +0.22 on held-out seeds over 6 generations, beating the selection-off drift null and reaching the highest cohesion (toughness ~0.93). Clonality is needed for full trait transmission (heritability 1.0 clonal vs 0.5 mixed). Qualified: the clean selection-vs-drift margin is on the training seeds; on held-out seeds the drift null itself drifts up (~+0.10, a boundary artifact), narrowing the held-out margin to +0.12. Heritability is structural (set by the clonal/mixed encoding), not emergent - the emergent result is the selection response.
+question: Does generational group selection on a heritable adhesion trait produce a response that requires
+  clonal group structure (evolutionary individuality)? (Q5)
+hypothesis: Group-level selection on adhesion yields a heritable multi-generation response in clonal groups
+  that vanishes without selection (drift null) and is weakened when groups are mixed (non-clonal).
+claim: 'Clonal group-level selection on a heritable adhesion set-point produces a reproducible, among-group
+  selection response. The honest effect size is the selection-over-drift margin on held-out seeds: +0.12
+  (measured_value 0.1225) — because the drift null itself rises ~+0.10 on held-out seeds (a boundary reflection
+  of the [0,0.6] founder initialisation clipped to [0,1]), roughly half of the +0.22 gross clonal-selection
+  rise is drift. Clonality matters through the selection RESPONSE (clonal-selection +0.22 gross vs mixed-selection
+  +0.14), not through the heritability encoding, which is a structural input (1.0 clonal / 0.5 mixed),
+  not an emergent measurement. This demonstrates the among-group HALF of an individuality transition only:
+  the within-group Price term is 0.0000 in every arm (adhesion carries no within-group fitness advantage
+  under uniform growth), so the design shows an among-group selection response WITHOUT within-group conflict
+  — it does not exhibit the conflict suppression that an evolutionary-individuality transition classically
+  requires. Group toughness (~0.93, clonal-selection) is the selected quantity itself, not independent
+  corroboration. Qualified / provisional: +0.12 net margin on 3 held-out seeds, 6 generations, one CPM
+  backend (viva-cpm), 2D.'
 verdict: qualified
 confidence: provisional
 evidence_tier: mechanistic_prediction
@@ -27,7 +40,10 @@ gate_status: passed
 behavior_tests:
 - name: between-group-heritable-fitness-stable
   classification: primary
-  description: 'Out-of-sample (seeds 4-6): seed-mean adhesion response (mean_adhesion last - first emitted generation) of clonal+selection exceeds clonal drift null and is > 0. Secondary: heritability(clonal) > heritability(mixed) and mixed-sel response < clonal-sel response. Seeds 1-3 are characterization only.'
+  description: 'Out-of-sample (seeds 4-6): seed-mean adhesion response (mean_adhesion last - first emitted
+    generation) of clonal+selection exceeds clonal drift null and is > 0. Secondary: heritability(clonal)
+    > heritability(mixed) and mixed-sel response < clonal-sel response. Seeds 1-3 are characterization
+    only.'
 acceptance_criteria: []
 parent_studies:
 - study: s05-differentiation
@@ -272,13 +288,15 @@ controls:
   arms:
   - clonal-drift
   - mixed-drift
-  rationale: 'Same founding and reseeding, selection off: any adhesion change is drift/reseeding. The response must vanish here.'
+  rationale: 'Same founding and reseeding, selection off: any adhesion change is drift/reseeding. The
+    response must vanish here.'
 - name: mixed-adversarial-arm
   kind: adversarial
   arms:
   - mixed-sel
   - mixed-drift
-  rationale: 'Non-clonal groups dilute the heritable trait; tests whether clonality matters. See limitations: this works by trait dilution, not active within-group conflict.'
+  rationale: 'Non-clonal groups dilute the heritable trait; tests whether clonality matters. See limitations:
+    this works by trait dilution, not active within-group conflict.'
 alternative_hypotheses:
 - name: reseeding-artifact
   statement: The adhesion change is an artifact of the reseeding procedure, not selection.
@@ -290,25 +308,37 @@ alternative_hypotheses:
   statement: The response is specific to the seeds used to characterize it.
   excluded_by: held-out potts seeds 4-6 graded separately
 limitations:
-- 'Ruling R-S06-DILUTION: in the mixed arm the within_group Price term is ~0 because adhesion carries NO intrinsic within-group growth advantage under uniform growth; cheaters do not out-compete founders inside a patch. The mixed control therefore collapses heritability by TRAIT DILUTION (heritability toward ~0.5) and weakened among-group selection, NOT by active within-group conflict.'
+- 'Ruling R-S06-DILUTION: in the mixed arm the within_group Price term is ~0 because adhesion carries
+  NO intrinsic within-group growth advantage under uniform growth; cheaters do not out-compete founders
+  inside a patch. The mixed control therefore collapses heritability by TRAIT DILUTION (heritability toward
+  ~0.5) and weakened among-group selection, NOT by active within-group conflict.'
 - 'Short horizon: 6 generations, one CPM backend (viva-cpm), 2D, 3 seeds per split.'
-- Only provided mechanisms are modelled; no adhesion-linked fitness cost, so the study does not test conflict-mediated loss of individuality.
-- 'Drift-null boundary bias: founder adhesion is initialised in [0,0.6] and clipped to [0,1], so the selection-off random walk reflects upward (held-out drift +0.10 vs training -0.01). The clean selection-vs-drift margin is on training seeds (+0.33); the held-out margin (+0.12) is the selection effect net of this bias, since both arms share the clip.'
-- 'Heritability (1.0 clonal / 0.5 mixed) is structural — fixed by the clonal/mixed encoding — not an independent emergent measurement; the emergent quantity is the multi-generation response.'
+- Only provided mechanisms are modelled; no adhesion-linked fitness cost, so the study does not test conflict-mediated
+  loss of individuality.
+- 'Drift-null boundary bias: founder adhesion is initialised in [0,0.6] and clipped to [0,1], so the selection-off
+  random walk reflects upward (held-out drift +0.10 vs training -0.01). The clean selection-vs-drift margin
+  is on training seeds (+0.33); the held-out margin (+0.12) is the selection effect net of this bias,
+  since both arms share the clip.'
+- Heritability (1.0 clonal / 0.5 mixed) is structural — fixed by the clonal/mixed encoding — not an independent
+  emergent measurement; the emergent quantity is the multi-generation response.
 falsifiability:
 - Clonal selection response not exceeding the drift null on held-out seeds 4-6 overturns the claim.
 - A drift-arm response comparable to the selection arm indicates a reseeding artifact.
 - Heritability or response equal in clonal and mixed arms would show clonality is irrelevant.
 discovery_implications:
-- If supported, clonal group structure plus selection suffices for a heritable group-level response; whether non-clonal groups can sustain it depends on conflict mechanics not modelled here.
+- If supported, clonal group structure plus selection suffices for a heritable group-level response; whether
+  non-clonal groups can sustain it depends on conflict mechanics not modelled here.
 followup_study_proposals:
 - title: Adhesion-linked fitness cost (active within-group conflict)
-  rationale: Add a growth cost to adhesion so cheaters out-compete founders within a patch; then the within_group Price term becomes nonzero and the mixed arm tests conflict suppression, not only trait dilution (ruling R-S06-DILUTION).
+  rationale: Add a growth cost to adhesion so cheaters out-compete founders within a patch; then the within_group
+    Price term becomes nonzero and the mixed arm tests conflict suppression, not only trait dilution (ruling
+    R-S06-DILUTION).
 - title: Centred / symmetric adhesion init to remove the drift boundary bias
-  rationale: Initialise founder adhesion around 0.5 (or widen generations) so the selection-off random walk is unbiased, giving a cleaner held-out selection-vs-drift margin.
+  rationale: Initialise founder adhesion around 0.5 (or widen generations) so the selection-off random
+    walk is unbiased, giving a cleaner held-out selection-vs-drift margin.
 visualizations:
 - name: individuality
-  address: local:IndividualityViz
+  address: html:workspace/studies/s06-individuality/viz/individuality.html
   config:
     title: Clonal group selection evolves adhesion; the drift null and mixed arm are weaker
   covers:
@@ -316,15 +346,36 @@ visualizations:
   rendered: workspace/studies/s06-individuality/viz/individuality.html
 findings:
 - id: s06-adhesion-response-observation
-  statement: 'Seed-mean mean-adhesion response over 6 generations (held-out seeds 4-6 | training seeds 1-3): clonal+selection +0.224 | +0.324; clonal drift null +0.101 | -0.008; mixed+selection +0.138 | +0.096; mixed drift +0.101 | -0.008. Group toughness: clonal-sel ~0.93, clonal-drift ~0.82. All 24 runs completed; numbers from analysis/grade_individuality.py.'
+  statement: 'Seed-mean mean-adhesion response over 6 generations (held-out seeds 4-6 | training seeds
+    1-3): clonal+selection +0.224 | +0.324; clonal drift null +0.101 | -0.008; mixed+selection +0.138
+    | +0.096; mixed drift +0.101 | -0.008. Group toughness: clonal-sel ~0.93, clonal-drift ~0.82. All
+    24 runs completed; numbers from analysis/grade_individuality.py.'
   tier: observation
   status: completed
   kind: computational
   evidence_basis: predicted
   from_test: between-group-heritable-fitness-stable
   inferential_scope: 6 generations, 6 potts seeds per arm, one CPM backend (viva-cpm), 2D.
+  evidence:
+    from_run: viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c
+    from_test: between-group-heritable-fitness-stable
+  provenance:
+    kind: run
+    run_ids: &id001
+    - viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c
+    - viva_genesis.composites.multicellularity_world.s06_individuality__1794535336__40484f
+    - viva_genesis.composites.multicellularity_world.s06_individuality__1794535348__0238c7
+    - viva_genesis.composites.multicellularity_world.s06_individuality__1794535386__b732f6
+    - viva_genesis.composites.multicellularity_world.s06_individuality__1794535399__c6d910
+    - viva_genesis.composites.multicellularity_world.s06_individuality__1794535437__b2fae0
+    - viva_genesis.composites.multicellularity_world.s06_individuality__1794535450__d7778d
 - id: s06-price-partition-mechanism
-  statement: 'Mechanism: group fitness = largest-cluster toughness (reuses S04 fracture); the Price partition splits the group-adhesion change into among-group (Cov(w,z)) and within-group (E[w*dz]) terms. among_group is positive for selection arms and ~0 for drift; within_group is ~0 in EVERY arm because adhesion carries no intrinsic within-group growth advantage under uniform growth. Heritability (parent-offspring regression of group adhesion) is 1.0 clonal / 0.5 mixed, fixed by the clonal/mixed encoding (structural, not emergent).'
+  statement: 'Mechanism: group fitness = largest-cluster toughness (reuses S04 fracture); the Price partition
+    splits the group-adhesion change into among-group (Cov(w,z)) and within-group (E[w*dz]) terms. among_group
+    is positive for selection arms and ~0 for drift; within_group is ~0 in EVERY arm because adhesion
+    carries no intrinsic within-group growth advantage under uniform growth. Heritability (parent-offspring
+    regression of group adhesion) is 1.0 clonal / 0.5 mixed, fixed by the clonal/mixed encoding (structural,
+    not emergent).'
   tier: mechanism
   mechanism_origin: engineered
   status: completed
@@ -332,15 +383,35 @@ findings:
   evidence_basis: predicted
   from_test: between-group-heritable-fitness-stable
   inferential_scope: Engineered generational loop; Price terms computed, not validated against data.
+  evidence:
+    from_run: viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c
+    from_test: between-group-heritable-fitness-stable
+  provenance:
+    kind: run
+    run_ids: *id001
 - id: s06-individuality-interpretation
-  statement: 'Clonal group-level selection evolves a heritable adhesion increase (individuality emerges) that the drift null does not; clonality is required (mixed response attenuated, heritability halved). QUALIFIED — the clean selection-over-drift margin is on training seeds (+0.33); on held-out seeds the drift null drifts up ~+0.10 (boundary reflection of the [0,0.6] init), leaving a modest +0.12 margin. The mixed (non-clonal) control collapses heritability by trait DILUTION, not active within-group conflict (R-S06-DILUTION): with adhesion as the only trait, cheaters have no within-group fitness advantage.'
+  statement: 'Clonal group-level selection evolves a reproducible, heritable among-group adhesion increase
+    that the drift null does not — the among-group COMPONENT of an individuality transition, not individuality
+    itself. The honest held-out selection-over-drift margin is +0.12 (the drift null rises ~+0.10 on held-out
+    seeds, a boundary reflection of the [0,0.6] init); the clean +0.33 margin is on training seeds. Clonality
+    acts through the selection response (clonal-selection vs mixed-selection), not the structural 1.0/0.5
+    heritability encoding. The design models no within-group conflict: the within-group Price term is
+    0.0000 in every arm (R-S06-DILUTION — the mixed arm weakens the response by trait dilution, not active
+    conflict), so it cannot demonstrate the conflict suppression evolutionary individuality classically
+    requires.'
   tier: interpretation
   mechanism_origin: emergent
-  status: completed
+  status: qualified
   kind: computational
   evidence_basis: predicted
   from_test: between-group-heritable-fitness-stable
   inferential_scope: Seeds 4-6 held out; 6-generation horizon; 2D; one CPM backend; a-priori-fixed parameters.
+  evidence:
+    from_run: viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c
+    from_test: between-group-heritable-fitness-stable
+  provenance:
+    kind: run
+    run_ids: *id001
 runs:
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535183__6951b3
   status: completed
@@ -375,7 +446,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c
   status: completed
   timestamp: 1794535209.25572
@@ -408,7 +490,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: true
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535213__0ea233
   status: completed
   timestamp: 1794535221.7768278
@@ -442,7 +535,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535225__274dda
   status: completed
   timestamp: 1794535234.200713
@@ -476,7 +580,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535238__0be832
   status: completed
   timestamp: 1794535246.651038
@@ -510,7 +625,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535250__bd6c12
   status: completed
   timestamp: 1794535259.10148
@@ -544,7 +670,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535263__14ae45
   status: completed
   timestamp: 1794535271.534389
@@ -578,7 +715,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535275__b25975
   status: completed
   timestamp: 1794535284.010786
@@ -612,7 +760,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535288__1fd3a0
   status: completed
   timestamp: 1794535296.667777
@@ -646,7 +805,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535300__49315b
   status: completed
   timestamp: 1794535309.122923
@@ -680,7 +850,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535311__af048c
   status: completed
   timestamp: 1794535319.870708
@@ -714,7 +895,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535323__9d9f9d
   status: completed
   timestamp: 1794535332.2595992
@@ -748,7 +940,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535336__40484f
   status: completed
   timestamp: 1794535344.7023082
@@ -782,7 +985,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535348__0238c7
   status: completed
   timestamp: 1794535357.250514
@@ -816,7 +1030,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535361__a493c5
   status: completed
   timestamp: 1794535369.819639
@@ -850,7 +1075,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535373__583f8b
   status: completed
   timestamp: 1794535382.739082
@@ -884,7 +1120,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535386__b732f6
   status: completed
   timestamp: 1794535395.410635
@@ -918,7 +1165,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535399__c6d910
   status: completed
   timestamp: 1794535407.988817
@@ -952,7 +1210,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535412__219b5f
   status: completed
   timestamp: 1794535420.855259
@@ -986,7 +1255,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535424__0f12fc
   status: completed
   timestamp: 1794535433.47732
@@ -1020,7 +1300,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535437__b2fae0
   status: completed
   timestamp: 1794535446.0422568
@@ -1054,7 +1345,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535450__d7778d
   status: completed
   timestamp: 1794535458.562559
@@ -1088,7 +1390,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535462__73715a
   status: completed
   timestamp: 1794535471.066814
@@ -1122,7 +1435,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 - name: viva_genesis.composites.multicellularity_world.s06_individuality__1794535475__a5e03c
   status: completed
   timestamp: 1794535483.756039
@@ -1156,7 +1480,18 @@ runs:
       measured_value: 0.122451
       operator: cross_run
       evaluated_by: code
-      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True. train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness 0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000, toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within 0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among 0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability 1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010, heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response 0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3): response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+      detail: 'Out-of-sample (test seeds 4-6) primary criterion (clonal-sel response > clonal-drift and
+        > 0): True; secondary (clonal heritability > mixed and mixed-sel response < clonal-sel): True.
+        train clonal-sel (n=3): response 0.3243, heritability 1.000, among 0.0047, within 0.0000, toughness
+        0.976 | train clonal-drift (n=3): response -0.0078, heritability 1.000, among 0.0287, within 0.0000,
+        toughness 0.558 | train mixed-sel (n=3): response 0.0957, heritability 0.500, among 0.0005, within
+        0.0000, toughness 0.857 | train mixed-drift (n=3): response -0.0078, heritability 0.500, among
+        0.0052, within 0.0000, toughness 0.839 | test clonal-sel (n=3): response 0.2235, heritability
+        1.000, among 0.0116, within 0.0000, toughness 0.929 | test clonal-drift (n=3): response 0.1010,
+        heritability 1.000, among 0.0240, within 0.0000, toughness 0.821 | test mixed-sel (n=3): response
+        0.1376, heritability 0.500, among 0.0027, within 0.0000, toughness 0.893 | test mixed-drift (n=3):
+        response 0.1010, heritability 0.500, among 0.0018, within 0.0000, toughness 0.895'
+  canonical: false
 simulation_set:
 - name: baseline-baseline
   kind: single
@@ -1169,14 +1504,14 @@ simulation_set:
     generations: 6
     seed: 1
     n_steps: 6
-  metrics: &id001
+  metrics: &id002
   - mean_adhesion
   - heritability
   - among_group
   - within_group
   - mean_toughness
   - delta_adhesion
-  pass_fail_tests: &id002
+  pass_fail_tests: &id003
   - between-group-heritable-fitness-stable
 - name: clonal-drift-s1
   kind: single
@@ -1188,8 +1523,8 @@ simulation_set:
     seed: 1
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: mixed-sel-s1
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1200,8 +1535,8 @@ simulation_set:
     seed: 1
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: mixed-drift-s1
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1212,8 +1547,8 @@ simulation_set:
     seed: 1
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: clonal-sel-s2
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1224,8 +1559,8 @@ simulation_set:
     seed: 2
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: clonal-drift-s2
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1236,8 +1571,8 @@ simulation_set:
     seed: 2
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: mixed-sel-s2
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1248,8 +1583,8 @@ simulation_set:
     seed: 2
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: mixed-drift-s2
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1260,8 +1595,8 @@ simulation_set:
     seed: 2
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: clonal-sel-s3
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1272,8 +1607,8 @@ simulation_set:
     seed: 3
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: clonal-drift-s3
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1284,8 +1619,8 @@ simulation_set:
     seed: 3
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: mixed-sel-s3
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1296,8 +1631,8 @@ simulation_set:
     seed: 3
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: mixed-drift-s3
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1308,8 +1643,8 @@ simulation_set:
     seed: 3
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: clonal-sel-s4
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1320,8 +1655,8 @@ simulation_set:
     seed: 4
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: clonal-drift-s4
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1332,8 +1667,8 @@ simulation_set:
     seed: 4
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: mixed-sel-s4
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1344,8 +1679,8 @@ simulation_set:
     seed: 4
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: mixed-drift-s4
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1356,8 +1691,8 @@ simulation_set:
     seed: 4
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: clonal-sel-s5
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1368,8 +1703,8 @@ simulation_set:
     seed: 5
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: clonal-drift-s5
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1380,8 +1715,8 @@ simulation_set:
     seed: 5
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: mixed-sel-s5
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1392,8 +1727,8 @@ simulation_set:
     seed: 5
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: mixed-drift-s5
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1404,8 +1739,8 @@ simulation_set:
     seed: 5
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: clonal-sel-s6
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1416,8 +1751,8 @@ simulation_set:
     seed: 6
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: clonal-drift-s6
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1428,8 +1763,8 @@ simulation_set:
     seed: 6
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: mixed-sel-s6
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1440,8 +1775,8 @@ simulation_set:
     seed: 6
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 - name: mixed-drift-s6
   kind: single
   base_model: viva_genesis.composites.multicellularity_world.s06_individuality
@@ -1452,8 +1787,8 @@ simulation_set:
     seed: 6
     n_steps: 6
   status: ran
-  metrics: *id001
-  pass_fail_tests: *id002
+  metrics: *id002
+  pass_fail_tests: *id003
 pipeline_gate:
   gate_evaluator:
     result: blocked
@@ -1461,3 +1796,9 @@ pipeline_gate:
     - between-group-heritable-fitness-stable
     evaluated_by: code
     diverges_from_authored: false
+conclusion_logic:
+  if_primary_tests_pass: Clonal group-level selection yields a reproducible among-group adhesion response
+    exceeding its drift null (net +0.12 on held-out seeds) — a necessary among-group COMPONENT of an individuality
+    transition, not individuality itself (no within-group conflict is modelled).
+  if_primary_tests_fail: The held-out selection-over-drift margin is within the drift null — no among-group
+    selection response distinguishable from boundary drift.
