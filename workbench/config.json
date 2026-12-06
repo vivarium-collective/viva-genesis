@@ -1,6 +1,6 @@
 {
   "mode": "snapshot",
   "repo": "https://github.com/vivarium-collective/viva-genesis.git",
-  "commit": "36356775a62f5feb0a43dc8d8cf7ef1d058aee56",
-  "generated_from_ref": "main"
+  "commit": "dda90a709f5624fe685ce1115c751556b6b72059",
+  "generated_from_ref": "fix/s1-community-redundancy-viz"
 }
