@@ -87,7 +87,55 @@ executive:
     - study: s06-individuality
       behavior: between-group-heritable-fitness-stable
       result: passing
-    unmet: []
+    - study: s07-life-cycle
+      behavior: s07-emergent-reproduction
+      result: in-progress
+    - study: s08-architecture
+      behavior: s08-geometry-beats-adhesion
+      result: in-progress
+    - study: s09-metabolic-scales
+      behavior: s09-oxygen-size-trend
+      result: in-progress
+    - study: s10-cooperation
+      behavior: s10-cooperation-without-predation
+      result: in-progress
+    - study: s11-developmental-regulation
+      behavior: s11-evolved-fate-beats-controls
+      result: in-progress
+    - study: s12-physiological-transport
+      behavior: s12-transport-overcomes-constraint
+      result: in-progress
+    - study: s13-individuality-conflict
+      behavior: s13-group-selection-overcomes-conflict
+      result: in-progress
+    - study: s14-diversification
+      behavior: s14-stable-coexistence
+      result: in-progress
+    unmet:
+    - study: s07-life-cycle
+      behavior: s07-emergent-reproduction
+      result: in-progress
+    - study: s08-architecture
+      behavior: s08-geometry-beats-adhesion
+      result: in-progress
+    - study: s09-metabolic-scales
+      behavior: s09-oxygen-size-trend
+      result: in-progress
+    - study: s10-cooperation
+      behavior: s10-cooperation-without-predation
+      result: in-progress
+    - study: s11-developmental-regulation
+      behavior: s11-evolved-fate-beats-controls
+      result: in-progress
+    - study: s12-physiological-transport
+      behavior: s12-transport-overcomes-constraint
+      result: in-progress
+    - study: s13-individuality-conflict
+      behavior: s13-group-selection-overcomes-conflict
+      result: in-progress
+    - study: s14-diversification
+      behavior: s14-stable-coexistence
+      result: in-progress
     diverges_from_authored: false
   cycle: 2
 studies:
