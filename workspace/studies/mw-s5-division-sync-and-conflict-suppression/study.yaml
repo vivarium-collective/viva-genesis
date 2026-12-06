@@ -7,7 +7,7 @@ simulator:
   ref: 0.1.5
   registry: git
 question: Do division synchronization, copy-number segregation, and conflict suppression make host and partner a single heritable individual?
-claim:
+claim: "Faithful co-inheritance is retained at baseline — the settled symbiont-bearing lineage fraction is 0.61, above the 0.5 majority-retention bound — consistent with host and symbiont behaving as one heritable individual under default fidelity and loss. Investigating: baseline arm only; division-synchronization and conflict-suppression contrasts are not yet run."
 concept: morowitz-structural-and-integration-barriers
 topic: eukaryogenesis
 status: planned
@@ -310,3 +310,7 @@ pipeline_gate:
     blocked_by: []
     evaluated_by: code
     diverges_from_authored: false
+confidence: Investigating
+conclusion_logic:
+  if_primary_tests_pass: "Faithful co-inheritance is retained above the majority bound, consistent with host and symbiont forming a single heritable individual at the tested fidelity and loss."
+  if_primary_tests_fail: "Symbiont-bearing lineages fall below majority retention, so co-inheritance is not stable at the tested parameters; division-sync and conflict-suppression contrasts are needed to find where it is."

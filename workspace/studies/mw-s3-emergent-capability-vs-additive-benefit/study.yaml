@@ -7,7 +7,7 @@ simulator:
   ref: 0.1.5
   registry: git
 question: Does the partnership create a capability neither free-living partner sustains alone, or only an additive benefit?
-claim:
+claim: "Baseline multimetabolite exchange delivers a positive mutual benefit — the Liebig-limited minimum of the two reciprocally exchanged settled fluxes is 1.52 — a realized bidirectional exchange, not merely additive. Investigating: baseline arm only; the free-living and one-way controls that would separate emergent from additive capability are not yet run."
 concept: morowitz-structural-and-integration-barriers
 topic: eukaryogenesis
 status: planned
@@ -312,3 +312,7 @@ pipeline_gate:
     blocked_by: []
     evaluated_by: code
     diverges_from_authored: false
+confidence: Investigating
+conclusion_logic:
+  if_primary_tests_pass: "The partnership realizes a bidirectional exchange benefit (Liebig-minimum of the reciprocal fluxes > 0) — a mutual capability rather than a bare additive sum."
+  if_primary_tests_fail: "No realized mutual exchange benefit above the bound — the partnership would be additive at best; free-living and one-way controls are required to separate emergent from additive capability."

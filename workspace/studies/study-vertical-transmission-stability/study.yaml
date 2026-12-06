@@ -239,7 +239,8 @@ verdict_rationale: 'Discriminating campaign on proto_endosymbiosis_transmission:
 evidence_tier: mechanistic_prediction
 visualizations:
 - name: transmission-fan
-  address: local:TransmissionFanViz
+  address: html:workspace/studies/study-vertical-transmission-stability/viz/transmission-fan.html
   config:
     title: Establishment ≠ permanence — retention survives only below a conflict threshold
   rendered: workspace/studies/study-vertical-transmission-stability/viz/transmission-fan.html
+claim: "An established endosymbiosis is evolutionarily stable (retention 0.78) only when transmission fidelity and selective benefit outrun conflict and segregational loss; under high conflict it decays to 0.03 despite having established — establishment does not guarantee permanence. Investigating."

@@ -223,7 +223,8 @@ verdict_rationale: 'Bidirectional-syntrophy campaign: mutualistic_exchange_benef
 evidence_tier: mechanistic_prediction
 visualizations:
 - name: reciprocity-liebig
-  address: local:ReciprocityLiebigViz
+  address: html:workspace/studies/study-bidirectional-syntrophy/viz/reciprocity-liebig.html
   config:
     title: Reciprocity beyond proximity — the mutual benefit is capped at the scarcer flux
   rendered: workspace/studies/study-bidirectional-syntrophy/viz/reciprocity-liebig.html
+claim: "Obligate bidirectional syntrophy is proximity-dependent like the one-way case but adds a reciprocity constraint — the mutual benefit is capped at the scarcer flux, so balanced production gives 1.52 while asymmetric (B=0.2) gives only 0.30 at the same contact — syntrophy requires metabolic balance, not just proximity. Investigating: the automated re-grade of the balanced run diverges from this authored value (a known readout issue), so the verdict is not yet finalized."

@@ -7,7 +7,7 @@ simulator:
   ref: 0.1.5
   registry: git
 question: Across wall-present, wall-attenuated, wall-free-with-cortex, and wall-free-without-cortex arms, where does the cell gain the deformability to enclose a partner without osmotic rupture?
-claim:
+claim: "Membrane-intact enclosure is the majority baseline outcome (settled sealed fraction 0.64), but the lysis test fails honestly — the ruptured fraction is 0.27, above the 0.1 safe bound — so physical enclosure is achievable yet not low-lysis-safe at the default unwrap rate. Investigating: only the baseline arm has run; the matched wall-present/attenuated/free arms are not yet executed."
 concept: morowitz-structural-and-integration-barriers
 topic: eukaryogenesis
 status: planned
@@ -677,3 +677,7 @@ pipeline_gate:
     - mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability
     evaluated_by: code
     diverges_from_authored: false
+confidence: Investigating
+conclusion_logic:
+  if_primary_tests_pass: "Low-lysis, membrane-intact enclosure is achievable at the tested envelope parameters — the cell gains deformability without osmotic rupture."
+  if_primary_tests_fail: "Membrane-intact enclosure can be the majority outcome yet still fail the low-lysis bound (baseline: 0.64 sealed, 0.27 ruptured > 0.1), so deformability and osmotic survival are separable hurdles — the baseline envelope does not yet achieve safe enclosure, and the matched wall-present/attenuated/free arms are needed to locate where it does."

@@ -7,7 +7,7 @@ simulator:
   ref: 0.1.5
   registry: git
 question: Do the same conditions that select proximity also permit enclosure?
-claim:
+claim: "A self-reinforcing contact-plus-enclosure regime exists but is narrow — joint feasibility is 0.91 when exchange selects contact, adhesion overcomes the bending barrier, and the seal persists, collapsing to 0.07 when contact is not selected — so the coupled transition is feasible only when selection, sealing, and persistence align. Investigating."
 hypothesis: The selected-contact regime and the feasible-enclosure regime overlap (continuous bridge exists).
 concept: endosymbiosis transition bridge
 topic: eukaryogenesis
@@ -65,7 +65,7 @@ behavior_tests:
     value: 0.5
 visualizations:
 - name: coupling-overlap
-  address: local:CouplingOverlapViz
+  address: html:workspace/studies/study-contact-to-enclosure-coupling/viz/coupling-overlap.html
   config:
     title: A narrow joint-feasible regime — selection and enclosure must align
   rendered: workspace/studies/study-contact-to-enclosure-coupling/viz/coupling-overlap.html

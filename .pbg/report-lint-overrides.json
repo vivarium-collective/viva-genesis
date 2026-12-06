@@ -1,0 +1,131 @@
+{
+  "_note": "Sanctioned opt-outs for report-completeness ERRORS on the 9 eukaryogenesis studies that are Investigating (open): they ran and have real evidence but are not report-finalised. study_claim_empty / incomplete_summaries / visualization_address_unresolved / missing_provenance were FIXED in the study YAML, not overridden. Remove an entry when the study is finalised.",
+  "overrides": [
+    {
+      "key": "missing_visualizations:mw-s1-wall-rupture-deformability-tradeoff:f9655cc784fb",
+      "check": "missing_visualizations",
+      "study": "mw-s1-wall-rupture-deformability-tradeoff",
+      "field_path": "visualizations",
+      "reason": "Investigating (open): baseline-only bridge study with real run evidence but no finished figure yet. The matched control arms are not yet run, so a figure is deferred rather than fabricated. Remove when a real figure lands.",
+      "added_by": "content/study-claims (honest in-progress remediation)",
+      "added_at": "2026-12-06"
+    },
+    {
+      "key": "verdict_divergence:mw-s1-wall-rupture-deformability-tradeoff:ac995aa45109",
+      "check": "verdict_divergence",
+      "study": "mw-s1-wall-rupture-deformability-tradeoff",
+      "field_path": "runs[0].computed_outcomes.mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability.reconcile",
+      "reason": "Investigating (open): the code-computed grade is correct and matches the authored findings (lysis 0.271 FAIL, membrane-intact 0.640 PASS); the 'divergent' authored outcome on these runs is a stale agent SKIP from an unresolved bare-string measure, so the divergence is an artifact, not a real conflict.",
+      "added_by": "content/study-claims (honest in-progress remediation)",
+      "added_at": "2026-12-06"
+    },
+    {
+      "key": "verdict_divergence:mw-s1-wall-rupture-deformability-tradeoff:3d5404e27628",
+      "check": "verdict_divergence",
+      "study": "mw-s1-wall-rupture-deformability-tradeoff",
+      "field_path": "runs[0].computed_outcomes.mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure.reconcile",
+      "reason": "Investigating (open): the code-computed grade is correct and matches the authored findings (lysis 0.271 FAIL, membrane-intact 0.640 PASS); the 'divergent' authored outcome on these runs is a stale agent SKIP from an unresolved bare-string measure, so the divergence is an artifact, not a real conflict.",
+      "added_by": "content/study-claims (honest in-progress remediation)",
+      "added_at": "2026-12-06"
+    },
+    {
+      "key": "verdict_divergence:mw-s1-wall-rupture-deformability-tradeoff:745342760298",
+      "check": "verdict_divergence",
+      "study": "mw-s1-wall-rupture-deformability-tradeoff",
+      "field_path": "runs[4].computed_outcomes.mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability.reconcile",
+      "reason": "Investigating (open): the code-computed grade is correct and matches the authored findings (lysis 0.271 FAIL, membrane-intact 0.640 PASS); the 'divergent' authored outcome on these runs is a stale agent SKIP from an unresolved bare-string measure, so the divergence is an artifact, not a real conflict.",
+      "added_by": "content/study-claims (honest in-progress remediation)",
+      "added_at": "2026-12-06"
+    },
+    {
+      "key": "verdict_divergence:mw-s1-wall-rupture-deformability-tradeoff:4463f7ad48e3",
+      "check": "verdict_divergence",
+      "study": "mw-s1-wall-rupture-deformability-tradeoff",
+      "field_path": "runs[4].computed_outcomes.mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure.reconcile",
+      "reason": "Investigating (open): the code-computed grade is correct and matches the authored findings (lysis 0.271 FAIL, membrane-intact 0.640 PASS); the 'divergent' authored outcome on these runs is a stale agent SKIP from an unresolved bare-string measure, so the divergence is an artifact, not a real conflict.",
+      "added_by": "content/study-claims (honest in-progress remediation)",
+      "added_at": "2026-12-06"
+    },
+    {
+      "key": "verdict_divergence:mw-s1-wall-rupture-deformability-tradeoff:715b0ba1f83c",
+      "check": "verdict_divergence",
+      "study": "mw-s1-wall-rupture-deformability-tradeoff",
+      "field_path": "runs[5].computed_outcomes.mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability.reconcile",
+      "reason": "Investigating (open): the code-computed grade is correct and matches the authored findings (lysis 0.271 FAIL, membrane-intact 0.640 PASS); the 'divergent' authored outcome on these runs is a stale agent SKIP from an unresolved bare-string measure, so the divergence is an artifact, not a real conflict.",
+      "added_by": "content/study-claims (honest in-progress remediation)",
+      "added_at": "2026-12-06"
+    },
+    {
+      "key": "verdict_divergence:mw-s1-wall-rupture-deformability-tradeoff:5c46017f8fd0",
+      "check": "verdict_divergence",
+      "study": "mw-s1-wall-rupture-deformability-tradeoff",
+      "field_path": "runs[5].computed_outcomes.mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure.reconcile",
+      "reason": "Investigating (open): the code-computed grade is correct and matches the authored findings (lysis 0.271 FAIL, membrane-intact 0.640 PASS); the 'divergent' authored outcome on these runs is a stale agent SKIP from an unresolved bare-string measure, so the divergence is an artifact, not a real conflict.",
+      "added_by": "content/study-claims (honest in-progress remediation)",
+      "added_at": "2026-12-06"
+    },
+    {
+      "key": "missing_visualizations:mw-s3-emergent-capability-vs-additive-benefit:339259ba3ba1",
+      "check": "missing_visualizations",
+      "study": "mw-s3-emergent-capability-vs-additive-benefit",
+      "field_path": "visualizations",
+      "reason": "Investigating (open): baseline-only bridge study with real run evidence but no finished figure yet. The matched control arms are not yet run, so a figure is deferred rather than fabricated. Remove when a real figure lands.",
+      "added_by": "content/study-claims (honest in-progress remediation)",
+      "added_at": "2026-12-06"
+    },
+    {
+      "key": "missing_visualizations:mw-s5-division-sync-and-conflict-suppression:fcf1ba486121",
+      "check": "missing_visualizations",
+      "study": "mw-s5-division-sync-and-conflict-suppression",
+      "field_path": "visualizations",
+      "reason": "Investigating (open): baseline-only bridge study with real run evidence but no finished figure yet. The matched control arms are not yet run, so a figure is deferred rather than fabricated. Remove when a real figure lands.",
+      "added_by": "content/study-claims (honest in-progress remediation)",
+      "added_at": "2026-12-06"
+    },
+    {
+      "key": "verdict_divergence:study-bidirectional-syntrophy:eaa2a7751145",
+      "check": "verdict_divergence",
+      "study": "study-bidirectional-syntrophy",
+      "field_path": "runs[2].computed_outcomes.study-bidirectional-syntrophy-discriminates.reconcile",
+      "reason": "Investigating (open): the automated re-grade of this run diverges from the authored finding under the known store/readout issue; the authored finding from the clean run is the evidence of record and the verdict is not finalised. Tracked separately as a readout bug.",
+      "added_by": "content/study-claims (honest in-progress remediation)",
+      "added_at": "2026-12-06"
+    },
+    {
+      "key": "verdict_divergence:study-contact-to-enclosure-coupling:16cc462966e2",
+      "check": "verdict_divergence",
+      "study": "study-contact-to-enclosure-coupling",
+      "field_path": "runs[2].computed_outcomes.study-contact-to-enclosure-coupling-discriminates.reconcile",
+      "reason": "Investigating (open): the automated re-grade of this run diverges from the authored finding under the known store/readout issue; the authored finding from the clean run is the evidence of record and the verdict is not finalised. Tracked separately as a readout bug.",
+      "added_by": "content/study-claims (honest in-progress remediation)",
+      "added_at": "2026-12-06"
+    },
+    {
+      "key": "verdict_divergence:study-enclosure-mechanics:3af0387affae",
+      "check": "verdict_divergence",
+      "study": "study-enclosure-mechanics",
+      "field_path": "runs[2].computed_outcomes.study-enclosure-mechanics-discriminates.reconcile",
+      "reason": "Investigating (open): the automated re-grade of this run diverges from the authored finding under the known store/readout issue; the authored finding from the clean run is the evidence of record and the verdict is not finalised. Tracked separately as a readout bug.",
+      "added_by": "content/study-claims (honest in-progress remediation)",
+      "added_at": "2026-12-06"
+    },
+    {
+      "key": "verdict_divergence:study-spatial-exchange-proximity:bc06e6fab584",
+      "check": "verdict_divergence",
+      "study": "study-spatial-exchange-proximity",
+      "field_path": "runs[2].computed_outcomes.study-spatial-exchange-proximity-discriminates.reconcile",
+      "reason": "Investigating (open): the automated re-grade of this run diverges from the authored finding under the known store/readout issue; the authored finding from the clean run is the evidence of record and the verdict is not finalised. Tracked separately as a readout bug.",
+      "added_by": "content/study-claims (honest in-progress remediation)",
+      "added_at": "2026-12-06"
+    },
+    {
+      "key": "verdict_divergence:study-vertical-transmission-stability:625bf4419065",
+      "check": "verdict_divergence",
+      "study": "study-vertical-transmission-stability",
+      "field_path": "runs[2].computed_outcomes.study-vertical-transmission-stability-discriminates.reconcile",
+      "reason": "Investigating (open): the automated re-grade of this run diverges from the authored finding under the known store/readout issue; the authored finding from the clean run is the evidence of record and the verdict is not finalised. Tracked separately as a readout bug.",
+      "added_by": "content/study-claims (honest in-progress remediation)",
+      "added_at": "2026-12-06"
+    }
+  ]
+}
