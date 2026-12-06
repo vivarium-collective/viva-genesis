@@ -781,7 +781,7 @@ _save_viz('s05-differentiation', 'germ-soma', _render_one('local:Differentiation
 #
 # **Hypothesis.** Group-level selection on adhesion yields a heritable multi-generation response in clonal groups that vanishes without selection (drift null) and is weakened when groups are mixed (non-clonal).
 #
-# **Claim.** Clonal group-level selection on a heritable adhesion set-point produces a multi-generation response: mean adhesion rises +0.22 on held-out seeds over 6 generations, beating the selection-off drift null and reaching the highest cohesion (toughness ~0.93). Clonality is needed for full trait transmission (heritability 1.0 clonal vs 0.5 mixed). Qualified: the clean selection-vs-drift margin is on the training seeds; on held-out seeds the drift null itself drifts up (~+0.10, a boundary artifact), narrowing the held-out margin to +0.12. Heritability is structural (set by the clonal/mixed encoding), not emergent - the emergent result is the selection response.
+# **Claim.** Clonal group-level selection on a heritable adhesion set-point produces a reproducible, among-group selection response. The honest effect size is the selection-over-drift margin on held-out seeds: +0.12 (measured_value 0.1225) — because the drift null itself rises ~+0.10 on held-out seeds (a boundary reflection of the [0,0.6] founder initialisation clipped to [0,1]), roughly half of the +0.22 gross clonal-selection rise is drift. Clonality matters through the selection RESPONSE (clonal-selection +0.22 gross vs mixed-selection +0.14), not through the heritability encoding, which is a structural input (1.0 clonal / 0.5 mixed), not an emergent measurement. This demonstrates the among-group HALF of an individuality transition only: the within-group Price term is 0.0000 in every arm (adhesion carries no within-group fitness advantage under uniform growth), so the design shows an among-group selection response WITHOUT within-group conflict — it does not exhibit the conflict suppression that an evolutionary-individuality transition classically requires. Group toughness (~0.93, clonal-selection) is the selected quantity itself, not independent corroboration. Qualified / provisional: +0.12 net margin on 3 held-out seeds, 6 generations, one CPM backend (viva-cpm), 2D.
 
 # ### Parameters
 #
@@ -869,7 +869,7 @@ else:
 # **individuality**
 
 # individuality
-_save_viz('s06-individuality', 'individuality', _render_one('local:IndividualityViz', {'title': 'Clonal group selection evolves adhesion; the drift null and mixed arm are weaker'}, RUNS_DB, STUDY_YAML))
+_save_viz('s06-individuality', 'individuality', _render_one('html:workspace/studies/s06-individuality/viz/individuality.html', {'title': 'Clonal group selection evolves adhesion; the drift null and mixed arm are weaker'}, RUNS_DB, STUDY_YAML))
 
 # ### Acceptance criteria
 #

@@ -610,7 +610,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Claim</h2>
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="Clonal group-level selection on a heritable adhesion set-point produces a multi-generation response: mean adhesion rises +0.22 on held-out seeds over 6 generations, beating the selection-off drift null and reaching the highest cohesion (toughness ~0.93). Clonality is needed for full trait transmission (heritability 1.0 clonal vs 0.5 mixed). Qualified: the clean selection-vs-drift margin is on the training seeds; on held-out seeds the drift null itself drifts up (~+0.10, a boundary artifact), narrowing the held-out margin to +0.12. Heritability is structural (set by the clonal/mixed encoding), not emergent - the emergent result is the selection response." data-edit-multiline data-edit-label="Claim">Clonal group-level selection on a heritable adhesion set-point produces a multi-generation response: mean adhesion rises +0.22 on held-out seeds over 6 generations, beating the selection-off drift null and reaching the highest cohesion (toughness ~0.93). Clonality is needed for full trait transmission (heritability 1.0 clonal vs 0.5 mixed). Qualified: the clean selection-vs-drift margin is on the training seeds; on held-out seeds the drift null itself drifts up (~+0.10, a boundary artifact), narrowing the held-out margin to +0.12. Heritability is structural (set by the clonal/mixed encoding), not emergent - the emergent result is the selection response.</p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="Clonal group-level selection on a heritable adhesion set-point produces a reproducible, among-group selection response. The honest effect size is the selection-over-drift margin on held-out seeds: +0.12 (measured_value 0.1225) — because the drift null itself rises ~+0.10 on held-out seeds (a boundary reflection of the [0,0.6] founder initialisation clipped to [0,1]), roughly half of the +0.22 gross clonal-selection rise is drift. Clonality matters through the selection RESPONSE (clonal-selection +0.22 gross vs mixed-selection +0.14), not through the heritability encoding, which is a structural input (1.0 clonal / 0.5 mixed), not an emergent measurement. This demonstrates the among-group HALF of an individuality transition only: the within-group Price term is 0.0000 in every arm (adhesion carries no within-group fitness advantage under uniform growth), so the design shows an among-group selection response WITHOUT within-group conflict — it does not exhibit the conflict suppression that an evolutionary-individuality transition classically requires. Group toughness (~0.93, clonal-selection) is the selected quantity itself, not independent corroboration. Qualified / provisional: +0.12 net margin on 3 held-out seeds, 6 generations, one CPM backend (viva-cpm), 2D." data-edit-multiline data-edit-label="Claim">Clonal group-level selection on a heritable adhesion set-point produces a reproducible, among-group selection response. The honest effect size is the selection-over-drift margin on held-out seeds: +0.12 (measured_value 0.1225) — because the drift null itself rises ~+0.10 on held-out seeds (a boundary reflection of the [0,0.6] founder initialisation clipped to [0,1]), roughly half of the +0.22 gross clonal-selection rise is drift. Clonality matters through the selection RESPONSE (clonal-selection +0.22 gross vs mixed-selection +0.14), not through the heritability encoding, which is a structural input (1.0 clonal / 0.5 mixed), not an emergent measurement. This demonstrates the among-group HALF of an individuality transition only: the within-group Price term is 0.0000 in every arm (adhesion carries no within-group fitness advantage under uniform growth), so the design shows an among-group selection response WITHOUT within-group conflict — it does not exhibit the conflict suppression that an evolutionary-individuality transition classically requires. Group toughness (~0.93, clonal-selection) is the selected quantity itself, not independent corroboration. Qualified / provisional: +0.12 net margin on 3 held-out seeds, 6 generations, one CPM backend (viva-cpm), 2D.</p>
       
     </div>
 
@@ -674,6 +674,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
             <span class="finding-status-glyph">◆</span>
             <span class="finding-claim finding-statement" data-edit-kind="study" data-edit-field="findings[s06-adhesion-response-observation].statement" data-edit-value="Seed-mean mean-adhesion response over 6 generations (held-out seeds 4-6 | training seeds 1-3): clonal+selection +0.224 | +0.324; clonal drift null +0.101 | -0.008; mixed+selection +0.138 | +0.096; mixed drift +0.101 | -0.008. Group toughness: clonal-sel ~0.93, clonal-drift ~0.82. All 24 runs completed; numbers from analysis/grade_individuality.py." data-edit-multiline data-edit-label="Finding s06-adhesion-response-observation">Seed-mean mean-adhesion response over 6 generations (held-out seeds 4-6 | training seeds 1-3): clonal+selection +0.224 | +0.324; clonal drift null +0.101 | -0.008; mixed+selection +0.138 | +0.096; mixed drift +0.101 | -0.008. Group toughness: clonal-sel ~0.93, clonal-drift ~0.82. All 24 runs completed; numbers from analysis/grade_individuality.py.</span>
             
+            <span class="finding-chip">via <code>between-group-heritable-fitness-stable</code></span>
+            
           </summary>
           <div class="finding-drawer">
             <div class="finding-header">
@@ -681,6 +683,29 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
               <span class="finding-kind">computational</span>
               <span class="finding-status-text">completed literature</span>
             </div>
+            
+            
+            <div class="finding-evidence">
+              
+              
+              via test <a href="#bt-between-group-heritable-fitness-stable" onclick="_gotoStudyTab('audit','bt-between-group-heritable-fitness-stable');return false;"><code>between-group-heritable-fitness-stable</code></a> · 
+              in run <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c</code></a>
+              
+              
+            </div>
+            
+            
+            
+            
+            <div class="finding-traceability" style="font-size:0.84em;color:#475569;padding:4px 10px;margin:4px 0">
+              
+              
+              runs: <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535336__40484f"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535336__40484f</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535348__0238c7"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535348__0238c7</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535386__b732f6"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535386__b732f6</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535399__c6d910"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535399__c6d910</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535437__b2fae0"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535437__b2fae0</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535450__d7778d"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535450__d7778d</code></a>
+              
+            </div>
+            
+            
+            
             
             
             
@@ -704,6 +729,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
             <span class="finding-status-glyph">◆</span>
             <span class="finding-claim finding-statement" data-edit-kind="study" data-edit-field="findings[s06-price-partition-mechanism].statement" data-edit-value="Mechanism: group fitness = largest-cluster toughness (reuses S04 fracture); the Price partition splits the group-adhesion change into among-group (Cov(w,z)) and within-group (E[w*dz]) terms. among_group is positive for selection arms and ~0 for drift; within_group is ~0 in EVERY arm because adhesion carries no intrinsic within-group growth advantage under uniform growth. Heritability (parent-offspring regression of group adhesion) is 1.0 clonal / 0.5 mixed, fixed by the clonal/mixed encoding (structural, not emergent)." data-edit-multiline data-edit-label="Finding s06-price-partition-mechanism">Mechanism: group fitness = largest-cluster toughness (reuses S04 fracture); the Price partition splits the group-adhesion change into among-group (Cov(w,z)) and within-group (E[w*dz]) terms. among_group is positive for selection arms and ~0 for drift; within_group is ~0 in EVERY arm because adhesion carries no intrinsic within-group growth advantage under uniform growth. Heritability (parent-offspring regression of group adhesion) is 1.0 clonal / 0.5 mixed, fixed by the clonal/mixed encoding (structural, not emergent).</span>
             
+            <span class="finding-chip">via <code>between-group-heritable-fitness-stable</code></span>
+            
           </summary>
           <div class="finding-drawer">
             <div class="finding-header">
@@ -711,6 +738,29 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
               <span class="finding-kind">computational</span>
               <span class="finding-status-text">completed literature</span>
             </div>
+            
+            
+            <div class="finding-evidence">
+              
+              
+              via test <a href="#bt-between-group-heritable-fitness-stable" onclick="_gotoStudyTab('audit','bt-between-group-heritable-fitness-stable');return false;"><code>between-group-heritable-fitness-stable</code></a> · 
+              in run <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c</code></a>
+              
+              
+            </div>
+            
+            
+            
+            
+            <div class="finding-traceability" style="font-size:0.84em;color:#475569;padding:4px 10px;margin:4px 0">
+              
+              
+              runs: <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535336__40484f"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535336__40484f</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535348__0238c7"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535348__0238c7</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535386__b732f6"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535386__b732f6</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535399__c6d910"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535399__c6d910</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535437__b2fae0"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535437__b2fae0</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535450__d7778d"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535450__d7778d</code></a>
+              
+            </div>
+            
+            
+            
             
             
             
@@ -728,19 +778,44 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
       
       
       
-      <div class="finding-card finding-kind-computational finding-status-completed" id="finding-s06-individuality-interpretation">
+      <div class="finding-card finding-kind-computational finding-status-qualified" id="finding-s06-individuality-interpretation">
         <details class="finding-details">
           <summary class="finding-row">
             <span class="finding-status-glyph">◆</span>
-            <span class="finding-claim finding-statement" data-edit-kind="study" data-edit-field="findings[s06-individuality-interpretation].statement" data-edit-value="Clonal group-level selection evolves a heritable adhesion increase (individuality emerges) that the drift null does not; clonality is required (mixed response attenuated, heritability halved). QUALIFIED — the clean selection-over-drift margin is on training seeds (+0.33); on held-out seeds the drift null drifts up ~+0.10 (boundary reflection of the [0,0.6] init), leaving a modest +0.12 margin. The mixed (non-clonal) control collapses heritability by trait DILUTION, not active within-group conflict (R-S06-DILUTION): with adhesion as the only trait, cheaters have no within-group fitness advantage." data-edit-multiline data-edit-label="Finding s06-individuality-interpretation">Clonal group-level selection evolves a heritable adhesion increase (individuality emerges) that the drift null does not; clonality is required (mixed response attenuated, heritability halved). QUALIFIED — the clean selection-over-drift margin is on training seeds (+0.33); on held-out seeds the drift null drifts up ~+0.10 (boundary reflection of the [0,0.6] init), leaving a modest +0.12 margin. The mixed (non-clonal) control collapses heritability by trait DILUTION, not active within-group conflict (R-S06-DILUTION): with adhesion as the only trait, cheaters have no within-group fitness advantage.</span>
+            <span class="finding-claim finding-statement" data-edit-kind="study" data-edit-field="findings[s06-individuality-interpretation].statement" data-edit-value="Clonal group-level selection evolves a reproducible, heritable among-group adhesion increase that the drift null does not — the among-group COMPONENT of an individuality transition, not individuality itself. The honest held-out selection-over-drift margin is +0.12 (the drift null rises ~+0.10 on held-out seeds, a boundary reflection of the [0,0.6] init); the clean +0.33 margin is on training seeds. Clonality acts through the selection response (clonal-selection vs mixed-selection), not the structural 1.0/0.5 heritability encoding. The design models no within-group conflict: the within-group Price term is 0.0000 in every arm (R-S06-DILUTION — the mixed arm weakens the response by trait dilution, not active conflict), so it cannot demonstrate the conflict suppression evolutionary individuality classically requires." data-edit-multiline data-edit-label="Finding s06-individuality-interpretation">Clonal group-level selection evolves a reproducible, heritable among-group adhesion increase that the drift null does not — the among-group COMPONENT of an individuality transition, not individuality itself. The honest held-out selection-over-drift margin is +0.12 (the drift null rises ~+0.10 on held-out seeds, a boundary reflection of the [0,0.6] init); the clean +0.33 margin is on training seeds. Clonality acts through the selection response (clonal-selection vs mixed-selection), not the structural 1.0/0.5 heritability encoding. The design models no within-group conflict: the within-group Price term is 0.0000 in every arm (R-S06-DILUTION — the mixed arm weakens the response by trait dilution, not active conflict), so it cannot demonstrate the conflict suppression evolutionary individuality classically requires.</span>
+            
+            <span class="finding-chip">via <code>between-group-heritable-fitness-stable</code></span>
             
           </summary>
           <div class="finding-drawer">
             <div class="finding-header">
               <span class="finding-id">s06-individuality-interpretation</span>
               <span class="finding-kind">computational</span>
-              <span class="finding-status-text">completed literature</span>
+              <span class="finding-status-text">qualified literature</span>
             </div>
+            
+            
+            <div class="finding-evidence">
+              
+              
+              via test <a href="#bt-between-group-heritable-fitness-stable" onclick="_gotoStudyTab('audit','bt-between-group-heritable-fitness-stable');return false;"><code>between-group-heritable-fitness-stable</code></a> · 
+              in run <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c</code></a>
+              
+              
+            </div>
+            
+            
+            
+            
+            <div class="finding-traceability" style="font-size:0.84em;color:#475569;padding:4px 10px;margin:4px 0">
+              
+              
+              runs: <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535200__fbe63c</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535336__40484f"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535336__40484f</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535348__0238c7"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535348__0238c7</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535386__b732f6"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535386__b732f6</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535399__c6d910"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535399__c6d910</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535437__b2fae0"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535437__b2fae0</code></a>, <a href="#run-viva_genesis.composites.multicellularity_world.s06_individuality__1794535450__d7778d"><code>viva_genesis.composites.multicellularity_world.s06_individuality__1794535450__d7778d</code></a>
+              
+            </div>
+            
+            
+            
             
             
             
@@ -1748,6 +1823,26 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     
     
     
+    
+    <div class="decide-section" style="margin-top:18px">
+      <h3 class="overview-label">Conclusion logic — gate decision</h3>
+      
+      <div style="padding:10px 14px;background:#f0fdf4;border-left:4px solid #10b981;border-radius:4px;margin-bottom:8px">
+        <strong>✓ If primary tests pass:</strong>
+        
+        
+        
+      </div>
+      
+      
+      <div style="padding:10px 14px;background:#fef2f2;border-left:4px solid #dc2626;border-radius:4px">
+        <strong>✗ If primary tests fail:</strong>
+        
+        
+      </div>
+      
+    </div>
+    
 
     
     
@@ -1838,7 +1933,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
       
       <li style="display:flex;align-items:flex-start;gap:8px">
         <button type="button" class="action-btn study-finding-del" data-id="s06-individuality-interpretation" title="Delete finding" style="font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
-        <span>Clonal group-level selection evolves a heritable adhesion increase (individuality emerges) that the drift null does not; clonality is required (mixed response attenuated, heritability halved). QUALIFIED — the clean selection-over-drift margin is on training seeds (+0.33); on held-out seeds the drift null drifts up ~+0.10 (boundary reflection of the [0,0.6] init), leaving a modest +0.12 margin. The mixed (non-clonal) control collapses heritability by trait DILUTION, not active within-group conflict (R-S06-DILUTION): with adhesion as the only trait, cheaters have no within-group fitness advantage. <span class="muted small">(completed)</span></span>
+        <span>Clonal group-level selection evolves a reproducible, heritable among-group adhesion increase that the drift null does not — the among-group COMPONENT of an individuality transition, not individuality itself. The honest held-out selection-over-drift margin is +0.12 (the drift null rises ~+0.10 on held-out seeds, a boundary reflection of the [0,0.6] init); the clean +0.33 margin is on training seeds. Clonality acts through the selection response (clonal-selection vs mixed-selection), not the structural 1.0/0.5 heritability encoding. The design models no within-group conflict: the within-group Price term is 0.0000 in every arm (R-S06-DILUTION — the mixed arm weakens the response by trait dilution, not active conflict), so it cannot demonstrate the conflict suppression evolutionary individuality classically requires. <span class="muted small">(qualified)</span></span>
       </li>
       
     </ul>
@@ -1900,7 +1995,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "3fed692c0ca4dd5d3258bc2548294e9f8298f939", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/3fed692c0ca4dd5d3258bc2548294e9f8298f939", "branch": "main", "lockfile": "uv.lock@4e35baed2923", "generated_at": "2026-12-06 20:14 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "87044b23a179be045d34f7bd2da8ea142523c0cd", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/87044b23a179be045d34f7bd2da8ea142523c0cd", "branch": "main", "lockfile": "uv.lock@6a354bab2b99", "generated_at": "2026-12-06 20:51 UTC"} };</script>
 <script src="/assets/data-source.js"></script>
 <script src="/assets/backend-features.js"></script>
 <script src="/assets/rerun-link.js"></script>
