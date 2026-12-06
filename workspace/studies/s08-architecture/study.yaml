@@ -1,0 +1,69 @@
+schema_version: 4
+name: s08-architecture
+investigation: multicellularity
+simulator:
+  package: viva-genesis-sim
+  ref: 0.1.5
+  registry: git
+created: '2026-12-06'
+title: Evolution of multicellular architecture
+topic: multicellularity
+concept: emergence of multicellularity
+tags:
+- cycle-02
+- planned
+status: planned
+design_status: drafted
+simulation_status: not_run
+evaluation_status: not_evaluated
+gate_status: not_started
+question: Can selection evolve robust bodies through cell shape and branch topology rather than adhesion
+  alone?
+description: Build a 3D branching particle or mechanics backend; vary elongation, budding angle, adhesion,
+  packing and division timing. Compare adhesion-only evolution with geometry-enabled evolution. Anchor
+  to Bozdag 2023, Day 2024 and Tong 2025. Cross-check comparable CPM observables.
+claim: ''
+parent_studies:
+- study: s07-life-cycle
+  relation: builds-on
+- study: s04-morphomechanics
+  relation: builds-on
+behavior_tests:
+- name: s08-geometry-beats-adhesion
+  classification: primary
+  gate_class: acceptance_criterion
+  description: Geometry-enabled evolution predicts held-out changes in cluster size and mechanical response
+    better than adhesion-only; entanglement is distinguished from adhesion using ablations and uncertainty
+    intervals.
+  measure: geometry_vs_adhesion_size_gain
+  pass_if:
+    op: '>'
+    value: 0.0
+preregistered:
+  declared_before_runs: true
+  date: '2026-12-06'
+  criteria:
+  - test: s08-geometry-beats-adhesion
+    prior: Geometry-enabled evolution predicts held-out changes in cluster size and mechanical response
+      better than adhesion-only; entanglement is distinguished from adhesion using ablations and uncertainty
+      intervals.
+observables:
+- radius
+- packing_fraction
+- porosity
+- branch_entanglement
+- force_displacement
+- fragment_size_distribution
+baseline:
+- name: baseline
+  composite: viva_genesis.composites.multicellularity_architecture.multicellularity_architecture_3d
+  note: 'PLANNED (Cycle-02): composite to be built in viva-genesis-sim; see the Cycle-02 build plan. Not
+    yet implemented or run.'
+variants: []
+visualizations:
+- name: architecture-size-mechanics
+  status: stub
+  config:
+    title: 3D architecture — held-out cluster size and force-displacement, geometry-enabled vs adhesion-only
+  note: Planned figure (Design stage) — to be wired to a renderer once the model runs.
+confidence: Planned

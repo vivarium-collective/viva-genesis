@@ -1,0 +1,65 @@
+schema_version: 4
+name: s11-developmental-regulation
+investigation: multicellularity
+simulator:
+  package: viva-genesis-sim
+  ref: 0.1.5
+  registry: git
+created: '2026-12-06'
+title: Emergence of developmental regulation
+topic: multicellularity
+concept: emergence of multicellularity
+tags:
+- cycle-02
+- planned
+status: planned
+design_status: drafted
+simulation_status: not_run
+evaluation_status: not_evaluated
+gate_status: not_started
+question: Can environmental plasticity evolve into reliable developmental programs?
+description: Extend the SBML stemness / Boolean fate composite with mutable thresholds, feedback, memory
+  and extracellular signaling. Compare constitutive, inducible and inherited cell states under environmental
+  perturbations and reproduction. Use Volvox transcriptomics and regA/rlsD studies as COMPARATIVE constraints,
+  not direct yeast calibration.
+claim: ''
+parent_studies:
+- study: s05-differentiation
+  relation: builds-on
+behavior_tests:
+- name: s11-evolved-fate-beats-controls
+  classification: primary
+  gate_class: acceptance_criterion
+  description: Evolved regulation improves reproductive fitness over matched no-fate and random-fate controls,
+    survives held-out environments, and is not solely an imposed fate rule.
+  measure: evolved_fate_fitness_gain
+  pass_if:
+    op: '>'
+    value: 0.0
+preregistered:
+  declared_before_runs: true
+  date: '2026-12-06'
+  criteria:
+  - test: s11-evolved-fate-beats-controls
+    prior: Evolved regulation improves reproductive fitness over matched no-fate and random-fate controls,
+      survives held-out environments, and is not solely an imposed fate rule.
+observables:
+- fate_persistence
+- pattern_reproducibility
+- specialization_cost
+- cell_type_proportions
+- viable_descendants
+baseline:
+- name: baseline
+  composite: viva_genesis.composites.multicellularity_development.fate_regulation
+  note: 'PLANNED (Cycle-02): composite to be built in viva-genesis-sim; see the Cycle-02 build plan. Not
+    yet implemented or run.'
+variants: []
+visualizations:
+- name: fate-regulation-vs-controls
+  status: stub
+  config:
+    title: Developmental regulation — reproductive fitness of evolved fate vs no-fate / random-fate controls
+      across environments
+  note: Planned figure (Design stage) — to be wired to a renderer once the model runs.
+confidence: Planned

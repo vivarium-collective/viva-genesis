@@ -1,0 +1,66 @@
+schema_version: 4
+name: s12-physiological-transport
+investigation: multicellularity
+simulator:
+  package: viva-genesis-sim
+  ref: 0.1.5
+  registry: git
+created: '2026-12-06'
+title: Emergence of physiological transport
+topic: multicellularity
+concept: emergence of multicellularity
+tags:
+- cycle-02
+- planned
+status: planned
+design_status: drafted
+simulation_status: not_run
+evaluation_status: not_evaluated
+gate_status: not_started
+question: Can geometry, oxygen-binding molecules or metabolically generated flows overcome transport constraints?
+description: Couple 3D morphology, diffusion-advection, metabolism and porous-media or fluid mechanics.
+  Compare passive diffusion, molecular facilitation and metabolic advection individually and jointly.
+  Anchor to Narayanasamy 2025 and Wong 2025.
+claim: ''
+parent_studies:
+- study: s09-metabolic-scales
+  relation: builds-on
+- study: s03-transport-limits
+  relation: builds-on
+behavior_tests:
+- name: s12-transport-overcomes-constraint
+  classification: primary
+  gate_class: acceptance_criterion
+  description: Predict independent transport and growth observations and quantify which mechanisms (diffusion
+    / facilitation / advection) explain improvements, with conservation and resolution checks.
+  measure: transport_mechanism_growth_gain
+  pass_if:
+    op: '>'
+    value: 0.0
+preregistered:
+  declared_before_runs: true
+  date: '2026-12-06'
+  criteria:
+  - test: s12-transport-overcomes-constraint
+    prior: Predict independent transport and growth observations and quantify which mechanisms (diffusion
+      / facilitation / advection) explain improvements, with conservation and resolution checks.
+observables:
+- nutrient_penetration
+- velocity_field
+- growth_scaling
+- spatial_metabolic_activity
+- viable_biomass
+baseline:
+- name: baseline
+  composite: viva_genesis.composites.multicellularity_transport.physiological_transport
+  note: 'PLANNED (Cycle-02): composite to be built in viva-genesis-sim; see the Cycle-02 build plan. Not
+    yet implemented or run.'
+variants: []
+visualizations:
+- name: transport-mechanisms
+  status: stub
+  config:
+    title: Physiological transport — nutrient penetration and growth scaling for diffusion vs facilitation
+      vs advection
+  note: Planned figure (Design stage) — to be wired to a renderer once the model runs.
+confidence: Planned
