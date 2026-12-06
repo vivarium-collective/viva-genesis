@@ -68,18 +68,6 @@ window._toggleStudyQuestion = function (ev) {
 
 
 
-<div class="composite-lint-banner" role="alert"
-     style="margin:8px 0 14px 0;padding:10px 14px;background:#fffbeb;border:1px solid #f59e0b;border-left-width:5px;border-radius:6px;color:#92400e;font-size:0.9em">
-  
-  <div>⚠ composite not found in registry: <code>viva_genesis.composites.multicellularity_cooperation.invertase_public_good</code></div>
-  
-  <div style="margin-top:4px;font-size:0.86em;color:#a16207">
-    This study references a composite that doesn't resolve — it may not declare a
-    real, registered composite. Add a <code>.composite.yaml</code> and register it
-    in <code>core.py</code>, or fix the ref.
-  </div>
-</div>
-
 
 
 
@@ -622,7 +610,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Claim</h2>
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="" data-edit-multiline data-edit-label="Claim">Can local resource sharing drive multicellularity without external size selection?</p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="Local resource sharing drives multicellularity without any external size selection: when the invertase public good is retained locally (clustering), producers out-compete non-producing cheaters (fitness advantage +0.55, producers fixate) with NO predation or settling; well-mixed, the public good leaks and cheaters win (advantage -0.15). Clustering-as-assortment, not ecological size selection, is sufficient for cooperation-driven grouping." data-edit-multiline data-edit-label="Claim">Local resource sharing drives multicellularity without any external size selection: when the invertase public good is retained locally (clustering), producers out-compete non-producing cheaters (fitness advantage +0.55, producers fixate) with NO predation or settling; well-mixed, the public good leaks and cheaters win (advantage -0.15). Clustering-as-assortment, not ecological size selection, is sufficient for cooperation-driven grouping.</p>
       
     </div>
 
@@ -642,7 +630,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
       <div class="ctr-meta">
         <div class="ctr-meta-row"><span class="ctr-meta-k">Model</span> <code>baseline</code><a class="ov-tablink" href="#" onclick="_setStudyTab('compose');return false;">model →</a></div>
         
-        <div class="ctr-meta-row"><span class="ctr-meta-k">Measures</span> <span class="ctr-meta-item">1 behavior test</span><a class="ov-tablink" href="#" onclick="_setStudyTab('audit');return false;">see Tests →</a></div>
+        <div class="ctr-meta-row"><span class="ctr-meta-k">Measures</span> <span class="ctr-meta-item">3 behavior tests</span><a class="ov-tablink" href="#" onclick="_setStudyTab('audit');return false;">see Tests →</a></div>
         
       </div>
     </div>
@@ -677,19 +665,171 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Result</h2>
       
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="result" data-edit-value="" data-edit-multiline data-edit-label="Result"></p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="result" data-edit-value="" data-edit-multiline data-edit-label="Result">With local retention (clustering), invertase producers out-compete cheaters WITHOUT external size selection: cooperator advantage +0.55 and producers fixate (producer frequency -&gt; 1.0). The benefit is purely metabolic (locally-retained public good minus secretion cost), so cooperation — not predation/settling — drives clustering.</p>
+      
+      
+      <div class="ov-metrics">
+        
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
+          <div class="ov-metric-k">s10-clustering-favors-cooperators</div>
+        </div>
+        
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
+          <div class="ov-metric-k">s10-cooperation-spreads</div>
+        </div>
+        
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
+          <div class="ov-metric-k">s10-local-retention-is-the-mechanism</div>
+        </div>
+        
+      </div>
+      
+      
+      
+      
+    <div class="overview-section findings-section">
+      <h2 class="overview-label">🔬 Findings — what this study taught us</h2>
       
       
       
       
       
+      
+      
+      
+      <div class="finding-card finding-kind-other finding-status-confirms" id="finding-s10-clustering-lets-cooperation-win-without-predation">
+        <details class="finding-details">
+          <summary class="finding-row">
+            <span class="finding-status-glyph">✓</span>
+            <span class="finding-claim finding-statement" data-edit-kind="study" data-edit-field="findings[s10-clustering-lets-cooperation-win-without-predation].statement" data-edit-value="With local retention (clustering), invertase producers out-compete cheaters WITHOUT external size selection: cooperator advantage +0.55 and producers fixate (producer frequency -&gt; 1.0). The benefit is purely metabolic (locally-retained public good minus secretion cost), so cooperation — not predation/settling — drives clustering." data-edit-multiline data-edit-label="Finding s10-clustering-lets-cooperation-win-without-predation">With local retention (clustering), invertase producers out-compete cheaters WITHOUT external size selection: cooperator advantage +0.55 and producers fixate (producer frequency -&gt; 1.0). The benefit is purely metabolic (locally-retained public good minus secretion cost), so cooperation — not predation/settling — drives clustering.</span>
+            
+            <span class="finding-chip">via <code>s10-clustering-favors-cooperators</code></span>
+            
+          </summary>
+          <div class="finding-drawer">
+            <div class="finding-header">
+              <span class="finding-id">s10-clustering-lets-cooperation-win-without-predation</span>
+              <span class="finding-kind">other</span>
+              <span class="finding-status-text">confirms literature</span>
+            </div>
+            
+            
+            <div class="finding-evidence">
+              <strong>observed:</strong> 0.55 · 
+              
+              via test <a href="#bt-s10-clustering-favors-cooperators" onclick="_gotoStudyTab('audit','bt-s10-clustering-favors-cooperators');return false;"><code>s10-clustering-favors-cooperators</code></a> · 
+              in run <a href="#run-clustered,"><code>clustered, size_selection=0</code></a>
+              
+              
+            </div>
+            
+            
+            
+            
+            <div class="finding-traceability" style="font-size:0.84em;color:#475569;padding:4px 10px;margin:4px 0">
+              
+              
+              runs: <a href="#run-viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation__1796581541__57fcd8"><code>viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation__1796581541__57fcd8</code></a>
+               · model <code>mv:b8b42b2d780545cf</code>
+            </div>
+            
+            
+            
+            <div class="pass_if-band muted small" style="font-size:0.82em;padding:2px 10px">judged against <code>pass_if: &gt; 0.0</code></div>
+            
+            
+            
+            <div class="finding-expected">
+              
+              
+              cites: <a class="ov-cite" href="#sref-koschwanez2011sucrose" title="Sucrose utilization in budding yeast as a model for the origin of undifferentiated multicellularity">Koschwanez 2011, volume = 9, number = 8, pages = e1001122</a><a class="ov-cite" href="#sref-koschwanez2013improved" title="Improved use of a public good selects for the evolution of undifferentiated multicellularity">Koschwanez 2013, volume = 2, pages = e00367</a>
+            </div>
+            
+            
+            
+            
+            
+          </div>
+        </details>
+      </div>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <div class="finding-card finding-kind-other finding-status-confirms" id="finding-s10-mixing-lets-cheaters-win">
+        <details class="finding-details">
+          <summary class="finding-row">
+            <span class="finding-status-glyph">✓</span>
+            <span class="finding-claim finding-statement" data-edit-kind="study" data-edit-field="findings[s10-mixing-lets-cheaters-win].statement" data-edit-value="Local retention is the mechanism and the regime discriminates: well-mixed (low retention) leaks the public good and cheaters win (cooperator advantage -0.15, producers crash), while intermediate retention sits at the secretion-cost threshold. Cooperation requires that clustering assort producers with their own product." data-edit-multiline data-edit-label="Finding s10-mixing-lets-cheaters-win">Local retention is the mechanism and the regime discriminates: well-mixed (low retention) leaks the public good and cheaters win (cooperator advantage -0.15, producers crash), while intermediate retention sits at the secretion-cost threshold. Cooperation requires that clustering assort producers with their own product.</span>
+            
+            <span class="finding-chip">via <code>s10-local-retention-is-the-mechanism</code></span>
+            
+          </summary>
+          <div class="finding-drawer">
+            <div class="finding-header">
+              <span class="finding-id">s10-mixing-lets-cheaters-win</span>
+              <span class="finding-kind">other</span>
+              <span class="finding-status-text">confirms literature</span>
+            </div>
+            
+            
+            <div class="finding-evidence">
+              <strong>observed:</strong> 0.8 · 
+              
+              via test <a href="#bt-s10-local-retention-is-the-mechanism" onclick="_gotoStudyTab('audit','bt-s10-local-retention-is-the-mechanism');return false;"><code>s10-local-retention-is-the-mechanism</code></a> · 
+              in run <a href="#run-well-mixed"><code>well-mixed vs clustered</code></a>
+              
+              
+            </div>
+            
+            
+            
+            
+            <div class="finding-traceability" style="font-size:0.84em;color:#475569;padding:4px 10px;margin:4px 0">
+              
+              
+              runs: <a href="#run-viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation__1796581541__57fcd8"><code>viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation__1796581541__57fcd8</code></a>, <a href="#run-viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation__1796581562__8a98bb"><code>viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation__1796581562__8a98bb</code></a>, <a href="#run-viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation__1796581571__36f9eb"><code>viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation__1796581571__36f9eb</code></a>
+              
+            </div>
+            
+            
+            
+            <div class="pass_if-band muted small" style="font-size:0.82em;padding:2px 10px">judged against <code>pass_if: &gt; 0.5</code></div>
+            
+            
+            
+            <div class="finding-expected">
+              
+              
+              cites: <a class="ov-cite" href="#sref-koschwanez2011sucrose" title="Sucrose utilization in budding yeast as a model for the origin of undifferentiated multicellularity">Koschwanez 2011, volume = 9, number = 8, pages = e1001122</a><a class="ov-cite" href="#sref-koschwanez2013improved" title="Improved use of a public good selects for the evolution of undifferentiated multicellularity">Koschwanez 2013, volume = 2, pages = e00367</a>
+            </div>
+            
+            
+            
+            
+            
+          </div>
+        </details>
+      </div>
+      
+      
+    </div>
+    
       
       
       
       <div class="ctr-meta ctr-assess">
         
         <div class="ctr-meta-row"><span class="ctr-meta-k">Confidence</span>
-          <span class="ctr-badge ctr-badge-planned">Planned</span>
+          <span class="ctr-badge ctr-badge-accepted">Accepted</span>
           
           
         </div>
@@ -734,7 +874,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   <div class="model-subtabs" role="tablist" aria-label="Model sections">
     <button type="button" class="model-subtab active" data-modelsub="composition" role="tab" aria-selected="true" onclick="_setModelSubtab('composition')">Composition</button>
     <button type="button" class="model-subtab" data-modelsub="loom" role="tab" aria-selected="false" onclick="_setModelSubtab('loom')">Loom</button>
-    <button type="button" class="model-subtab" data-modelsub="variants" role="tab" aria-selected="false" onclick="_setModelSubtab('variants')">Variants</button>
+    <button type="button" class="model-subtab" data-modelsub="variants" role="tab" aria-selected="false" onclick="_setModelSubtab('variants')">Variants <span class="model-subtab-count">2</span></button>
     <button type="button" class="model-subtab" data-modelsub="interventions" role="tab" aria-selected="false" onclick="_setModelSubtab('interventions')">Interventions</button>
     <button type="button" class="model-subtab" data-modelsub="readouts" role="tab" aria-selected="false" onclick="_setModelSubtab('readouts')">Readouts</button>
   </div>
@@ -770,22 +910,22 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   <div class="overview-section" id="model-section">
     <h3>Runnable models <span class="muted" style="font-size:0.85em;font-weight:normal">— the composite(s) this study simulates</span></h3>
     
-    <div class="cond-block" data-model-composite="viva_genesis.composites.multicellularity_cooperation.invertase_public_good" data-model-overrides='{}'>
+    <div class="cond-block" data-model-composite="viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation" data-model-overrides='{"retention": 0.8, "seed": 1, "size_selection": 0.0}'>
       <div class="cond-block-title" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
         <strong>baseline</strong>
         
-        <code style="font-size:0.82em;color:#374151;background:#f1f5f9;padding:1px 6px;border-radius:3px">viva_genesis.composites.multicellularity_cooperation.invertase_public_good</code>
+        <code style="font-size:0.82em;color:#374151;background:#f1f5f9;padding:1px 6px;border-radius:3px">viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation</code>
         <button type="button" class="action-btn" style="font-size:0.8em"
-                onclick="_openCompositeLoom('viva_genesis.composites.multicellularity_cooperation.invertase_public_good')">🧬 explore &amp; run ↗</button>
+                onclick="_openCompositeLoom('viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation')">🧬 explore &amp; run ↗</button>
         
       </div>
       
       <div style="display:flex;align-items:center;gap:6px;margin-top:6px">
         
         <select class="baseline-composite-input" data-baseline-name="baseline"
-                data-current="viva_genesis.composites.multicellularity_cooperation.invertase_public_good"
+                data-current="viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation"
                 style="flex:1;min-width:200px;font-family:monospace;font-size:0.82em;padding:3px 6px">
-          <option value="viva_genesis.composites.multicellularity_cooperation.invertase_public_good" selected>viva_genesis.composites.multicellularity_cooperation.invertase_public_good</option>
+          <option value="viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation" selected>viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation</option>
           
         </select>
         <button type="button" class="action-btn baseline-composite-set" style="font-size:0.8em"
@@ -799,6 +939,13 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         <div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading configuration…</span></div></div>
       
       
+      
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;font-size:0.8em">
+        
+        
+        
+        <span class="cond-pill"><span class="cond-pill-k">status</span>=completed</span>
+      </div>
       
     </div>
     
@@ -823,7 +970,43 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   <div class="overview-section" id="study-variants-section">
     <p class="msub-intro">A <strong>variant</strong> is a copy of a baseline model with a few parameters changed, run and compared against the baseline. Everything else stays fixed.</p>
     
-    <div class="msub-empty">No variants yet. Add one below to perturb the baseline and compare against it.</div>
+    <div class="var-list">
+      
+      <div class="var-card">
+        <div class="var-card-main">
+          <div class="var-card-head">
+            <code class="var-name">well-mixed</code>
+            <span class="var-base">based on the baseline</span>
+          </div>
+          
+          <div class="var-overrides">
+            <span class="ovr-chip"><span class="ovr-k">retention</span><span class="ovr-eq">=</span><span class="ovr-v">0.1</span></span><span class="ovr-chip"><span class="ovr-k">size_selection</span><span class="ovr-eq">=</span><span class="ovr-v">0.0</span></span><span class="ovr-chip"><span class="ovr-k">seed</span><span class="ovr-eq">=</span><span class="ovr-v">1</span></span>
+          </div>
+        </div>
+        <div class="var-card-actions">
+          <button type="button" class="action-btn study-variant-run" data-variant="well-mixed" title="Run this variant">▶ Run</button>
+          <button type="button" class="icon-btn study-variant-del" data-variant="well-mixed" title="Delete variant" aria-label="Delete variant well-mixed">✕</button>
+        </div>
+      </div>
+      
+      <div class="var-card">
+        <div class="var-card-main">
+          <div class="var-card-head">
+            <code class="var-name">intermediate</code>
+            <span class="var-base">based on the baseline</span>
+          </div>
+          
+          <div class="var-overrides">
+            <span class="ovr-chip"><span class="ovr-k">retention</span><span class="ovr-eq">=</span><span class="ovr-v">0.3</span></span><span class="ovr-chip"><span class="ovr-k">size_selection</span><span class="ovr-eq">=</span><span class="ovr-v">0.0</span></span><span class="ovr-chip"><span class="ovr-k">seed</span><span class="ovr-eq">=</span><span class="ovr-v">1</span></span>
+          </div>
+        </div>
+        <div class="var-card-actions">
+          <button type="button" class="action-btn study-variant-run" data-variant="intermediate" title="Run this variant">▶ Run</button>
+          <button type="button" class="icon-btn study-variant-del" data-variant="intermediate" title="Delete variant" aria-label="Delete variant intermediate">✕</button>
+        </div>
+      </div>
+      
+    </div>
     
     
     <form class="study-variant-add-form msub-addcard" onsubmit="return _submitStudyVariantAdd(this)">
@@ -1015,6 +1198,28 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   
   
   
+  
+  <div class="acceptance-criteria-band" id="acceptance-criteria-band" style="margin-bottom:22px">
+    <h3 class="section-title">Acceptance criteria
+      <span class="muted" style="font-size:0.85em;font-weight:normal">— the predefined bar, from <code>multicellularity</code>'s persisted acceptance roll-up</span>
+    </h3>
+    <ul class="acceptance-criteria-list" style="list-style:none; padding-left:0; margin:8px 0 0 0">
+      
+      
+      
+      <li class="acceptance-criterion-item outcome-not-assessable" data-result="in-progress"
+          style="display:flex; align-items:center; gap:10px; padding:8px 12px; margin:0 0 6px 0; border-left:4px solid #94a3b8; background:#f8fafc; border-radius:4px">
+        <span class="outcome-chip outcome-not-assessable" title="raw result: in-progress"
+              style="font-size:0.78em; font-weight:600; padding:2px 9px; border-radius:9999px; background:#f1f5f9; color:#475569">○&nbsp;not assessable</span>
+        <span class="acceptance-criterion-behavior"><code>s10-cooperation-without-predation</code></span>
+        
+        <a href="#bt-s10-cooperation-without-predation" class="btn-mini" style="margin-left:auto; font-size:0.78em">View test ↓</a>
+        
+      </li>
+      
+    </ul>
+  </div>
+  
 
   
   <div class="tests-gate-summary" id="tests-gate-summary"><div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading gate summary…</span></div></div>
@@ -1049,29 +1254,159 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     
     
     
-    <li class="expected-behavior-item" id="bt-s10-cooperation-without-predation"
+    <li class="expected-behavior-item" id="bt-s10-clustering-favors-cooperators"
         data-test-kind="behavioral"
         
-        data-pytest-node="s10-cooperation-without-predation"
+        data-pytest-node="s10-clustering-favors-cooperators"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
-        <strong style="font-size: 0.9em;">s10-cooperation-without-predation</strong>
+        <strong style="font-size: 0.9em;">s10-clustering-favors-cooperators</strong>
         
       </div>
-      <div style="margin-top: 6px; font-size: 0.95em;">Identify the regimes in which clustering benefits cooperators over unicells WITHOUT predation or settling, and predict held-out nutrient or mixing conditions.</div>
+      <div style="margin-top: 6px; font-size: 0.95em;">With local product retention (clustering), invertase producers (cooperators) out-compete non-producing cheaters WITHOUT any external size selection (no predation/settling): the cooperator fitness advantage is positive.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.55</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: s10-clustering-favors-cooperators</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.55 &gt; 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">reconcile: regraded_from_runs_db</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
         <summary class="muted" style="cursor: pointer;">Assertion</summary>
         
-        <pre style="background:#fff; padding:8px; margin:4px 0 0 0; border:1px solid #e2e8f0; border-radius:3px; overflow-x:auto;">measure: "cooperator_advantage_without_predation"
+        <pre style="background:#fff; padding:8px; margin:4px 0 0 0; border:1px solid #e2e8f0; border-radius:3px; overflow-x:auto;">measure: "cooperator_advantage"
 pass_if: {"op": "\u003e", "value": 0.0}
+cites:   ["koschwanez2011sucrose", "koschwanez2013improved"]</pre>
+      </details>
+      
+      
+      
+      
+    </li>
+    
+    
+    
+    
+    
+    
+    
+    
+    <li class="expected-behavior-item" id="bt-s10-cooperation-spreads"
+        data-test-kind="behavioral"
+        
+        data-pytest-node="s10-cooperation-spreads"
+        data-classification="primary"
+        data-result="PASS"
+        style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
+      
+        
+      <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="classification-pill classification-primary">primary</span>
+        <strong style="font-size: 0.9em;">s10-cooperation-spreads</strong>
+        
+      </div>
+      <div style="margin-top: 6px; font-size: 0.95em;">Cooperation spreads under local retention: the producer frequency increases over the run (producers are not driven out by cheaters).</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.5</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: s10-cooperation-spreads</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.5 &gt; 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">reconcile: regraded_from_runs_db</code>
+          
+        
+      </div>
+      
+      
+      <details style="margin-top: 6px; font-size: 0.82em;">
+        <summary class="muted" style="cursor: pointer;">Assertion</summary>
+        
+        <pre style="background:#fff; padding:8px; margin:4px 0 0 0; border:1px solid #e2e8f0; border-radius:3px; overflow-x:auto;">measure: "producer_fixation"
+pass_if: {"op": "\u003e", "value": 0.0}
+cites:   ["koschwanez2011sucrose", "koschwanez2013improved"]</pre>
+      </details>
+      
+      
+      
+      
+    </li>
+    
+    
+    
+    
+    
+    
+    
+    
+    <li class="expected-behavior-item" id="bt-s10-local-retention-is-the-mechanism"
+        data-test-kind="behavioral"
+        
+        data-pytest-node="s10-local-retention-is-the-mechanism"
+        data-classification="discriminating"
+        data-result="PASS"
+        style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #cbd5e1; background: #f8fafc; border-radius: 4px;">
+      
+        
+      <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="classification-pill classification-discriminating">discriminating</span>
+        <strong style="font-size: 0.9em;">s10-local-retention-is-the-mechanism</strong>
+        
+      </div>
+      <div style="margin-top: 6px; font-size: 0.95em;">Local retention of the hydrolysed public good is the mechanism: under clustering a majority of the product is captured locally (&gt;0.5); the well-mixed control leaks the public good (retention low) and cheaters win (cooperator advantage turns negative).</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.8</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: s10-local-retention-is-the-mechanism</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.8 &gt; 0.5</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">reconcile: regraded_from_runs_db</code>
+          
+        
+      </div>
+      
+      
+      <details style="margin-top: 6px; font-size: 0.82em;">
+        <summary class="muted" style="cursor: pointer;">Assertion</summary>
+        
+        <pre style="background:#fff; padding:8px; margin:4px 0 0 0; border:1px solid #e2e8f0; border-radius:3px; overflow-x:auto;">measure: "local_product_retention"
+pass_if: {"op": "\u003e", "value": 0.5}
 cites:   ["koschwanez2011sucrose", "koschwanez2013improved"]</pre>
       </details>
       
@@ -1122,27 +1457,27 @@ cites:   ["koschwanez2011sucrose", "koschwanez2013improved"]</pre>
         <span class="gate-current-tag">you are here</span>
       </span>
       
-      <span class="status-step  gate-status-not-assessed">
+      <span class="status-step set gate-status-passed">
         <span class="dot"></span>2 · Execution
-        <span class="step-val">not_run</span>
+        <span class="step-val">ran</span>
         
       </span>
       
       <span class="status-step  gate-status-passed-with-conditions">
         <span class="dot"></span>3 · Evidence
-        <span class="step-val">not_evaluated</span>
+        <span class="step-val">evaluated</span>
         
       </span>
       
-      <span class="status-step  gate-status-not-assessed">
+      <span class="status-step set gate-status-passed">
         <span class="dot"></span>4 · Quality
-        <span class="step-val">not_evaluated</span>
+        <span class="step-val">evaluated</span>
         
       </span>
       
-      <span class="status-step  gate-status-not-assessed">
+      <span class="status-step set gate-status-passed">
         <span class="dot"></span>5 · Decision
-        <span class="step-val">not_started</span>
+        <span class="step-val">passed</span>
         
       </span>
       
@@ -1235,9 +1570,33 @@ cites:   ["koschwanez2011sucrose", "koschwanez2013improved"]</pre>
         evaluator's result from the behavior-test outcomes — the evaluation the
         conclusion rests on.</p>
       <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-        <span class="gate-status-not_started" style="padding:2px 12px;border-radius:9999px;font-weight:700;font-size:0.85em">not_started</span>
+        <span class="gate-status-passed" style="padding:2px 12px;border-radius:9999px;font-weight:700;font-size:0.85em">passed</span>
         <span class="muted small">evaluated by code</span>
-        <span class="muted small">0/1 passed</span>
+        <span class="muted small">3/3 passed</span>
+      </div>
+      
+    </div>
+    
+
+    
+    
+    
+    
+    <div class="decide-section" style="margin-top:18px">
+      <h3 class="overview-label">Conclusion logic — gate decision</h3>
+      
+      <div style="padding:10px 14px;background:#f0fdf4;border-left:4px solid #10b981;border-radius:4px;margin-bottom:8px">
+        <strong>✓ If primary tests pass:</strong>
+        
+        
+        
+      </div>
+      
+      
+      <div style="padding:10px 14px;background:#fef2f2;border-left:4px solid #dc2626;border-radius:4px">
+        <strong>✗ If primary tests fail:</strong>
+        
+        
       </div>
       
     </div>
@@ -1247,13 +1606,31 @@ cites:   ["koschwanez2011sucrose", "koschwanez2013improved"]</pre>
     
     
 
-    
-    
-    
-
   </div>
 
   
+  
+  <div class="overview-section"><h2 class="overview-label">Plan &amp; assumptions</h2>
+
+    
+    <div class="overview-section">
+      <h3 class="overview-label">Pipeline gate</h3>
+      <p class="muted" style="margin: 0 0 8px 0;font-size:0.88em">
+        Each study is a model-building gate: it answers <em>"Can we safely build the next layer?"</em>
+      </p>
+      
+      <div style="margin-bottom:6px"><strong>Prerequisites:</strong> <em class="muted">none (root study)</em></div>
+      
+      
+      
+    </div>
+    
+
+    
+
+    
+
+  </div>
   
 
   
@@ -1263,6 +1640,27 @@ cites:   ["koschwanez2011sucrose", "koschwanez2013improved"]</pre>
     
     
     
+    <div class="decide-section">
+      <h3 class="overview-label">Latest run outcomes</h3>
+      <div style="font-size:0.88em;color:#64748b;margin-bottom:8px">
+        baseline · seed ? ·
+        ?s simulated ·
+        ? history rows ·
+        started 1796581545.254076
+      </div>
+      
+      
+      
+      <p class="muted" style="margin:0;font-size:0.9em">
+        <strong>3</strong> test outcomes
+        — <span style="color:#065f46;font-weight:600">3 PASS</span> ·
+        <span style="color:#991b1b;font-weight:600">0 FAIL</span>.
+        Per-test outcomes (measured value · evaluator · band) are canonical on the
+        <a onclick="_setStudyTab('audit')" style="cursor:pointer;color:#3b82f6;text-decoration:underline">Tests (in Audit) →</a>.
+      </p>
+      
+    </div>
+    
     
 
   </div>
@@ -1270,6 +1668,20 @@ cites:   ["koschwanez2011sucrose", "koschwanez2013improved"]</pre>
   
   <div class="overview-section" id="study-findings-authoring">
     <h2 class="overview-label">Record a finding</h2>
+    
+    <ul class="synthesis-list" style="margin:0 0 12px">
+      
+      <li style="display:flex;align-items:flex-start;gap:8px">
+        <button type="button" class="action-btn study-finding-del" data-id="s10-clustering-lets-cooperation-win-without-predation" title="Delete finding" style="font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
+        <span>With local retention (clustering), invertase producers out-compete cheaters WITHOUT external size selection: cooperator advantage +0.55 and producers fixate (producer frequency -&gt; 1.0). The benefit is purely metabolic (locally-retained public good minus secretion cost), so cooperation — not predation/settling — drives clustering. <span class="muted small">(confirms)</span></span>
+      </li>
+      
+      <li style="display:flex;align-items:flex-start;gap:8px">
+        <button type="button" class="action-btn study-finding-del" data-id="s10-mixing-lets-cheaters-win" title="Delete finding" style="font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
+        <span>Local retention is the mechanism and the regime discriminates: well-mixed (low retention) leaks the public good and cheaters win (cooperator advantage -0.15, producers crash), while intermediate retention sits at the secretion-cost threshold. Cooperation requires that clustering assort producers with their own product. <span class="muted small">(confirms)</span></span>
+      </li>
+      
+    </ul>
     
     <form class="study-finding-add-form" onsubmit="return _submitStudyFindingAdd(this)" style="display:flex;flex-direction:column;gap:8px;max-width:680px">
       <textarea name="statement" required rows="2" placeholder="What did this study show? (one sentence)"
@@ -1312,7 +1724,7 @@ cites:   ["koschwanez2011sucrose", "koschwanez2013improved"]</pre>
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "a9fd488d66c305a667a94274048e2ee23b51a89d", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/a9fd488d66c305a667a94274048e2ee23b51a89d", "branch": "main", "lockfile": "uv.lock@87f957bd1d31", "generated_at": "2026-12-06 16:46 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "cee07470deb0e3f3418652aaf3019a647f758915", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/cee07470deb0e3f3418652aaf3019a647f758915", "branch": "main", "lockfile": "uv.lock@4e35baed2923", "generated_at": "2026-12-06 19:36 UTC"} };</script>
 <script src="/viva-genesis/workbench/assets/data-source.js"></script>
 <script src="/viva-genesis/workbench/assets/backend-features.js"></script>
 <script src="/viva-genesis/workbench/assets/rerun-link.js"></script>

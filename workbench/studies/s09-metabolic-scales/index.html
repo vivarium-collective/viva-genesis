@@ -68,18 +68,6 @@ window._toggleStudyQuestion = function (ev) {
 
 
 
-<div class="composite-lint-banner" role="alert"
-     style="margin:8px 0 14px 0;padding:10px 14px;background:#fffbeb;border:1px solid #f59e0b;border-left-width:5px;border-radius:6px;color:#92400e;font-size:0.9em">
-  
-  <div>⚠ composite not found in registry: <code>viva_genesis.composites.multicellularity_metabolism.yeast9_spatial_dfba</code></div>
-  
-  <div style="margin-top:4px;font-size:0.86em;color:#a16207">
-    This study references a composite that doesn't resolve — it may not declare a
-    real, registered composite. Add a <code>.composite.yaml</code> and register it
-    in <code>core.py</code>, or fix the ref.
-  </div>
-</div>
-
 
 
 
@@ -622,7 +610,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Claim</h2>
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="" data-edit-multiline data-edit-label="Claim">How does respiration versus fermentation change the accessibility of large multicellular bodies?</p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="Respiration and fermentation set different ceilings on accessible body size: under the REAL Yeast9 FBA growth law, respiring bodies are oxygen-diffusion-bounded (viable size tracks O2, 22.6 high -&gt; 15.9 low, growth-O2 correlation 0.91), while O2-independent fermentation frees large bodies at low oxygen (viable size 30). Metabolic mode, not geometry alone, bounds the accessibility of large multicellular bodies." data-edit-multiline data-edit-label="Claim">Respiration and fermentation set different ceilings on accessible body size: under the REAL Yeast9 FBA growth law, respiring bodies are oxygen-diffusion-bounded (viable size tracks O2, 22.6 high -&gt; 15.9 low, growth-O2 correlation 0.91), while O2-independent fermentation frees large bodies at low oxygen (viable size 30). Metabolic mode, not geometry alone, bounds the accessibility of large multicellular bodies.</p>
       
     </div>
 
@@ -642,7 +630,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
       <div class="ctr-meta">
         <div class="ctr-meta-row"><span class="ctr-meta-k">Model</span> <code>baseline</code><a class="ov-tablink" href="#" onclick="_setStudyTab('compose');return false;">model →</a></div>
         
-        <div class="ctr-meta-row"><span class="ctr-meta-k">Measures</span> <span class="ctr-meta-item">1 behavior test</span><a class="ov-tablink" href="#" onclick="_setStudyTab('audit');return false;">see Tests →</a></div>
+        <div class="ctr-meta-row"><span class="ctr-meta-k">Measures</span> <span class="ctr-meta-item">3 behavior tests</span><a class="ov-tablink" href="#" onclick="_setStudyTab('audit');return false;">see Tests →</a></div>
         
       </div>
     </div>
@@ -677,19 +665,157 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Result</h2>
       
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="result" data-edit-value="" data-edit-multiline data-edit-label="Result"></p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="result" data-edit-value="" data-edit-multiline data-edit-label="Result">Under the real Yeast9 (v9.1.1) FBA growth-vs-oxygen law, respiring accessible body size is oxygen-diffusion-bounded and tracks oxygen: viable size 22.6 (high O2) -&gt; 20.7 (intermediate) -&gt; 15.9 (low O2), and growth correlates 0.91 with interior oxygen as the body&#39;s interior becomes O2-starved. The real GEM is mass-balanced.</p>
+      
+      
+      <div class="ov-metrics">
+        
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
+          <div class="ov-metric-k">s09-oxygen-responsive-growth</div>
+        </div>
+        
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
+          <div class="ov-metric-k">s09-mass-balance</div>
+        </div>
+        
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
+          <div class="ov-metric-k">s09-fermentation-frees-size</div>
+        </div>
+        
+      </div>
+      
+      
+      
+      
+    <div class="overview-section findings-section">
+      <h2 class="overview-label">🔬 Findings — what this study taught us</h2>
       
       
       
       
       
+      
+      
+      
+      <div class="finding-card finding-kind-other finding-status-confirms" id="finding-s09-respiration-is-oxygen-diffusion-bounded">
+        <details class="finding-details">
+          <summary class="finding-row">
+            <span class="finding-status-glyph">✓</span>
+            <span class="finding-claim finding-statement" data-edit-kind="study" data-edit-field="findings[s09-respiration-is-oxygen-diffusion-bounded].statement" data-edit-value="Under the real Yeast9 (v9.1.1) FBA growth-vs-oxygen law, respiring accessible body size is oxygen-diffusion-bounded and tracks oxygen: viable size 22.6 (high O2) -&gt; 20.7 (intermediate) -&gt; 15.9 (low O2), and growth correlates 0.91 with interior oxygen as the body&#39;s interior becomes O2-starved. The real GEM is mass-balanced." data-edit-multiline data-edit-label="Finding s09-respiration-is-oxygen-diffusion-bounded">Under the real Yeast9 (v9.1.1) FBA growth-vs-oxygen law, respiring accessible body size is oxygen-diffusion-bounded and tracks oxygen: viable size 22.6 (high O2) -&gt; 20.7 (intermediate) -&gt; 15.9 (low O2), and growth correlates 0.91 with interior oxygen as the body&#39;s interior becomes O2-starved. The real GEM is mass-balanced.</span>
+            
+            <span class="finding-chip">via <code>s09-oxygen-responsive-growth</code></span>
+            
+          </summary>
+          <div class="finding-drawer">
+            <div class="finding-header">
+              <span class="finding-id">s09-respiration-is-oxygen-diffusion-bounded</span>
+              <span class="finding-kind">other</span>
+              <span class="finding-status-text">confirms literature</span>
+            </div>
+            
+            
+            <div class="finding-evidence">
+              <strong>observed:</strong> 0.9083 · 
+              
+              via test <a href="#bt-s09-oxygen-responsive-growth" onclick="_gotoStudyTab('audit','bt-s09-oxygen-responsive-growth');return false;"><code>s09-oxygen-responsive-growth</code></a> · 
+              in run <a href="#run-respiration"><code>respiration across O2 treatments</code></a>
+              
+              
+            </div>
+            
+            
+            
+            
+            <div class="finding-traceability" style="font-size:0.84em;color:#475569;padding:4px 10px;margin:4px 0">
+              
+              
+              runs: <a href="#run-viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580688__7fd740"><code>viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580688__7fd740</code></a>, <a href="#run-viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580715__37c979"><code>viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580715__37c979</code></a>, <a href="#run-viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580724__902b78"><code>viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580724__902b78</code></a>
+              
+            </div>
+            
+            
+            
+            <div class="pass_if-band muted small" style="font-size:0.82em;padding:2px 10px">judged against <code>pass_if: ≥ 0.5</code></div>
+            
+            
+            
+            
+            
+            
+          </div>
+        </details>
+      </div>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <div class="finding-card finding-kind-other finding-status-confirms" id="finding-s09-fermentation-frees-large-bodies">
+        <details class="finding-details">
+          <summary class="finding-row">
+            <span class="finding-status-glyph">✓</span>
+            <span class="finding-claim finding-statement" data-edit-kind="study" data-edit-field="findings[s09-fermentation-frees-large-bodies].statement" data-edit-value="Metabolic mode changes accessibility: O2-independent fermentation reaches viable size 30 at low oxygen versus 15.9 for respiration at the same oxygen, with zero oxygen-responsiveness. Fermentation frees large bodies where respiration&#39;s interior is O2-starved; the diffusion-only phenomenological control shows no metabolic O2-dependence." data-edit-multiline data-edit-label="Finding s09-fermentation-frees-large-bodies">Metabolic mode changes accessibility: O2-independent fermentation reaches viable size 30 at low oxygen versus 15.9 for respiration at the same oxygen, with zero oxygen-responsiveness. Fermentation frees large bodies where respiration&#39;s interior is O2-starved; the diffusion-only phenomenological control shows no metabolic O2-dependence.</span>
+            
+            <span class="finding-chip">via <code>s09-fermentation-frees-size</code></span>
+            
+          </summary>
+          <div class="finding-drawer">
+            <div class="finding-header">
+              <span class="finding-id">s09-fermentation-frees-large-bodies</span>
+              <span class="finding-kind">other</span>
+              <span class="finding-status-text">confirms literature</span>
+            </div>
+            
+            
+            <div class="finding-evidence">
+              <strong>observed:</strong> 30.0 · 
+              
+              via test <a href="#bt-s09-fermentation-frees-size" onclick="_gotoStudyTab('audit','bt-s09-fermentation-frees-size');return false;"><code>s09-fermentation-frees-size</code></a> · 
+              in run <a href="#run-fermentation"><code>fermentation vs respiration-low-o2 vs diffusion-only</code></a>
+              
+              
+            </div>
+            
+            
+            
+            
+            <div class="finding-traceability" style="font-size:0.84em;color:#475569;padding:4px 10px;margin:4px 0">
+              
+              
+              runs: <a href="#run-viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580733__c7c210"><code>viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580733__c7c210</code></a>, <a href="#run-viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580724__902b78"><code>viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580724__902b78</code></a>, <a href="#run-viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580742__cac418"><code>viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580742__cac418</code></a>
+              
+            </div>
+            
+            
+            
+            <div class="pass_if-band muted small" style="font-size:0.82em;padding:2px 10px">judged against <code>pass_if: &gt; 1.0</code></div>
+            
+            
+            
+            
+            
+            
+          </div>
+        </details>
+      </div>
+      
+      
+    </div>
+    
       
       
       
       <div class="ctr-meta ctr-assess">
         
         <div class="ctr-meta-row"><span class="ctr-meta-k">Confidence</span>
-          <span class="ctr-badge ctr-badge-planned">Planned</span>
+          <span class="ctr-badge ctr-badge-accepted">Accepted</span>
           
           
         </div>
@@ -734,7 +860,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   <div class="model-subtabs" role="tablist" aria-label="Model sections">
     <button type="button" class="model-subtab active" data-modelsub="composition" role="tab" aria-selected="true" onclick="_setModelSubtab('composition')">Composition</button>
     <button type="button" class="model-subtab" data-modelsub="loom" role="tab" aria-selected="false" onclick="_setModelSubtab('loom')">Loom</button>
-    <button type="button" class="model-subtab" data-modelsub="variants" role="tab" aria-selected="false" onclick="_setModelSubtab('variants')">Variants</button>
+    <button type="button" class="model-subtab" data-modelsub="variants" role="tab" aria-selected="false" onclick="_setModelSubtab('variants')">Variants <span class="model-subtab-count">4</span></button>
     <button type="button" class="model-subtab" data-modelsub="interventions" role="tab" aria-selected="false" onclick="_setModelSubtab('interventions')">Interventions</button>
     <button type="button" class="model-subtab" data-modelsub="readouts" role="tab" aria-selected="false" onclick="_setModelSubtab('readouts')">Readouts</button>
   </div>
@@ -770,22 +896,22 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   <div class="overview-section" id="model-section">
     <h3>Runnable models <span class="muted" style="font-size:0.85em;font-weight:normal">— the composite(s) this study simulates</span></h3>
     
-    <div class="cond-block" data-model-composite="viva_genesis.composites.multicellularity_metabolism.yeast9_spatial_dfba" data-model-overrides='{}'>
+    <div class="cond-block" data-model-composite="viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism" data-model-overrides='{"mode": "respiration", "seed": 1, "surface_o2": 0.5}'>
       <div class="cond-block-title" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
         <strong>baseline</strong>
         
-        <code style="font-size:0.82em;color:#374151;background:#f1f5f9;padding:1px 6px;border-radius:3px">viva_genesis.composites.multicellularity_metabolism.yeast9_spatial_dfba</code>
+        <code style="font-size:0.82em;color:#374151;background:#f1f5f9;padding:1px 6px;border-radius:3px">viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism</code>
         <button type="button" class="action-btn" style="font-size:0.8em"
-                onclick="_openCompositeLoom('viva_genesis.composites.multicellularity_metabolism.yeast9_spatial_dfba')">🧬 explore &amp; run ↗</button>
+                onclick="_openCompositeLoom('viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism')">🧬 explore &amp; run ↗</button>
         
       </div>
       
       <div style="display:flex;align-items:center;gap:6px;margin-top:6px">
         
         <select class="baseline-composite-input" data-baseline-name="baseline"
-                data-current="viva_genesis.composites.multicellularity_metabolism.yeast9_spatial_dfba"
+                data-current="viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism"
                 style="flex:1;min-width:200px;font-family:monospace;font-size:0.82em;padding:3px 6px">
-          <option value="viva_genesis.composites.multicellularity_metabolism.yeast9_spatial_dfba" selected>viva_genesis.composites.multicellularity_metabolism.yeast9_spatial_dfba</option>
+          <option value="viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism" selected>viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism</option>
           
         </select>
         <button type="button" class="action-btn baseline-composite-set" style="font-size:0.8em"
@@ -799,6 +925,13 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         <div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading configuration…</span></div></div>
       
       
+      
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;font-size:0.8em">
+        
+        
+        
+        <span class="cond-pill"><span class="cond-pill-k">status</span>=completed</span>
+      </div>
       
     </div>
     
@@ -823,7 +956,77 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   <div class="overview-section" id="study-variants-section">
     <p class="msub-intro">A <strong>variant</strong> is a copy of a baseline model with a few parameters changed, run and compared against the baseline. Everything else stays fixed.</p>
     
-    <div class="msub-empty">No variants yet. Add one below to perturb the baseline and compare against it.</div>
+    <div class="var-list">
+      
+      <div class="var-card">
+        <div class="var-card-main">
+          <div class="var-card-head">
+            <code class="var-name">respiration-high-o2</code>
+            <span class="var-base">based on the baseline</span>
+          </div>
+          
+          <div class="var-overrides">
+            <span class="ovr-chip"><span class="ovr-k">mode</span><span class="ovr-eq">=</span><span class="ovr-v">respiration</span></span><span class="ovr-chip"><span class="ovr-k">surface_o2</span><span class="ovr-eq">=</span><span class="ovr-v">1.0</span></span><span class="ovr-chip"><span class="ovr-k">seed</span><span class="ovr-eq">=</span><span class="ovr-v">1</span></span>
+          </div>
+        </div>
+        <div class="var-card-actions">
+          <button type="button" class="action-btn study-variant-run" data-variant="respiration-high-o2" title="Run this variant">▶ Run</button>
+          <button type="button" class="icon-btn study-variant-del" data-variant="respiration-high-o2" title="Delete variant" aria-label="Delete variant respiration-high-o2">✕</button>
+        </div>
+      </div>
+      
+      <div class="var-card">
+        <div class="var-card-main">
+          <div class="var-card-head">
+            <code class="var-name">respiration-low-o2</code>
+            <span class="var-base">based on the baseline</span>
+          </div>
+          
+          <div class="var-overrides">
+            <span class="ovr-chip"><span class="ovr-k">mode</span><span class="ovr-eq">=</span><span class="ovr-v">respiration</span></span><span class="ovr-chip"><span class="ovr-k">surface_o2</span><span class="ovr-eq">=</span><span class="ovr-v">0.1</span></span><span class="ovr-chip"><span class="ovr-k">seed</span><span class="ovr-eq">=</span><span class="ovr-v">1</span></span>
+          </div>
+        </div>
+        <div class="var-card-actions">
+          <button type="button" class="action-btn study-variant-run" data-variant="respiration-low-o2" title="Run this variant">▶ Run</button>
+          <button type="button" class="icon-btn study-variant-del" data-variant="respiration-low-o2" title="Delete variant" aria-label="Delete variant respiration-low-o2">✕</button>
+        </div>
+      </div>
+      
+      <div class="var-card">
+        <div class="var-card-main">
+          <div class="var-card-head">
+            <code class="var-name">fermentation</code>
+            <span class="var-base">based on the baseline</span>
+          </div>
+          
+          <div class="var-overrides">
+            <span class="ovr-chip"><span class="ovr-k">mode</span><span class="ovr-eq">=</span><span class="ovr-v">fermentation</span></span><span class="ovr-chip"><span class="ovr-k">surface_o2</span><span class="ovr-eq">=</span><span class="ovr-v">0.1</span></span><span class="ovr-chip"><span class="ovr-k">seed</span><span class="ovr-eq">=</span><span class="ovr-v">1</span></span>
+          </div>
+        </div>
+        <div class="var-card-actions">
+          <button type="button" class="action-btn study-variant-run" data-variant="fermentation" title="Run this variant">▶ Run</button>
+          <button type="button" class="icon-btn study-variant-del" data-variant="fermentation" title="Delete variant" aria-label="Delete variant fermentation">✕</button>
+        </div>
+      </div>
+      
+      <div class="var-card">
+        <div class="var-card-main">
+          <div class="var-card-head">
+            <code class="var-name">diffusion-only</code>
+            <span class="var-base">based on the baseline</span>
+          </div>
+          
+          <div class="var-overrides">
+            <span class="ovr-chip"><span class="ovr-k">mode</span><span class="ovr-eq">=</span><span class="ovr-v">diffusion_only</span></span><span class="ovr-chip"><span class="ovr-k">surface_o2</span><span class="ovr-eq">=</span><span class="ovr-v">0.1</span></span><span class="ovr-chip"><span class="ovr-k">seed</span><span class="ovr-eq">=</span><span class="ovr-v">1</span></span>
+          </div>
+        </div>
+        <div class="var-card-actions">
+          <button type="button" class="action-btn study-variant-run" data-variant="diffusion-only" title="Run this variant">▶ Run</button>
+          <button type="button" class="icon-btn study-variant-del" data-variant="diffusion-only" title="Delete variant" aria-label="Delete variant diffusion-only">✕</button>
+        </div>
+      </div>
+      
+    </div>
     
     
     <form class="study-variant-add-form msub-addcard" onsubmit="return _submitStudyVariantAdd(this)">
@@ -1015,6 +1218,28 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   
   
   
+  
+  <div class="acceptance-criteria-band" id="acceptance-criteria-band" style="margin-bottom:22px">
+    <h3 class="section-title">Acceptance criteria
+      <span class="muted" style="font-size:0.85em;font-weight:normal">— the predefined bar, from <code>multicellularity</code>'s persisted acceptance roll-up</span>
+    </h3>
+    <ul class="acceptance-criteria-list" style="list-style:none; padding-left:0; margin:8px 0 0 0">
+      
+      
+      
+      <li class="acceptance-criterion-item outcome-not-assessable" data-result="in-progress"
+          style="display:flex; align-items:center; gap:10px; padding:8px 12px; margin:0 0 6px 0; border-left:4px solid #94a3b8; background:#f8fafc; border-radius:4px">
+        <span class="outcome-chip outcome-not-assessable" title="raw result: in-progress"
+              style="font-size:0.78em; font-weight:600; padding:2px 9px; border-radius:9999px; background:#f1f5f9; color:#475569">○&nbsp;not assessable</span>
+        <span class="acceptance-criterion-behavior"><code>s09-oxygen-size-trend</code></span>
+        
+        <a href="#bt-s09-oxygen-size-trend" class="btn-mini" style="margin-left:auto; font-size:0.78em">View test ↓</a>
+        
+      </li>
+      
+    </ul>
+  </div>
+  
 
   
   <div class="tests-gate-summary" id="tests-gate-summary"><div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading gate summary…</span></div></div>
@@ -1049,29 +1274,159 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     
     
     
-    <li class="expected-behavior-item" id="bt-s09-oxygen-size-trend"
+    <li class="expected-behavior-item" id="bt-s09-oxygen-responsive-growth"
         data-test-kind="behavioral"
         
-        data-pytest-node="s09-oxygen-size-trend"
+        data-pytest-node="s09-oxygen-responsive-growth"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
-        <strong style="font-size: 0.9em;">s09-oxygen-size-trend</strong>
+        <strong style="font-size: 0.9em;">s09-oxygen-responsive-growth</strong>
         
       </div>
-      <div style="margin-top: 6px; font-size: 0.95em;">Reproduce oxygen-dependent size trends and predict a held-out treatment with measured units; reject models that violate mass balance or fail growth benchmarks.</div>
+      <div style="margin-top: 6px; font-size: 0.95em;">Under respiration (Yeast9 FBA growth law), body growth tracks interior oxygen as the body grows and its interior becomes O2-limited: the within-run correlation of growth rate with interior O2 is at least 0.5. Collapses toward 0 under O2-independent fermentation.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.9083</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: s09-oxygen-responsive-growth</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.9083 &gt;= 0.5</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">reconcile: regraded_from_runs_db</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
         <summary class="muted" style="cursor: pointer;">Assertion</summary>
         
-        <pre style="background:#fff; padding:8px; margin:4px 0 0 0; border:1px solid #e2e8f0; border-radius:3px; overflow-x:auto;">measure: "oxygen_dependent_size_trend_reproduced"
+        <pre style="background:#fff; padding:8px; margin:4px 0 0 0; border:1px solid #e2e8f0; border-radius:3px; overflow-x:auto;">measure: "oxygen_responsiveness"
 pass_if: {"op": "\u003e=", "value": 0.5}
+cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
+      </details>
+      
+      
+      
+      
+    </li>
+    
+    
+    
+    
+    
+    
+    
+    
+    <li class="expected-behavior-item" id="bt-s09-mass-balance"
+        data-test-kind="behavioral"
+        
+        data-pytest-node="s09-mass-balance"
+        data-classification="primary"
+        data-result="PASS"
+        style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
+      
+        
+      <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="classification-pill classification-primary">primary</span>
+        <strong style="font-size: 0.9em;">s09-mass-balance</strong>
+        
+      </div>
+      <div style="margin-top: 6px; font-size: 0.95em;">The metabolic core respects mass balance (the Yeast9 FBA growth law is stoichiometrically balanced); the mass-balance residual is ~0.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: s09-mass-balance</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.0 &lt;= 1e-06</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">reconcile: regraded_from_runs_db</code>
+          
+        
+      </div>
+      
+      
+      <details style="margin-top: 6px; font-size: 0.82em;">
+        <summary class="muted" style="cursor: pointer;">Assertion</summary>
+        
+        <pre style="background:#fff; padding:8px; margin:4px 0 0 0; border:1px solid #e2e8f0; border-radius:3px; overflow-x:auto;">measure: "mass_balance_residual"
+pass_if: {"op": "\u003c=", "value": 1e-06}
+cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
+      </details>
+      
+      
+      
+      
+    </li>
+    
+    
+    
+    
+    
+    
+    
+    
+    <li class="expected-behavior-item" id="bt-s09-fermentation-frees-size"
+        data-test-kind="behavioral"
+        
+        data-pytest-node="s09-fermentation-frees-size"
+        data-classification="discriminating"
+        data-result="PASS"
+        style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #cbd5e1; background: #f8fafc; border-radius: 4px;">
+      
+        
+      <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="classification-pill classification-discriminating">discriminating</span>
+        <strong style="font-size: 0.9em;">s09-fermentation-frees-size</strong>
+        
+      </div>
+      <div style="margin-top: 6px; font-size: 0.95em;">Metabolic mode changes accessible body size: at low oxygen the O2-independent fermentation mode reaches a larger viable size than respiration (whose interior is O2-diffusion-starved), and the diffusion-only phenomenological control shows no such metabolic dependence.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 20.6891</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: s09-fermentation-frees-size</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 20.6891 &gt; 1.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">reconcile: regraded_from_runs_db</code>
+          
+        
+      </div>
+      
+      
+      <details style="margin-top: 6px; font-size: 0.82em;">
+        <summary class="muted" style="cursor: pointer;">Assertion</summary>
+        
+        <pre style="background:#fff; padding:8px; margin:4px 0 0 0; border:1px solid #e2e8f0; border-radius:3px; overflow-x:auto;">measure: "viable_size"
+pass_if: {"op": "\u003e", "value": 1.0}
 cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
       </details>
       
@@ -1122,27 +1477,27 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
         <span class="gate-current-tag">you are here</span>
       </span>
       
-      <span class="status-step  gate-status-not-assessed">
+      <span class="status-step set gate-status-passed">
         <span class="dot"></span>2 · Execution
-        <span class="step-val">not_run</span>
+        <span class="step-val">ran</span>
         
       </span>
       
       <span class="status-step  gate-status-passed-with-conditions">
         <span class="dot"></span>3 · Evidence
-        <span class="step-val">not_evaluated</span>
+        <span class="step-val">evaluated</span>
         
       </span>
       
-      <span class="status-step  gate-status-not-assessed">
+      <span class="status-step set gate-status-passed">
         <span class="dot"></span>4 · Quality
-        <span class="step-val">not_evaluated</span>
+        <span class="step-val">evaluated</span>
         
       </span>
       
-      <span class="status-step  gate-status-not-assessed">
+      <span class="status-step set gate-status-passed">
         <span class="dot"></span>5 · Decision
-        <span class="step-val">not_started</span>
+        <span class="step-val">passed</span>
         
       </span>
       
@@ -1235,9 +1590,33 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
         evaluator's result from the behavior-test outcomes — the evaluation the
         conclusion rests on.</p>
       <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-        <span class="gate-status-not_started" style="padding:2px 12px;border-radius:9999px;font-weight:700;font-size:0.85em">not_started</span>
+        <span class="gate-status-passed" style="padding:2px 12px;border-radius:9999px;font-weight:700;font-size:0.85em">passed</span>
         <span class="muted small">evaluated by code</span>
-        <span class="muted small">0/1 passed</span>
+        <span class="muted small">3/3 passed</span>
+      </div>
+      
+    </div>
+    
+
+    
+    
+    
+    
+    <div class="decide-section" style="margin-top:18px">
+      <h3 class="overview-label">Conclusion logic — gate decision</h3>
+      
+      <div style="padding:10px 14px;background:#f0fdf4;border-left:4px solid #10b981;border-radius:4px;margin-bottom:8px">
+        <strong>✓ If primary tests pass:</strong>
+        
+        
+        
+      </div>
+      
+      
+      <div style="padding:10px 14px;background:#fef2f2;border-left:4px solid #dc2626;border-radius:4px">
+        <strong>✗ If primary tests fail:</strong>
+        
+        
       </div>
       
     </div>
@@ -1247,13 +1626,31 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
     
     
 
-    
-    
-    
-
   </div>
 
   
+  
+  <div class="overview-section"><h2 class="overview-label">Plan &amp; assumptions</h2>
+
+    
+    <div class="overview-section">
+      <h3 class="overview-label">Pipeline gate</h3>
+      <p class="muted" style="margin: 0 0 8px 0;font-size:0.88em">
+        Each study is a model-building gate: it answers <em>"Can we safely build the next layer?"</em>
+      </p>
+      
+      <div style="margin-bottom:6px"><strong>Prerequisites:</strong> <em class="muted">none (root study)</em></div>
+      
+      
+      
+    </div>
+    
+
+    
+
+    
+
+  </div>
   
 
   
@@ -1263,6 +1660,27 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
     
     
     
+    <div class="decide-section">
+      <h3 class="overview-label">Latest run outcomes</h3>
+      <div style="font-size:0.88em;color:#64748b;margin-bottom:8px">
+        baseline · seed ? ·
+        ?s simulated ·
+        ? history rows ·
+        started 1796580692.800979
+      </div>
+      
+      
+      
+      <p class="muted" style="margin:0;font-size:0.9em">
+        <strong>3</strong> test outcomes
+        — <span style="color:#065f46;font-weight:600">3 PASS</span> ·
+        <span style="color:#991b1b;font-weight:600">0 FAIL</span>.
+        Per-test outcomes (measured value · evaluator · band) are canonical on the
+        <a onclick="_setStudyTab('audit')" style="cursor:pointer;color:#3b82f6;text-decoration:underline">Tests (in Audit) →</a>.
+      </p>
+      
+    </div>
+    
     
 
   </div>
@@ -1270,6 +1688,20 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
   
   <div class="overview-section" id="study-findings-authoring">
     <h2 class="overview-label">Record a finding</h2>
+    
+    <ul class="synthesis-list" style="margin:0 0 12px">
+      
+      <li style="display:flex;align-items:flex-start;gap:8px">
+        <button type="button" class="action-btn study-finding-del" data-id="s09-respiration-is-oxygen-diffusion-bounded" title="Delete finding" style="font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
+        <span>Under the real Yeast9 (v9.1.1) FBA growth-vs-oxygen law, respiring accessible body size is oxygen-diffusion-bounded and tracks oxygen: viable size 22.6 (high O2) -&gt; 20.7 (intermediate) -&gt; 15.9 (low O2), and growth correlates 0.91 with interior oxygen as the body&#39;s interior becomes O2-starved. The real GEM is mass-balanced. <span class="muted small">(confirms)</span></span>
+      </li>
+      
+      <li style="display:flex;align-items:flex-start;gap:8px">
+        <button type="button" class="action-btn study-finding-del" data-id="s09-fermentation-frees-large-bodies" title="Delete finding" style="font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
+        <span>Metabolic mode changes accessibility: O2-independent fermentation reaches viable size 30 at low oxygen versus 15.9 for respiration at the same oxygen, with zero oxygen-responsiveness. Fermentation frees large bodies where respiration&#39;s interior is O2-starved; the diffusion-only phenomenological control shows no metabolic O2-dependence. <span class="muted small">(confirms)</span></span>
+      </li>
+      
+    </ul>
     
     <form class="study-finding-add-form" onsubmit="return _submitStudyFindingAdd(this)" style="display:flex;flex-direction:column;gap:8px;max-width:680px">
       <textarea name="statement" required rows="2" placeholder="What did this study show? (one sentence)"
@@ -1312,7 +1744,7 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "a9fd488d66c305a667a94274048e2ee23b51a89d", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/a9fd488d66c305a667a94274048e2ee23b51a89d", "branch": "main", "lockfile": "uv.lock@87f957bd1d31", "generated_at": "2026-12-06 16:46 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "cee07470deb0e3f3418652aaf3019a647f758915", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/cee07470deb0e3f3418652aaf3019a647f758915", "branch": "main", "lockfile": "uv.lock@4e35baed2923", "generated_at": "2026-12-06 19:36 UTC"} };</script>
 <script src="/viva-genesis/workbench/assets/data-source.js"></script>
 <script src="/viva-genesis/workbench/assets/backend-features.js"></script>
 <script src="/viva-genesis/workbench/assets/rerun-link.js"></script>

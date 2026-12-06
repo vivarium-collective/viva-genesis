@@ -68,18 +68,6 @@ window._toggleStudyQuestion = function (ev) {
 
 
 
-<div class="composite-lint-banner" role="alert"
-     style="margin:8px 0 14px 0;padding:10px 14px;background:#fffbeb;border:1px solid #f59e0b;border-left-width:5px;border-radius:6px;color:#92400e;font-size:0.9em">
-  
-  <div>⚠ composite not found in registry: <code>viva_genesis.composites.multicellularity_individuality.individuality_conflict</code></div>
-  
-  <div style="margin-top:4px;font-size:0.86em;color:#a16207">
-    This study references a composite that doesn't resolve — it may not declare a
-    real, registered composite. Add a <code>.composite.yaml</code> and register it
-    in <code>core.py</code>, or fix the ref.
-  </div>
-</div>
-
 
 
 
@@ -622,7 +610,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Claim</h2>
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="" data-edit-multiline data-edit-label="Claim">When does collective selection overcome selfish cellular selection?</p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="Collective selection overcomes selfish cellular selection only under high relatedness: with clonal propagules the costly cooperative trait rises globally (net change +0.69, cooperators fixate) DESPITE a measurably negative within-group (cell) selection term, while under low relatedness the between-group variance collapses and cell selection wins (net -0.28); the matched neutral control drifts near zero. Evolutionary individuality is a relatedness-gated win of between-group over within-group selection, verified by the Price decomposition." data-edit-multiline data-edit-label="Claim">Collective selection overcomes selfish cellular selection only under high relatedness: with clonal propagules the costly cooperative trait rises globally (net change +0.69, cooperators fixate) DESPITE a measurably negative within-group (cell) selection term, while under low relatedness the between-group variance collapses and cell selection wins (net -0.28); the matched neutral control drifts near zero. Evolutionary individuality is a relatedness-gated win of between-group over within-group selection, verified by the Price decomposition.</p>
       
     </div>
 
@@ -642,7 +630,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
       <div class="ctr-meta">
         <div class="ctr-meta-row"><span class="ctr-meta-k">Model</span> <code>baseline</code><a class="ov-tablink" href="#" onclick="_setStudyTab('compose');return false;">model →</a></div>
         
-        <div class="ctr-meta-row"><span class="ctr-meta-k">Measures</span> <span class="ctr-meta-item">1 behavior test</span><a class="ov-tablink" href="#" onclick="_setStudyTab('audit');return false;">see Tests →</a></div>
+        <div class="ctr-meta-row"><span class="ctr-meta-k">Measures</span> <span class="ctr-meta-item">3 behavior tests</span><a class="ov-tablink" href="#" onclick="_setStudyTab('audit');return false;">see Tests →</a></div>
         
       </div>
     </div>
@@ -677,19 +665,157 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Result</h2>
       
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="result" data-edit-value="" data-edit-multiline data-edit-label="Result"></p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="result" data-edit-value="" data-edit-multiline data-edit-label="Result">Under high relatedness (clonal propagules), the between-group Price term is positive (0.0035) and the cooperative trait rises globally (net change 0.69077) DESPITE a negative within-group term (-0.00076) — collective selection genuinely overcomes selfish cell selection.</p>
+      
+      
+      <div class="ov-metrics">
+        
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
+          <div class="ov-metric-k">s13-group-selection-overcomes-conflict</div>
+        </div>
+        
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
+          <div class="ov-metric-k">s13-between-group-selection-positive</div>
+        </div>
+        
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
+          <div class="ov-metric-k">s13-opposing-cell-selection-present</div>
+        </div>
+        
+      </div>
+      
+      
+      
+      
+    <div class="overview-section findings-section">
+      <h2 class="overview-label">🔬 Findings — what this study taught us</h2>
       
       
       
       
       
+      
+      
+      
+      <div class="finding-card finding-kind-other finding-status-confirms" id="finding-s13-group-selection-wins-under-relatedness">
+        <details class="finding-details">
+          <summary class="finding-row">
+            <span class="finding-status-glyph">✓</span>
+            <span class="finding-claim finding-statement" data-edit-kind="study" data-edit-field="findings[s13-group-selection-wins-under-relatedness].statement" data-edit-value="Under high relatedness (clonal propagules), the between-group Price term is positive (0.0035) and the cooperative trait rises globally (net change 0.69077) DESPITE a negative within-group term (-0.00076) — collective selection genuinely overcomes selfish cell selection." data-edit-multiline data-edit-label="Finding s13-group-selection-wins-under-relatedness">Under high relatedness (clonal propagules), the between-group Price term is positive (0.0035) and the cooperative trait rises globally (net change 0.69077) DESPITE a negative within-group term (-0.00076) — collective selection genuinely overcomes selfish cell selection.</span>
+            
+            <span class="finding-chip">via <code>s13-group-selection-overcomes-conflict</code></span>
+            
+          </summary>
+          <div class="finding-drawer">
+            <div class="finding-header">
+              <span class="finding-id">s13-group-selection-wins-under-relatedness</span>
+              <span class="finding-kind">other</span>
+              <span class="finding-status-text">confirms literature</span>
+            </div>
+            
+            
+            <div class="finding-evidence">
+              <strong>observed:</strong> 0.69077 · 
+              
+              via test <a href="#bt-s13-group-selection-overcomes-conflict" onclick="_gotoStudyTab('audit','bt-s13-group-selection-overcomes-conflict');return false;"><code>s13-group-selection-overcomes-conflict</code></a> · 
+              in run <a href="#run-high-relatedness"><code>high-relatedness</code></a>
+              
+              
+            </div>
+            
+            
+            
+            
+            <div class="finding-traceability" style="font-size:0.84em;color:#475569;padding:4px 10px;margin:4px 0">
+              
+              
+              runs: <a href="#run-viva_genesis.composites.multicellularity_individuality.multicellularity_individuality__1796582037__64c1c4"><code>viva_genesis.composites.multicellularity_individuality.multicellularity_individuality__1796582037__64c1c4</code></a>
+              
+            </div>
+            
+            
+            
+            <div class="pass_if-band muted small" style="font-size:0.82em;padding:2px 10px">judged against <code>pass_if: &gt; 0.0</code></div>
+            
+            
+            
+            
+            
+            
+          </div>
+        </details>
+      </div>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <div class="finding-card finding-kind-other finding-status-confirms" id="finding-s13-relatedness-gates-the-win">
+        <details class="finding-details">
+          <summary class="finding-row">
+            <span class="finding-status-glyph">✓</span>
+            <span class="finding-claim finding-statement" data-edit-kind="study" data-edit-field="findings[s13-relatedness-gates-the-win].statement" data-edit-value="The win is relatedness-gated and the conflict is real: under low relatedness between-group variance collapses and cell selection wins (net change -0.28027), while the matched neutral control drifts near zero (net -0.00315). The negative within-group term in both selection arms confirms a genuine conflict resolution, not its absence." data-edit-multiline data-edit-label="Finding s13-relatedness-gates-the-win">The win is relatedness-gated and the conflict is real: under low relatedness between-group variance collapses and cell selection wins (net change -0.28027), while the matched neutral control drifts near zero (net -0.00315). The negative within-group term in both selection arms confirms a genuine conflict resolution, not its absence.</span>
+            
+            <span class="finding-chip">via <code>s13-opposing-cell-selection-present</code></span>
+            
+          </summary>
+          <div class="finding-drawer">
+            <div class="finding-header">
+              <span class="finding-id">s13-relatedness-gates-the-win</span>
+              <span class="finding-kind">other</span>
+              <span class="finding-status-text">confirms literature</span>
+            </div>
+            
+            
+            <div class="finding-evidence">
+              <strong>observed:</strong> -0.00076 · 
+              
+              via test <a href="#bt-s13-opposing-cell-selection-present" onclick="_gotoStudyTab('audit','bt-s13-opposing-cell-selection-present');return false;"><code>s13-opposing-cell-selection-present</code></a> · 
+              in run <a href="#run-low-relatedness"><code>low-relatedness + neutral vs high-relatedness</code></a>
+              
+              
+            </div>
+            
+            
+            
+            
+            <div class="finding-traceability" style="font-size:0.84em;color:#475569;padding:4px 10px;margin:4px 0">
+              
+              
+              runs: <a href="#run-viva_genesis.composites.multicellularity_individuality.multicellularity_individuality__1796582037__64c1c4"><code>viva_genesis.composites.multicellularity_individuality.multicellularity_individuality__1796582037__64c1c4</code></a>, <a href="#run-viva_genesis.composites.multicellularity_individuality.multicellularity_individuality__1796582046__8b95b9"><code>viva_genesis.composites.multicellularity_individuality.multicellularity_individuality__1796582046__8b95b9</code></a>, <a href="#run-viva_genesis.composites.multicellularity_individuality.multicellularity_individuality__1796582054__0327fd"><code>viva_genesis.composites.multicellularity_individuality.multicellularity_individuality__1796582054__0327fd</code></a>
+              
+            </div>
+            
+            
+            
+            <div class="pass_if-band muted small" style="font-size:0.82em;padding:2px 10px">judged against <code>pass_if: &lt; 0.0</code></div>
+            
+            
+            
+            
+            
+            
+          </div>
+        </details>
+      </div>
+      
+      
+    </div>
+    
       
       
       
       <div class="ctr-meta ctr-assess">
         
         <div class="ctr-meta-row"><span class="ctr-meta-k">Confidence</span>
-          <span class="ctr-badge ctr-badge-planned">Planned</span>
+          <span class="ctr-badge ctr-badge-accepted">Accepted</span>
           
           
         </div>
@@ -734,7 +860,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   <div class="model-subtabs" role="tablist" aria-label="Model sections">
     <button type="button" class="model-subtab active" data-modelsub="composition" role="tab" aria-selected="true" onclick="_setModelSubtab('composition')">Composition</button>
     <button type="button" class="model-subtab" data-modelsub="loom" role="tab" aria-selected="false" onclick="_setModelSubtab('loom')">Loom</button>
-    <button type="button" class="model-subtab" data-modelsub="variants" role="tab" aria-selected="false" onclick="_setModelSubtab('variants')">Variants</button>
+    <button type="button" class="model-subtab" data-modelsub="variants" role="tab" aria-selected="false" onclick="_setModelSubtab('variants')">Variants <span class="model-subtab-count">2</span></button>
     <button type="button" class="model-subtab" data-modelsub="interventions" role="tab" aria-selected="false" onclick="_setModelSubtab('interventions')">Interventions</button>
     <button type="button" class="model-subtab" data-modelsub="readouts" role="tab" aria-selected="false" onclick="_setModelSubtab('readouts')">Readouts</button>
   </div>
@@ -770,22 +896,22 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   <div class="overview-section" id="model-section">
     <h3>Runnable models <span class="muted" style="font-size:0.85em;font-weight:normal">— the composite(s) this study simulates</span></h3>
     
-    <div class="cond-block" data-model-composite="viva_genesis.composites.multicellularity_individuality.individuality_conflict" data-model-overrides='{}'>
+    <div class="cond-block" data-model-composite="viva_genesis.composites.multicellularity_individuality.multicellularity_individuality" data-model-overrides='{"mode": "selection", "relatedness": 0.9, "seed": 1}'>
       <div class="cond-block-title" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
         <strong>baseline</strong>
         
-        <code style="font-size:0.82em;color:#374151;background:#f1f5f9;padding:1px 6px;border-radius:3px">viva_genesis.composites.multicellularity_individuality.individuality_conflict</code>
+        <code style="font-size:0.82em;color:#374151;background:#f1f5f9;padding:1px 6px;border-radius:3px">viva_genesis.composites.multicellularity_individuality.multicellularity_individuality</code>
         <button type="button" class="action-btn" style="font-size:0.8em"
-                onclick="_openCompositeLoom('viva_genesis.composites.multicellularity_individuality.individuality_conflict')">🧬 explore &amp; run ↗</button>
+                onclick="_openCompositeLoom('viva_genesis.composites.multicellularity_individuality.multicellularity_individuality')">🧬 explore &amp; run ↗</button>
         
       </div>
       
       <div style="display:flex;align-items:center;gap:6px;margin-top:6px">
         
         <select class="baseline-composite-input" data-baseline-name="baseline"
-                data-current="viva_genesis.composites.multicellularity_individuality.individuality_conflict"
+                data-current="viva_genesis.composites.multicellularity_individuality.multicellularity_individuality"
                 style="flex:1;min-width:200px;font-family:monospace;font-size:0.82em;padding:3px 6px">
-          <option value="viva_genesis.composites.multicellularity_individuality.individuality_conflict" selected>viva_genesis.composites.multicellularity_individuality.individuality_conflict</option>
+          <option value="viva_genesis.composites.multicellularity_individuality.multicellularity_individuality" selected>viva_genesis.composites.multicellularity_individuality.multicellularity_individuality</option>
           
         </select>
         <button type="button" class="action-btn baseline-composite-set" style="font-size:0.8em"
@@ -799,6 +925,13 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         <div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading configuration…</span></div></div>
       
       
+      
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;font-size:0.8em">
+        
+        
+        
+        <span class="cond-pill"><span class="cond-pill-k">status</span>=completed</span>
+      </div>
       
     </div>
     
@@ -823,7 +956,43 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   <div class="overview-section" id="study-variants-section">
     <p class="msub-intro">A <strong>variant</strong> is a copy of a baseline model with a few parameters changed, run and compared against the baseline. Everything else stays fixed.</p>
     
-    <div class="msub-empty">No variants yet. Add one below to perturb the baseline and compare against it.</div>
+    <div class="var-list">
+      
+      <div class="var-card">
+        <div class="var-card-main">
+          <div class="var-card-head">
+            <code class="var-name">low-relatedness</code>
+            <span class="var-base">based on the baseline</span>
+          </div>
+          
+          <div class="var-overrides">
+            <span class="ovr-chip"><span class="ovr-k">relatedness</span><span class="ovr-eq">=</span><span class="ovr-v">0.1</span></span><span class="ovr-chip"><span class="ovr-k">mode</span><span class="ovr-eq">=</span><span class="ovr-v">selection</span></span><span class="ovr-chip"><span class="ovr-k">seed</span><span class="ovr-eq">=</span><span class="ovr-v">1</span></span>
+          </div>
+        </div>
+        <div class="var-card-actions">
+          <button type="button" class="action-btn study-variant-run" data-variant="low-relatedness" title="Run this variant">▶ Run</button>
+          <button type="button" class="icon-btn study-variant-del" data-variant="low-relatedness" title="Delete variant" aria-label="Delete variant low-relatedness">✕</button>
+        </div>
+      </div>
+      
+      <div class="var-card">
+        <div class="var-card-main">
+          <div class="var-card-head">
+            <code class="var-name">neutral-drift</code>
+            <span class="var-base">based on the baseline</span>
+          </div>
+          
+          <div class="var-overrides">
+            <span class="ovr-chip"><span class="ovr-k">relatedness</span><span class="ovr-eq">=</span><span class="ovr-v">0.9</span></span><span class="ovr-chip"><span class="ovr-k">mode</span><span class="ovr-eq">=</span><span class="ovr-v">neutral</span></span><span class="ovr-chip"><span class="ovr-k">seed</span><span class="ovr-eq">=</span><span class="ovr-v">1</span></span>
+          </div>
+        </div>
+        <div class="var-card-actions">
+          <button type="button" class="action-btn study-variant-run" data-variant="neutral-drift" title="Run this variant">▶ Run</button>
+          <button type="button" class="icon-btn study-variant-del" data-variant="neutral-drift" title="Delete variant" aria-label="Delete variant neutral-drift">✕</button>
+        </div>
+      </div>
+      
+    </div>
     
     
     <form class="study-variant-add-form msub-addcard" onsubmit="return _submitStudyVariantAdd(this)">
@@ -1015,6 +1184,28 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   
   
   
+  
+  <div class="acceptance-criteria-band" id="acceptance-criteria-band" style="margin-bottom:22px">
+    <h3 class="section-title">Acceptance criteria
+      <span class="muted" style="font-size:0.85em;font-weight:normal">— the predefined bar, from <code>multicellularity</code>'s persisted acceptance roll-up</span>
+    </h3>
+    <ul class="acceptance-criteria-list" style="list-style:none; padding-left:0; margin:8px 0 0 0">
+      
+      
+      
+      <li class="acceptance-criterion-item outcome-met" data-result="passing"
+          style="display:flex; align-items:center; gap:10px; padding:8px 12px; margin:0 0 6px 0; border-left:4px solid #10b981; background:#f8fafc; border-radius:4px">
+        <span class="outcome-chip outcome-met" title="raw result: passing"
+              style="font-size:0.78em; font-weight:600; padding:2px 9px; border-radius:9999px; background:#d1fae5; color:#065f46">✓&nbsp;met</span>
+        <span class="acceptance-criterion-behavior"><code>s13-group-selection-overcomes-conflict</code></span>
+        
+        <a href="#bt-s13-group-selection-overcomes-conflict" class="btn-mini" style="margin-left:auto; font-size:0.78em">View test ↓</a>
+        
+      </li>
+      
+    </ul>
+  </div>
+  
 
   
   <div class="tests-gate-summary" id="tests-gate-summary"><div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading gate summary…</span></div></div>
@@ -1054,17 +1245,91 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         
         data-pytest-node="s13-group-selection-overcomes-conflict"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">s13-group-selection-overcomes-conflict</strong>
         
       </div>
-      <div style="margin-top: 6px; font-size: 0.95em;">Demonstrate sustained group-level adaptation despite measurable opposing cell-level selection; verify the Price decomposition against observed trait change and replicate uncertainty.</div>
+      <div style="margin-top: 6px; font-size: 0.95em;">Collective (between-group) selection overcomes selfish (within-group) cell selection: the costly cooperative trait increases globally (net trait change &gt; 0) despite measurable opposing cell-level selection, under high relatedness (small propagule bottleneck).</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.69077</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: s13-group-selection-overcomes-conflict</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.6908 &gt; 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">reconcile: regraded_from_runs_db</code>
+          
+        
+      </div>
+      
+      
+      <details style="margin-top: 6px; font-size: 0.82em;">
+        <summary class="muted" style="cursor: pointer;">Assertion</summary>
+        
+        <pre style="background:#fff; padding:8px; margin:4px 0 0 0; border:1px solid #e2e8f0; border-radius:3px; overflow-x:auto;">measure: "net_trait_change"
+pass_if: {"op": "\u003e", "value": 0.0}
+cites:   ["grosberg2007evolution", "staps2019emergence"]</pre>
+      </details>
+      
+      
+      
+      
+    </li>
+    
+    
+    
+    
+    
+    
+    
+    
+    <li class="expected-behavior-item" id="bt-s13-between-group-selection-positive"
+        data-test-kind="behavioral"
+        
+        data-pytest-node="s13-between-group-selection-positive"
+        data-classification="primary"
+        data-result="PASS"
+        style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
+      
+        
+      <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="classification-pill classification-primary">primary</span>
+        <strong style="font-size: 0.9em;">s13-between-group-selection-positive</strong>
+        
+      </div>
+      <div style="margin-top: 6px; font-size: 0.95em;">The between-group Price term (collective selection) is positive: variance among groups in the cooperative trait is selected for.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.0035</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: s13-between-group-selection-positive</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.0035 &gt; 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">reconcile: regraded_from_runs_db</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -1072,6 +1337,62 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         
         <pre style="background:#fff; padding:8px; margin:4px 0 0 0; border:1px solid #e2e8f0; border-radius:3px; overflow-x:auto;">measure: "between_group_price_term"
 pass_if: {"op": "\u003e", "value": 0.0}
+cites:   ["grosberg2007evolution", "staps2019emergence"]</pre>
+      </details>
+      
+      
+      
+      
+    </li>
+    
+    
+    
+    
+    
+    
+    
+    
+    <li class="expected-behavior-item" id="bt-s13-opposing-cell-selection-present"
+        data-test-kind="behavioral"
+        
+        data-pytest-node="s13-opposing-cell-selection-present"
+        data-classification="discriminating"
+        data-result="PASS"
+        style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #cbd5e1; background: #f8fafc; border-radius: 4px;">
+      
+        
+      <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="classification-pill classification-discriminating">discriminating</span>
+        <strong style="font-size: 0.9em;">s13-opposing-cell-selection-present</strong>
+        
+      </div>
+      <div style="margin-top: 6px; font-size: 0.95em;">The within-group Price term (cell-level selection) is negative — there IS measurable opposing selfish selection, so the group-level win is a genuine conflict resolution, not the absence of conflict. Under low relatedness (large bottleneck) this within-group term dominates and the trait declines; the neutral control drifts near zero.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: -0.00076</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: s13-opposing-cell-selection-present</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: -0.0008 &lt; 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">reconcile: regraded_from_runs_db</code>
+          
+        
+      </div>
+      
+      
+      <details style="margin-top: 6px; font-size: 0.82em;">
+        <summary class="muted" style="cursor: pointer;">Assertion</summary>
+        
+        <pre style="background:#fff; padding:8px; margin:4px 0 0 0; border:1px solid #e2e8f0; border-radius:3px; overflow-x:auto;">measure: "within_group_price_term"
+pass_if: {"op": "\u003c", "value": 0.0}
 cites:   ["grosberg2007evolution", "staps2019emergence"]</pre>
       </details>
       
@@ -1122,27 +1443,27 @@ cites:   ["grosberg2007evolution", "staps2019emergence"]</pre>
         <span class="gate-current-tag">you are here</span>
       </span>
       
-      <span class="status-step  gate-status-not-assessed">
+      <span class="status-step set gate-status-passed">
         <span class="dot"></span>2 · Execution
-        <span class="step-val">not_run</span>
+        <span class="step-val">ran</span>
         
       </span>
       
       <span class="status-step  gate-status-passed-with-conditions">
         <span class="dot"></span>3 · Evidence
-        <span class="step-val">not_evaluated</span>
+        <span class="step-val">evaluated</span>
         
       </span>
       
-      <span class="status-step  gate-status-not-assessed">
+      <span class="status-step set gate-status-passed">
         <span class="dot"></span>4 · Quality
-        <span class="step-val">not_evaluated</span>
+        <span class="step-val">evaluated</span>
         
       </span>
       
-      <span class="status-step  gate-status-not-assessed">
+      <span class="status-step set gate-status-passed">
         <span class="dot"></span>5 · Decision
-        <span class="step-val">not_started</span>
+        <span class="step-val">passed</span>
         
       </span>
       
@@ -1235,9 +1556,33 @@ cites:   ["grosberg2007evolution", "staps2019emergence"]</pre>
         evaluator's result from the behavior-test outcomes — the evaluation the
         conclusion rests on.</p>
       <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-        <span class="gate-status-not_started" style="padding:2px 12px;border-radius:9999px;font-weight:700;font-size:0.85em">not_started</span>
+        <span class="gate-status-passed" style="padding:2px 12px;border-radius:9999px;font-weight:700;font-size:0.85em">passed</span>
         <span class="muted small">evaluated by code</span>
-        <span class="muted small">0/1 passed</span>
+        <span class="muted small">3/3 passed</span>
+      </div>
+      
+    </div>
+    
+
+    
+    
+    
+    
+    <div class="decide-section" style="margin-top:18px">
+      <h3 class="overview-label">Conclusion logic — gate decision</h3>
+      
+      <div style="padding:10px 14px;background:#f0fdf4;border-left:4px solid #10b981;border-radius:4px;margin-bottom:8px">
+        <strong>✓ If primary tests pass:</strong>
+        
+        
+        
+      </div>
+      
+      
+      <div style="padding:10px 14px;background:#fef2f2;border-left:4px solid #dc2626;border-radius:4px">
+        <strong>✗ If primary tests fail:</strong>
+        
+        
       </div>
       
     </div>
@@ -1247,13 +1592,31 @@ cites:   ["grosberg2007evolution", "staps2019emergence"]</pre>
     
     
 
-    
-    
-    
-
   </div>
 
   
+  
+  <div class="overview-section"><h2 class="overview-label">Plan &amp; assumptions</h2>
+
+    
+    <div class="overview-section">
+      <h3 class="overview-label">Pipeline gate</h3>
+      <p class="muted" style="margin: 0 0 8px 0;font-size:0.88em">
+        Each study is a model-building gate: it answers <em>"Can we safely build the next layer?"</em>
+      </p>
+      
+      <div style="margin-bottom:6px"><strong>Prerequisites:</strong> <em class="muted">none (root study)</em></div>
+      
+      
+      
+    </div>
+    
+
+    
+
+    
+
+  </div>
   
 
   
@@ -1263,6 +1626,27 @@ cites:   ["grosberg2007evolution", "staps2019emergence"]</pre>
     
     
     
+    <div class="decide-section">
+      <h3 class="overview-label">Latest run outcomes</h3>
+      <div style="font-size:0.88em;color:#64748b;margin-bottom:8px">
+        baseline · seed ? ·
+        ?s simulated ·
+        ? history rows ·
+        started 1796582041.3459258
+      </div>
+      
+      
+      
+      <p class="muted" style="margin:0;font-size:0.9em">
+        <strong>3</strong> test outcomes
+        — <span style="color:#065f46;font-weight:600">3 PASS</span> ·
+        <span style="color:#991b1b;font-weight:600">0 FAIL</span>.
+        Per-test outcomes (measured value · evaluator · band) are canonical on the
+        <a onclick="_setStudyTab('audit')" style="cursor:pointer;color:#3b82f6;text-decoration:underline">Tests (in Audit) →</a>.
+      </p>
+      
+    </div>
+    
     
 
   </div>
@@ -1270,6 +1654,20 @@ cites:   ["grosberg2007evolution", "staps2019emergence"]</pre>
   
   <div class="overview-section" id="study-findings-authoring">
     <h2 class="overview-label">Record a finding</h2>
+    
+    <ul class="synthesis-list" style="margin:0 0 12px">
+      
+      <li style="display:flex;align-items:flex-start;gap:8px">
+        <button type="button" class="action-btn study-finding-del" data-id="s13-group-selection-wins-under-relatedness" title="Delete finding" style="font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
+        <span>Under high relatedness (clonal propagules), the between-group Price term is positive (0.0035) and the cooperative trait rises globally (net change 0.69077) DESPITE a negative within-group term (-0.00076) — collective selection genuinely overcomes selfish cell selection. <span class="muted small">(confirms)</span></span>
+      </li>
+      
+      <li style="display:flex;align-items:flex-start;gap:8px">
+        <button type="button" class="action-btn study-finding-del" data-id="s13-relatedness-gates-the-win" title="Delete finding" style="font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
+        <span>The win is relatedness-gated and the conflict is real: under low relatedness between-group variance collapses and cell selection wins (net change -0.28027), while the matched neutral control drifts near zero (net -0.00315). The negative within-group term in both selection arms confirms a genuine conflict resolution, not its absence. <span class="muted small">(confirms)</span></span>
+      </li>
+      
+    </ul>
     
     <form class="study-finding-add-form" onsubmit="return _submitStudyFindingAdd(this)" style="display:flex;flex-direction:column;gap:8px;max-width:680px">
       <textarea name="statement" required rows="2" placeholder="What did this study show? (one sentence)"
@@ -1312,7 +1710,7 @@ cites:   ["grosberg2007evolution", "staps2019emergence"]</pre>
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "a9fd488d66c305a667a94274048e2ee23b51a89d", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/a9fd488d66c305a667a94274048e2ee23b51a89d", "branch": "main", "lockfile": "uv.lock@87f957bd1d31", "generated_at": "2026-12-06 16:46 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "cee07470deb0e3f3418652aaf3019a647f758915", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/cee07470deb0e3f3418652aaf3019a647f758915", "branch": "main", "lockfile": "uv.lock@4e35baed2923", "generated_at": "2026-12-06 19:36 UTC"} };</script>
 <script src="/viva-genesis/workbench/assets/data-source.js"></script>
 <script src="/viva-genesis/workbench/assets/backend-features.js"></script>
 <script src="/viva-genesis/workbench/assets/rerun-link.js"></script>

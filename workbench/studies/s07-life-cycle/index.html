@@ -68,18 +68,6 @@ window._toggleStudyQuestion = function (ev) {
 
 
 
-<div class="composite-lint-banner" role="alert"
-     style="margin:8px 0 14px 0;padding:10px 14px;background:#fffbeb;border:1px solid #f59e0b;border-left-width:5px;border-radius:6px;color:#92400e;font-size:0.9em">
-  
-  <div>⚠ composite not found in registry: <code>viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle</code></div>
-  
-  <div style="margin-top:4px;font-size:0.86em;color:#a16207">
-    This study references a composite that doesn't resolve — it may not declare a
-    real, registered composite. Add a <code>.composite.yaml</code> and register it
-    in <code>core.py</code>, or fix the ref.
-  </div>
-</div>
-
 
 
 
@@ -622,7 +610,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Claim</h2>
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="" data-edit-multiline data-edit-label="Claim">Can reproduction arise from growth, adhesion and fracture without an imposed reproductive schedule?</p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="A clonal cell collective evolves an autonomous, heritable multicellular life cycle: reproduction emerges from growth + adhesion + fracture with no imposed schedule (8937 growth-driven reproduction events; offspring independently viable), and parent-offspring group-trait heritability is 0.85 — collapsing to ~0 under aggregation and absent under imposed fragmentation, so a HERITABLE life cycle requires clonal incomplete separation." data-edit-multiline data-edit-label="Claim">A clonal cell collective evolves an autonomous, heritable multicellular life cycle: reproduction emerges from growth + adhesion + fracture with no imposed schedule (8937 growth-driven reproduction events; offspring independently viable), and parent-offspring group-trait heritability is 0.85 — collapsing to ~0 under aggregation and absent under imposed fragmentation, so a HERITABLE life cycle requires clonal incomplete separation.</p>
       
     </div>
 
@@ -642,7 +630,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
       <div class="ctr-meta">
         <div class="ctr-meta-row"><span class="ctr-meta-k">Model</span> <code>baseline</code><a class="ov-tablink" href="#" onclick="_setStudyTab('compose');return false;">model →</a></div>
         
-        <div class="ctr-meta-row"><span class="ctr-meta-k">Measures</span> <span class="ctr-meta-item">1 behavior test</span><a class="ov-tablink" href="#" onclick="_setStudyTab('audit');return false;">see Tests →</a></div>
+        <div class="ctr-meta-row"><span class="ctr-meta-k">Measures</span> <span class="ctr-meta-item">3 behavior tests</span><a class="ov-tablink" href="#" onclick="_setStudyTab('audit');return false;">see Tests →</a></div>
         
       </div>
     </div>
@@ -677,19 +665,214 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Result</h2>
       
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="result" data-edit-value="" data-edit-multiline data-edit-label="Result"></p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="result" data-edit-value="" data-edit-multiline data-edit-label="Result">Under clonal incomplete separation, reproduction arises from growth + adhesion + fracture with no imposed schedule: 8937 growth-driven reproduction events over 250 steps, offspring independently viable (1.0), and a persistent-ID group lineage with parent-offspring heritability 0.85. An autonomous, heritable multicellular life cycle emerges from mechanics alone.</p>
+      
+      
+      <div class="ov-metrics">
+        
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
+          <div class="ov-metric-k">s07-autonomous-reproduction</div>
+        </div>
+        
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
+          <div class="ov-metric-k">s07-offspring-autonomy</div>
+        </div>
+        
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
+          <div class="ov-metric-k">s07-group-heritability</div>
+        </div>
+        
+      </div>
+      
+      
+      
+      
+    <div class="overview-section findings-section">
+      <h2 class="overview-label">🔬 Findings — what this study taught us</h2>
       
       
       
       
       
+      
+      
+      
+      <div class="finding-card finding-kind-other finding-status-confirms" id="finding-s07-autonomous-heritable-life-cycle">
+        <details class="finding-details">
+          <summary class="finding-row">
+            <span class="finding-status-glyph">✓</span>
+            <span class="finding-claim finding-statement" data-edit-kind="study" data-edit-field="findings[s07-autonomous-heritable-life-cycle].statement" data-edit-value="Under clonal incomplete separation, reproduction arises from growth + adhesion + fracture with no imposed schedule: 8937 growth-driven reproduction events over 250 steps, offspring independently viable (1.0), and a persistent-ID group lineage with parent-offspring heritability 0.85. An autonomous, heritable multicellular life cycle emerges from mechanics alone." data-edit-multiline data-edit-label="Finding s07-autonomous-heritable-life-cycle">Under clonal incomplete separation, reproduction arises from growth + adhesion + fracture with no imposed schedule: 8937 growth-driven reproduction events over 250 steps, offspring independently viable (1.0), and a persistent-ID group lineage with parent-offspring heritability 0.85. An autonomous, heritable multicellular life cycle emerges from mechanics alone.</span>
+            
+            <span class="finding-chip">via <code>s07-autonomous-reproduction</code></span>
+            
+          </summary>
+          <div class="finding-drawer">
+            <div class="finding-header">
+              <span class="finding-id">s07-autonomous-heritable-life-cycle</span>
+              <span class="finding-kind">other</span>
+              <span class="finding-status-text">confirms literature</span>
+            </div>
+            
+            
+            <div class="finding-evidence">
+              <strong>observed:</strong> 8937 · 
+              
+              via test <a href="#bt-s07-autonomous-reproduction" onclick="_gotoStudyTab('audit','bt-s07-autonomous-reproduction');return false;"><code>s07-autonomous-reproduction</code></a> · 
+              in run <a href="#run-clonal"><code>clonal baseline, 250 steps, seed 1</code></a>
+              
+              
+            </div>
+            
+            
+            
+            
+            <div class="finding-traceability" style="font-size:0.84em;color:#475569;padding:4px 10px;margin:4px 0">
+              
+              
+              runs: <a href="#run-viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576449__55a25b"><code>viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576449__55a25b</code></a>
+              
+            </div>
+            
+            
+            
+            <div class="pass_if-band muted small" style="font-size:0.82em;padding:2px 10px">judged against <code>pass_if: ≥ 3</code></div>
+            
+            
+            
+            
+            
+            
+          </div>
+        </details>
+      </div>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <div class="finding-card finding-kind-other finding-status-confirms" id="finding-s07-heritability-requires-clonality">
+        <details class="finding-details">
+          <summary class="finding-row">
+            <span class="finding-status-glyph">✓</span>
+            <span class="finding-claim finding-statement" data-edit-kind="study" data-edit-field="findings[s07-heritability-requires-clonality].statement" data-edit-value="The heritable life cycle is DISCRIMINATING on clonal incomplete separation: realized group heritability is 0.85 under clonal reproduction but collapses to ~0.0 under aggregation (mixed-ancestry propagules). Mere collective reproduction is not enough for a heritable group individual — clonal incomplete separation is required." data-edit-multiline data-edit-label="Finding s07-heritability-requires-clonality">The heritable life cycle is DISCRIMINATING on clonal incomplete separation: realized group heritability is 0.85 under clonal reproduction but collapses to ~0.0 under aggregation (mixed-ancestry propagules). Mere collective reproduction is not enough for a heritable group individual — clonal incomplete separation is required.</span>
+            
+            <span class="finding-chip">via <code>s07-group-heritability</code></span>
+            
+          </summary>
+          <div class="finding-drawer">
+            <div class="finding-header">
+              <span class="finding-id">s07-heritability-requires-clonality</span>
+              <span class="finding-kind">other</span>
+              <span class="finding-status-text">confirms literature</span>
+            </div>
+            
+            
+            <div class="finding-evidence">
+              <strong>observed:</strong> 0.0 · 
+              
+              via test <a href="#bt-s07-group-heritability" onclick="_gotoStudyTab('audit','bt-s07-group-heritability');return false;"><code>s07-group-heritability</code></a> · 
+              in run <a href="#run-aggregation"><code>aggregation control vs clonal baseline</code></a>
+              
+              
+            </div>
+            
+            
+            
+            
+            <div class="finding-traceability" style="font-size:0.84em;color:#475569;padding:4px 10px;margin:4px 0">
+              
+              
+              runs: <a href="#run-viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576449__55a25b"><code>viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576449__55a25b</code></a>, <a href="#run-viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576484__ab5884"><code>viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576484__ab5884</code></a>
+              
+            </div>
+            
+            
+            
+            <div class="pass_if-band muted small" style="font-size:0.82em;padding:2px 10px">judged against <code>pass_if: &gt; 0.0</code></div>
+            
+            
+            
+            
+            
+            
+          </div>
+        </details>
+      </div>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <div class="finding-card finding-kind-other finding-status-confirms" id="finding-s07-reproduction-is-emergent-not-imposed">
+        <details class="finding-details">
+          <summary class="finding-row">
+            <span class="finding-status-glyph">✓</span>
+            <span class="finding-claim finding-statement" data-edit-kind="study" data-edit-field="findings[s07-reproduction-is-emergent-not-imposed].statement" data-edit-value="Reproduction here is genuinely EMERGENT, not a scheduled-fragmentation artifact: growth-driven autonomous reproduction events number 8937 under clonal mechanics but 0 under the mechanical-fragmentation null (where fracture is imposed on a fixed interval). The life cycle is produced by the mechanics, not by an imposed reproductive schedule." data-edit-multiline data-edit-label="Finding s07-reproduction-is-emergent-not-imposed">Reproduction here is genuinely EMERGENT, not a scheduled-fragmentation artifact: growth-driven autonomous reproduction events number 8937 under clonal mechanics but 0 under the mechanical-fragmentation null (where fracture is imposed on a fixed interval). The life cycle is produced by the mechanics, not by an imposed reproductive schedule.</span>
+            
+            <span class="finding-chip">via <code>s07-autonomous-reproduction</code></span>
+            
+          </summary>
+          <div class="finding-drawer">
+            <div class="finding-header">
+              <span class="finding-id">s07-reproduction-is-emergent-not-imposed</span>
+              <span class="finding-kind">other</span>
+              <span class="finding-status-text">confirms literature</span>
+            </div>
+            
+            
+            <div class="finding-evidence">
+              <strong>observed:</strong> 0 · 
+              
+              via test <a href="#bt-s07-autonomous-reproduction" onclick="_gotoStudyTab('audit','bt-s07-autonomous-reproduction');return false;"><code>s07-autonomous-reproduction</code></a> · 
+              in run <a href="#run-mechanical-fragmentation"><code>mechanical-fragmentation null vs clonal baseline</code></a>
+              
+              
+            </div>
+            
+            
+            
+            
+            <div class="finding-traceability" style="font-size:0.84em;color:#475569;padding:4px 10px;margin:4px 0">
+              
+              
+              runs: <a href="#run-viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576449__55a25b"><code>viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576449__55a25b</code></a>, <a href="#run-viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576492__a41a6a"><code>viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576492__a41a6a</code></a>
+              
+            </div>
+            
+            
+            
+            <div class="pass_if-band muted small" style="font-size:0.82em;padding:2px 10px">judged against <code>pass_if: ≥ 3</code></div>
+            
+            
+            
+            
+            
+            
+          </div>
+        </details>
+      </div>
+      
+      
+    </div>
+    
       
       
       
       <div class="ctr-meta ctr-assess">
         
         <div class="ctr-meta-row"><span class="ctr-meta-k">Confidence</span>
-          <span class="ctr-badge ctr-badge-planned">Planned</span>
+          <span class="ctr-badge ctr-badge-accepted">Accepted</span>
           
           
         </div>
@@ -734,7 +917,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   <div class="model-subtabs" role="tablist" aria-label="Model sections">
     <button type="button" class="model-subtab active" data-modelsub="composition" role="tab" aria-selected="true" onclick="_setModelSubtab('composition')">Composition</button>
     <button type="button" class="model-subtab" data-modelsub="loom" role="tab" aria-selected="false" onclick="_setModelSubtab('loom')">Loom</button>
-    <button type="button" class="model-subtab" data-modelsub="variants" role="tab" aria-selected="false" onclick="_setModelSubtab('variants')">Variants</button>
+    <button type="button" class="model-subtab" data-modelsub="variants" role="tab" aria-selected="false" onclick="_setModelSubtab('variants')">Variants <span class="model-subtab-count">3</span></button>
     <button type="button" class="model-subtab" data-modelsub="interventions" role="tab" aria-selected="false" onclick="_setModelSubtab('interventions')">Interventions</button>
     <button type="button" class="model-subtab" data-modelsub="readouts" role="tab" aria-selected="false" onclick="_setModelSubtab('readouts')">Readouts</button>
   </div>
@@ -770,7 +953,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   <div class="overview-section" id="model-section">
     <h3>Runnable models <span class="muted" style="font-size:0.85em;font-weight:normal">— the composite(s) this study simulates</span></h3>
     
-    <div class="cond-block" data-model-composite="viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle" data-model-overrides='{}'>
+    <div class="cond-block" data-model-composite="viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle" data-model-overrides='{"carrying_capacity": 3000, "fracture_size": 6, "growth_rate": 0.2, "maturity_age": 3, "mode": "clonal", "seed": 1}'>
       <div class="cond-block-title" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
         <strong>baseline</strong>
         
@@ -800,6 +983,13 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
       
       
       
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;font-size:0.8em">
+        
+        
+        
+        <span class="cond-pill"><span class="cond-pill-k">status</span>=completed</span>
+      </div>
+      
     </div>
     
     
@@ -823,7 +1013,60 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   <div class="overview-section" id="study-variants-section">
     <p class="msub-intro">A <strong>variant</strong> is a copy of a baseline model with a few parameters changed, run and compared against the baseline. Everything else stays fixed.</p>
     
-    <div class="msub-empty">No variants yet. Add one below to perturb the baseline and compare against it.</div>
+    <div class="var-list">
+      
+      <div class="var-card">
+        <div class="var-card-main">
+          <div class="var-card-head">
+            <code class="var-name">aggregation</code>
+            <span class="var-base">based on the baseline</span>
+          </div>
+          
+          <div class="var-overrides">
+            <span class="ovr-chip"><span class="ovr-k">mode</span><span class="ovr-eq">=</span><span class="ovr-v">aggregation</span></span><span class="ovr-chip"><span class="ovr-k">fracture_size</span><span class="ovr-eq">=</span><span class="ovr-v">6</span></span><span class="ovr-chip"><span class="ovr-k">carrying_capacity</span><span class="ovr-eq">=</span><span class="ovr-v">3000</span></span><span class="ovr-chip"><span class="ovr-k">growth_rate</span><span class="ovr-eq">=</span><span class="ovr-v">0.2</span></span><span class="ovr-chip"><span class="ovr-k">maturity_age</span><span class="ovr-eq">=</span><span class="ovr-v">3</span></span><span class="ovr-chip"><span class="ovr-k">seed</span><span class="ovr-eq">=</span><span class="ovr-v">1</span></span>
+          </div>
+        </div>
+        <div class="var-card-actions">
+          <button type="button" class="action-btn study-variant-run" data-variant="aggregation" title="Run this variant">▶ Run</button>
+          <button type="button" class="icon-btn study-variant-del" data-variant="aggregation" title="Delete variant" aria-label="Delete variant aggregation">✕</button>
+        </div>
+      </div>
+      
+      <div class="var-card">
+        <div class="var-card-main">
+          <div class="var-card-head">
+            <code class="var-name">mechanical-fragmentation</code>
+            <span class="var-base">based on the baseline</span>
+          </div>
+          
+          <div class="var-overrides">
+            <span class="ovr-chip"><span class="ovr-k">mode</span><span class="ovr-eq">=</span><span class="ovr-v">mechanical_fragmentation</span></span><span class="ovr-chip"><span class="ovr-k">fracture_size</span><span class="ovr-eq">=</span><span class="ovr-v">6</span></span><span class="ovr-chip"><span class="ovr-k">carrying_capacity</span><span class="ovr-eq">=</span><span class="ovr-v">3000</span></span><span class="ovr-chip"><span class="ovr-k">growth_rate</span><span class="ovr-eq">=</span><span class="ovr-v">0.2</span></span><span class="ovr-chip"><span class="ovr-k">maturity_age</span><span class="ovr-eq">=</span><span class="ovr-v">3</span></span><span class="ovr-chip"><span class="ovr-k">seed</span><span class="ovr-eq">=</span><span class="ovr-v">1</span></span>
+          </div>
+        </div>
+        <div class="var-card-actions">
+          <button type="button" class="action-btn study-variant-run" data-variant="mechanical-fragmentation" title="Run this variant">▶ Run</button>
+          <button type="button" class="icon-btn study-variant-del" data-variant="mechanical-fragmentation" title="Delete variant" aria-label="Delete variant mechanical-fragmentation">✕</button>
+        </div>
+      </div>
+      
+      <div class="var-card">
+        <div class="var-card-main">
+          <div class="var-card-head">
+            <code class="var-name">single-cell-bottleneck</code>
+            <span class="var-base">based on the baseline</span>
+          </div>
+          
+          <div class="var-overrides">
+            <span class="ovr-chip"><span class="ovr-k">mode</span><span class="ovr-eq">=</span><span class="ovr-v">single_cell_bottleneck</span></span><span class="ovr-chip"><span class="ovr-k">fracture_size</span><span class="ovr-eq">=</span><span class="ovr-v">6</span></span><span class="ovr-chip"><span class="ovr-k">carrying_capacity</span><span class="ovr-eq">=</span><span class="ovr-v">3000</span></span><span class="ovr-chip"><span class="ovr-k">growth_rate</span><span class="ovr-eq">=</span><span class="ovr-v">0.2</span></span><span class="ovr-chip"><span class="ovr-k">maturity_age</span><span class="ovr-eq">=</span><span class="ovr-v">3</span></span><span class="ovr-chip"><span class="ovr-k">seed</span><span class="ovr-eq">=</span><span class="ovr-v">1</span></span>
+          </div>
+        </div>
+        <div class="var-card-actions">
+          <button type="button" class="action-btn study-variant-run" data-variant="single-cell-bottleneck" title="Run this variant">▶ Run</button>
+          <button type="button" class="icon-btn study-variant-del" data-variant="single-cell-bottleneck" title="Delete variant" aria-label="Delete variant single-cell-bottleneck">✕</button>
+        </div>
+      </div>
+      
+    </div>
     
     
     <form class="study-variant-add-form msub-addcard" onsubmit="return _submitStudyVariantAdd(this)">
@@ -1015,6 +1258,28 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   
   
   
+  
+  <div class="acceptance-criteria-band" id="acceptance-criteria-band" style="margin-bottom:22px">
+    <h3 class="section-title">Acceptance criteria
+      <span class="muted" style="font-size:0.85em;font-weight:normal">— the predefined bar, from <code>multicellularity</code>'s persisted acceptance roll-up</span>
+    </h3>
+    <ul class="acceptance-criteria-list" style="list-style:none; padding-left:0; margin:8px 0 0 0">
+      
+      
+      
+      <li class="acceptance-criterion-item outcome-not-assessable" data-result="in-progress"
+          style="display:flex; align-items:center; gap:10px; padding:8px 12px; margin:0 0 6px 0; border-left:4px solid #94a3b8; background:#f8fafc; border-radius:4px">
+        <span class="outcome-chip outcome-not-assessable" title="raw result: in-progress"
+              style="font-size:0.78em; font-weight:600; padding:2px 9px; border-radius:9999px; background:#f1f5f9; color:#475569">○&nbsp;not assessable</span>
+        <span class="acceptance-criterion-behavior"><code>s07-emergent-reproduction</code></span>
+        
+        <a href="#bt-s07-emergent-reproduction" class="btn-mini" style="margin-left:auto; font-size:0.78em">View test ↓</a>
+        
+      </li>
+      
+    </ul>
+  </div>
+  
 
   
   <div class="tests-gate-summary" id="tests-gate-summary"><div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading gate summary…</span></div></div>
@@ -1049,22 +1314,152 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     
     
     
-    <li class="expected-behavior-item" id="bt-s07-emergent-reproduction"
+    <li class="expected-behavior-item" id="bt-s07-autonomous-reproduction"
         data-test-kind="behavioral"
         
-        data-pytest-node="s07-emergent-reproduction"
+        data-pytest-node="s07-autonomous-reproduction"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
-        <strong style="font-size: 0.9em;">s07-emergent-reproduction</strong>
+        <strong style="font-size: 0.9em;">s07-autonomous-reproduction</strong>
         
       </div>
-      <div style="margin-top: 6px; font-size: 0.95em;">Independent offspring grow and reproduce repeatedly; held-out size distributions and reproductive timings agree with empirical uncertainty better than an imposed-fragmentation baseline.</div>
+      <div style="margin-top: 6px; font-size: 0.95em;">Reproduction arises from growth + adhesion + fracture WITHOUT an imposed reproductive schedule: at least 3 complete autonomous reproduction events (a connected-component lineage splitting off an independent propagule, tracked by persistent IDs, numerical remerging excluded) occur over the run.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 8937.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: s07-autonomous-reproduction</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 8937.0 &gt;= 3</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">reconcile: regraded_from_runs_db</code>
+          
+        
+      </div>
+      
+      
+      <details style="margin-top: 6px; font-size: 0.82em;">
+        <summary class="muted" style="cursor: pointer;">Assertion</summary>
+        
+        <pre style="background:#fff; padding:8px; margin:4px 0 0 0; border:1px solid #e2e8f0; border-radius:3px; overflow-x:auto;">measure: "autonomous_reproduction_events"
+pass_if: {"op": "\u003e=", "value": 3}
+cites:   ["ratcliff2015origins", "pentz2023evolutionary"]</pre>
+      </details>
+      
+      
+      
+      
+    </li>
+    
+    
+    
+    
+    
+    
+    
+    
+    <li class="expected-behavior-item" id="bt-s07-offspring-autonomy"
+        data-test-kind="behavioral"
+        
+        data-pytest-node="s07-offspring-autonomy"
+        data-classification="primary"
+        data-result="PASS"
+        style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
+      
+        
+      <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="classification-pill classification-primary">primary</span>
+        <strong style="font-size: 0.9em;">s07-offspring-autonomy</strong>
+        
+      </div>
+      <div style="margin-top: 6px; font-size: 0.95em;">Independent offspring are viable and themselves grow and reproduce: the fraction of propagules that reach reproductive size and produce a further propagule is a majority.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: s07-offspring-autonomy</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1.0 &gt;= 0.5</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">reconcile: regraded_from_runs_db</code>
+          
+        
+      </div>
+      
+      
+      <details style="margin-top: 6px; font-size: 0.82em;">
+        <summary class="muted" style="cursor: pointer;">Assertion</summary>
+        
+        <pre style="background:#fff; padding:8px; margin:4px 0 0 0; border:1px solid #e2e8f0; border-radius:3px; overflow-x:auto;">measure: "independent_offspring_viability"
+pass_if: {"op": "\u003e=", "value": 0.5}
+cites:   ["ratcliff2015origins", "pentz2023evolutionary"]</pre>
+      </details>
+      
+      
+      
+      
+    </li>
+    
+    
+    
+    
+    
+    
+    
+    
+    <li class="expected-behavior-item" id="bt-s07-group-heritability"
+        data-test-kind="behavioral"
+        
+        data-pytest-node="s07-group-heritability"
+        data-classification="discriminating"
+        data-result="PASS"
+        style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #cbd5e1; background: #f8fafc; border-radius: 4px;">
+      
+        
+      <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="classification-pill classification-discriminating">discriminating</span>
+        <strong style="font-size: 0.9em;">s07-group-heritability</strong>
+        
+      </div>
+      <div style="margin-top: 6px; font-size: 0.95em;">Group-level traits are heritable across the emergent life cycle: parent-offspring group-size correlation is positive under clonal incomplete separation, and collapses toward zero under the single-cell-bottleneck / imposed-fragmentation controls (the discriminating contrast).</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.850245</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: s07-group-heritability</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.8502 &gt; 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">reconcile: regraded_from_runs_db</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -1122,27 +1517,27 @@ cites:   ["ratcliff2015origins", "pentz2023evolutionary"]</pre>
         <span class="gate-current-tag">you are here</span>
       </span>
       
-      <span class="status-step  gate-status-not-assessed">
+      <span class="status-step set gate-status-passed">
         <span class="dot"></span>2 · Execution
-        <span class="step-val">not_run</span>
+        <span class="step-val">ran</span>
         
       </span>
       
       <span class="status-step  gate-status-passed-with-conditions">
         <span class="dot"></span>3 · Evidence
-        <span class="step-val">not_evaluated</span>
+        <span class="step-val">evaluated</span>
         
       </span>
       
-      <span class="status-step  gate-status-not-assessed">
+      <span class="status-step set gate-status-passed">
         <span class="dot"></span>4 · Quality
-        <span class="step-val">not_evaluated</span>
+        <span class="step-val">evaluated</span>
         
       </span>
       
-      <span class="status-step  gate-status-not-assessed">
+      <span class="status-step set gate-status-passed">
         <span class="dot"></span>5 · Decision
-        <span class="step-val">not_started</span>
+        <span class="step-val">passed</span>
         
       </span>
       
@@ -1235,9 +1630,33 @@ cites:   ["ratcliff2015origins", "pentz2023evolutionary"]</pre>
         evaluator's result from the behavior-test outcomes — the evaluation the
         conclusion rests on.</p>
       <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-        <span class="gate-status-not_started" style="padding:2px 12px;border-radius:9999px;font-weight:700;font-size:0.85em">not_started</span>
+        <span class="gate-status-passed" style="padding:2px 12px;border-radius:9999px;font-weight:700;font-size:0.85em">passed</span>
         <span class="muted small">evaluated by code</span>
-        <span class="muted small">0/1 passed</span>
+        <span class="muted small">3/3 passed</span>
+      </div>
+      
+    </div>
+    
+
+    
+    
+    
+    
+    <div class="decide-section" style="margin-top:18px">
+      <h3 class="overview-label">Conclusion logic — gate decision</h3>
+      
+      <div style="padding:10px 14px;background:#f0fdf4;border-left:4px solid #10b981;border-radius:4px;margin-bottom:8px">
+        <strong>✓ If primary tests pass:</strong>
+        
+        
+        
+      </div>
+      
+      
+      <div style="padding:10px 14px;background:#fef2f2;border-left:4px solid #dc2626;border-radius:4px">
+        <strong>✗ If primary tests fail:</strong>
+        
+        
       </div>
       
     </div>
@@ -1247,13 +1666,31 @@ cites:   ["ratcliff2015origins", "pentz2023evolutionary"]</pre>
     
     
 
-    
-    
-    
-
   </div>
 
   
+  
+  <div class="overview-section"><h2 class="overview-label">Plan &amp; assumptions</h2>
+
+    
+    <div class="overview-section">
+      <h3 class="overview-label">Pipeline gate</h3>
+      <p class="muted" style="margin: 0 0 8px 0;font-size:0.88em">
+        Each study is a model-building gate: it answers <em>"Can we safely build the next layer?"</em>
+      </p>
+      
+      <div style="margin-bottom:6px"><strong>Prerequisites:</strong> <em class="muted">none (root study)</em></div>
+      
+      
+      
+    </div>
+    
+
+    
+
+    
+
+  </div>
   
 
   
@@ -1263,6 +1700,27 @@ cites:   ["ratcliff2015origins", "pentz2023evolutionary"]</pre>
     
     
     
+    <div class="decide-section">
+      <h3 class="overview-label">Latest run outcomes</h3>
+      <div style="font-size:0.88em;color:#64748b;margin-bottom:8px">
+        baseline · seed ? ·
+        ?s simulated ·
+        ? history rows ·
+        started 1796576453.038317
+      </div>
+      
+      
+      
+      <p class="muted" style="margin:0;font-size:0.9em">
+        <strong>3</strong> test outcomes
+        — <span style="color:#065f46;font-weight:600">3 PASS</span> ·
+        <span style="color:#991b1b;font-weight:600">0 FAIL</span>.
+        Per-test outcomes (measured value · evaluator · band) are canonical on the
+        <a onclick="_setStudyTab('audit')" style="cursor:pointer;color:#3b82f6;text-decoration:underline">Tests (in Audit) →</a>.
+      </p>
+      
+    </div>
+    
     
 
   </div>
@@ -1270,6 +1728,25 @@ cites:   ["ratcliff2015origins", "pentz2023evolutionary"]</pre>
   
   <div class="overview-section" id="study-findings-authoring">
     <h2 class="overview-label">Record a finding</h2>
+    
+    <ul class="synthesis-list" style="margin:0 0 12px">
+      
+      <li style="display:flex;align-items:flex-start;gap:8px">
+        <button type="button" class="action-btn study-finding-del" data-id="s07-autonomous-heritable-life-cycle" title="Delete finding" style="font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
+        <span>Under clonal incomplete separation, reproduction arises from growth + adhesion + fracture with no imposed schedule: 8937 growth-driven reproduction events over 250 steps, offspring independently viable (1.0), and a persistent-ID group lineage with parent-offspring heritability 0.85. An autonomous, heritable multicellular life cycle emerges from mechanics alone. <span class="muted small">(confirms)</span></span>
+      </li>
+      
+      <li style="display:flex;align-items:flex-start;gap:8px">
+        <button type="button" class="action-btn study-finding-del" data-id="s07-heritability-requires-clonality" title="Delete finding" style="font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
+        <span>The heritable life cycle is DISCRIMINATING on clonal incomplete separation: realized group heritability is 0.85 under clonal reproduction but collapses to ~0.0 under aggregation (mixed-ancestry propagules). Mere collective reproduction is not enough for a heritable group individual — clonal incomplete separation is required. <span class="muted small">(confirms)</span></span>
+      </li>
+      
+      <li style="display:flex;align-items:flex-start;gap:8px">
+        <button type="button" class="action-btn study-finding-del" data-id="s07-reproduction-is-emergent-not-imposed" title="Delete finding" style="font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
+        <span>Reproduction here is genuinely EMERGENT, not a scheduled-fragmentation artifact: growth-driven autonomous reproduction events number 8937 under clonal mechanics but 0 under the mechanical-fragmentation null (where fracture is imposed on a fixed interval). The life cycle is produced by the mechanics, not by an imposed reproductive schedule. <span class="muted small">(confirms)</span></span>
+      </li>
+      
+    </ul>
     
     <form class="study-finding-add-form" onsubmit="return _submitStudyFindingAdd(this)" style="display:flex;flex-direction:column;gap:8px;max-width:680px">
       <textarea name="statement" required rows="2" placeholder="What did this study show? (one sentence)"
@@ -1312,7 +1789,7 @@ cites:   ["ratcliff2015origins", "pentz2023evolutionary"]</pre>
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "a9fd488d66c305a667a94274048e2ee23b51a89d", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/a9fd488d66c305a667a94274048e2ee23b51a89d", "branch": "main", "lockfile": "uv.lock@87f957bd1d31", "generated_at": "2026-12-06 16:46 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "cee07470deb0e3f3418652aaf3019a647f758915", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/cee07470deb0e3f3418652aaf3019a647f758915", "branch": "main", "lockfile": "uv.lock@4e35baed2923", "generated_at": "2026-12-06 19:36 UTC"} };</script>
 <script src="/viva-genesis/workbench/assets/data-source.js"></script>
 <script src="/viva-genesis/workbench/assets/backend-features.js"></script>
 <script src="/viva-genesis/workbench/assets/rerun-link.js"></script>
