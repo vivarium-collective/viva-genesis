@@ -7,7 +7,7 @@ simulator:
   ref: 0.1.5
   registry: git
 question: Does exchange increase the fitness of contact-seeking phenotypes?
-claim:
+claim: "Metabolic exchange is necessary to select for contact — a heritable adhesion propensity is positively selected (selection coefficient +0.63, contact fixes) with exchange on, but negatively selected (-0.36, contact eliminated) in the matched no-exchange control. Investigating."
 hypothesis: Exchange creates positive selection for contact (adhesion-seeking phenotypes invade and persist).
 concept: endosymbiosis transition bridge
 topic: eukaryogenesis
@@ -103,7 +103,7 @@ behavior_tests:
   measure: fitness_gain_relative_to_no_exchange
 visualizations:
 - name: selection-invasion
-  address: local:SelectionInvasionViz
+  address: html:workspace/studies/study-selection-for-proximity/viz/selection-invasion.html
   config:
     title: Exchange selects for contact — the adhesive phenotype invades to fixation
   rendered: workspace/studies/study-selection-for-proximity/viz/selection-invasion.html
@@ -116,6 +116,11 @@ findings:
     from_test: study-selection-for-proximity-discriminates
     from_run: proto_endosymbiosis_hybrid coupled-selection (exchange on) vs coupled-no-exchange control, seed 1
   inferential_scope: Reduced coupled model (replicator on contact propensity; frequency-dependent exchange benefit vs energetic adhesion cost). Establishes that exchange CAN select for contact given benefit>cost and partner availability; does NOT model spatial exchange PDE or membrane mechanics (M2+). The selection is regime-dependent — a frequency threshold exists (full phase map = M4).
+  provenance:
+    note: Discriminating campaign, seed 1 — coupled-selection (exchange on) vs coupled-no-exchange control on proto_endosymbiosis_hybrid.
+    run_ids:
+    - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1796526037__d8a893
+    - viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid__1796526039__13de09
 runs:
 - name: viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793500736__44a285
   status: completed

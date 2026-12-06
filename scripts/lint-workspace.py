@@ -635,26 +635,123 @@ def main() -> None:
         for _w in check_evidence_basis_coverage(studies_by_dir):
             print(f"LINT WARNING: evidence-basis: {_w}", file=sys.stderr)
 
-    # G (WARN) — delegate the "every study declares a visualization" gate to the
-    # SHARED viva_superpowers.report_linter (single source of truth) rather than a
-    # local re-implementation. That gate is a hard error there, but it only runs via
-    # /viva:report + the dashboard; surfacing it (non-blocking) in the CI lint closes
-    # the blind spot where an agentic flow writes studies + verdicts without ever
-    # invoking the report linter (e.g. an in-process discovery cycle). Only the
-    # `missing_visualizations` findings are surfaced here — the linter's other checks
-    # stay the report's concern — and any import/run failure is swallowed so the lint
-    # never hard-depends on the installed viva_superpowers version.
+    # G (BLOCKING, scoped to changed studies) — the readiness-linter gate.
+    #
+    # WHY THIS IS BLOCKING NOW: the shared report linter (the same gate /viva:report
+    # and the dashboard run) already flags a study that "looks done but isn't" —
+    # study_claim_empty, verdict_divergence, missing_visualizations,
+    # visualization_address_unresolved, incomplete_summaries, missing_provenance.
+    # This script USED to import it and surface only `missing_visualizations` as a
+    # non-blocking WARNING, so those findings never failed CI. That is exactly how a
+    # batch of studies merged "evaluated" with empty claims, divergent verdicts, and
+    # dead viz addresses (eukaryogenesis, PR #247) — nothing gated it.
+    #
+    # The fix is a gate, but scoped to the studies THIS branch changed (diff vs the
+    # merge base), not the whole workspace: that blocks NEW regressions without
+    # requiring the entire pre-existing backlog be cleaned first. It blocks on
+    # error-level findings AND the STUDY_COMPLETENESS family (e.g. the warning-level
+    # study_claim_empty), and honours the authored opt-outs in
+    # .pbg/report-lint-overrides.json. A study legitimately still in design records an
+    # override there (documented) rather than silently shipping incomplete.
     try:
-        from viva_superpowers.report_linter import lint_workspace_report as _lwr
-        for _f in _lwr(WS_ROOT):
-            if getattr(_f, "check", None) == "missing_visualizations":
-                print(f"LINT WARNING: missing-visualizations: study "
-                      f"{getattr(_f, 'study_slug', '?')} declares no visualization "
-                      f"(shared report_linter gate — hard error at /viva:report)",
-                      file=sys.stderr)
+        try:
+            from discovery_engine.reporting.linter import (
+                lint_workspace_report as _lwr,
+                load_overrides as _load_ov,
+                STUDY_COMPLETENESS_CHECKS as _COMPLETENESS,
+            )
+        except Exception:  # pragma: no cover — forward-compat alias
+            from viva_superpowers.report_linter import (  # type: ignore
+                lint_workspace_report as _lwr,
+                load_overrides as _load_ov,
+                STUDY_COMPLETENESS_CHECKS as _COMPLETENESS,
+            )
+
+        def _changed_study_slugs(ws_root: Path) -> set[str] | None:
+            """Slugs of studies changed vs the base branch plus any uncommitted/staged
+            edits. Returns None when git can't tell us (never block spuriously on a
+            weird checkout). Robust to the SHALLOW checkout CI uses: it fetches the
+            base ref and uses a two-dot diff (tree-vs-tree), which does not need a
+            common merge-base the shallow history may lack."""
+            import os as _os
+
+            def _diff(a: str, b: str) -> list[str] | None:
+                r = subprocess.run(["git", "diff", "--name-only", a, b],
+                                   cwd=ws_root, capture_output=True, text=True)
+                return r.stdout.split() if r.returncode == 0 else None
+
+            paths: set[str] = set()
+            determined = False
+            base_ref = _os.environ.get("GITHUB_BASE_REF")  # set on a PR
+            if base_ref:
+                # CI (pull_request): the checkout is shallow and may lack origin/<base>,
+                # so fetch it explicitly, then two-dot diff against it.
+                subprocess.run(
+                    ["git", "fetch", "--no-tags", "--depth=1", "origin",
+                     f"+refs/heads/{base_ref}:refs/remotes/origin/{base_ref}"],
+                    cwd=ws_root, capture_output=True, text=True)
+                d = _diff(f"origin/{base_ref}", "HEAD")
+                if d is not None:
+                    paths.update(d)
+                    determined = True
+            if not determined:
+                # Local / push: three-dot vs origin/main (uses merge-base; fine with
+                # full history), then fallbacks.
+                for b in ("origin/main", "origin/master", "main", "master"):
+                    mb = subprocess.run(["git", "merge-base", b, "HEAD"],
+                                        cwd=ws_root, capture_output=True, text=True)
+                    if mb.returncode != 0:
+                        continue
+                    d = _diff(mb.stdout.strip(), "HEAD")
+                    if d is not None:
+                        paths.update(d)
+                        determined = True
+                        break
+            # Local WIP (unstaged + staged), so a pre-commit / pre-push run catches it too.
+            for args in (["git", "diff", "--name-only"], ["git", "diff", "--cached", "--name-only"]):
+                r = subprocess.run(args, cwd=ws_root, capture_output=True, text=True)
+                if r.returncode == 0:
+                    paths.update(r.stdout.split())
+            if not determined and not paths:
+                return None
+            slugs: set[str] = set()
+            for p in paths:
+                m = re.search(r"(?:^|/)studies/([^/]+)/", p)
+                if m:
+                    slugs.add(m.group(1))
+            return slugs
+
+        _changed = _changed_study_slugs(WS_ROOT)
+        if _changed is None:
+            print("LINT WARNING: readiness gate skipped — could not determine changed "
+                  "studies from git (not a repo / no base).", file=sys.stderr)
+        elif _changed:
+            _overrides = _load_ov(WS_ROOT)
+            _blocking = [
+                _f for _f in _lwr(WS_ROOT)
+                if getattr(_f, "study_slug", None) in _changed
+                and (getattr(_f, "level", None) == "error"
+                     or getattr(_f, "check", None) in _COMPLETENESS)
+                and getattr(_f, "override_key", None) not in _overrides
+            ]
+            if _blocking:
+                print(f"\nLINT ERROR: readiness gate — {len(_blocking)} blocking "
+                      f"finding(s) on studies changed by this branch "
+                      f"({', '.join(sorted(_changed))}):", file=sys.stderr)
+                for _f in _blocking:
+                    print(f"  [{_f.level}] {_f.check}: {_f.study_slug} @ {_f.field_path}",
+                          file=sys.stderr)
+                    print(f"      {_f.message}", file=sys.stderr)
+                    print(f"      fix it, or (if the study is genuinely still in design) "
+                          f"record this override_key in .pbg/report-lint-overrides.json: "
+                          f"{_f.override_key}", file=sys.stderr)
+                _audit_errors.append(
+                    f"readiness gate: {len(_blocking)} blocking finding(s) on changed studies "
+                    f"(see details above) — author the missing content or record a documented override."
+                )
     except Exception as _e:
-        print(f"LINT WARNING: missing-visualizations check skipped "
-              f"(shared report_linter unavailable: {_e})", file=sys.stderr)
+        print(f"LINT WARNING: readiness gate skipped "
+              f"(report linter unavailable: {_e})", file=sys.stderr)
 
     if _audit_errors:
         for _e in _audit_errors:

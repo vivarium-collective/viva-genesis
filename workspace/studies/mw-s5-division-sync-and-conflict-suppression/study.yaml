@@ -7,7 +7,7 @@ simulator:
   ref: 0.1.5
   registry: git
 question: Do division synchronization, copy-number segregation, and conflict suppression make host and partner a single heritable individual?
-claim:
+claim: "Faithful co-inheritance is retained at baseline — the settled symbiont-bearing lineage fraction is 0.61, above the 0.5 majority-retention bound — consistent with host and symbiont behaving as one heritable individual under default fidelity and loss. Investigating: baseline arm only; division-synchronization and conflict-suppression contrasts are not yet run."
 concept: morowitz-structural-and-integration-barriers
 topic: eukaryogenesis
 status: planned
@@ -50,7 +50,12 @@ behavior_tests:
     provenance:
       kind: calibration
       note: 'Baseline run of proto_endosymbiosis_transmission (defaults: fidelity=0.95, loss_rate=0.05, seed=1, 120 steps): settled symbiont-bearing fraction = 0.609 (settled n_sym=121.9, n_free=78.1), above the 0.5 majority-retention bound => PASS.'
-visualizations: []
+visualizations:
+- name: retention-under-conflict
+  address: html:workspace/studies/mw-s5-division-sync-and-conflict-suppression/viz/retention-under-conflict.html
+  config:
+    title: Faithful co-inheritance retained — symbiont-bearing fraction vs the majority bound
+  rendered: workspace/studies/mw-s5-division-sync-and-conflict-suppression/viz/retention-under-conflict.html
 findings:
 - id: mw-s5-symbiont-retained-against-conflict-at-baseline
   statement: 'Baseline vertical transmission (proto_endosymbiosis_transmission, defaults: fidelity=0.95, loss_rate=0.05, 120 steps): the settled symbiont-bearing lineage fraction is 0.609, above the 0.5 majority-retention bound — faithful co-inheritance is retained against conflict/partner-loss, consistent with host+symbiont behaving as a single heritable individual at these parameters. Retention (0.61) is the majority but not overwhelming outcome: conflict at loss_rate=0.05 is counterbalanced by high fidelity (0.95) and net benefit, leaving ~39% of lineages symbiont-free. Note this measures retention only; an explicit cheater-invasion arm and a division-synchronization index are unmodeled capability gaps, so integrated individuality is supported but not yet stress-tested against invasion.'
@@ -310,3 +315,7 @@ pipeline_gate:
     blocked_by: []
     evaluated_by: code
     diverges_from_authored: false
+confidence: Investigating
+conclusion_logic:
+  if_primary_tests_pass: "Faithful co-inheritance is retained above the majority bound, consistent with host and symbiont forming a single heritable individual at the tested fidelity and loss."
+  if_primary_tests_fail: "Symbiont-bearing lineages fall below majority retention, so co-inheritance is not stable at the tested parameters; division-sync and conflict-suppression contrasts are needed to find where it is."

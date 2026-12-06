@@ -54,3 +54,7 @@ workspace/.discovery/
 .wb.log
 .discovery/
 workspace/.discovery/
+
+# Report-lint overrides are AUTHORED opt-outs (documented in-file) and MUST be
+# committed so CI + publish honour them.
+!.pbg/report-lint-overrides.json

@@ -7,7 +7,7 @@ simulator:
   ref: 0.1.5
   registry: git
 question: Does the partnership create a capability neither free-living partner sustains alone, or only an additive benefit?
-claim:
+claim: "Baseline multimetabolite exchange delivers a positive mutual benefit — the Liebig-limited minimum of the two reciprocally exchanged settled fluxes is 1.52 — a realized bidirectional exchange, not merely additive. Investigating: baseline arm only; the free-living and one-way controls that would separate emergent from additive capability are not yet run."
 concept: morowitz-structural-and-integration-barriers
 topic: eukaryogenesis
 status: planned
@@ -52,7 +52,12 @@ behavior_tests:
     provenance:
       kind: calibration
       note: 'Baseline run of proto_endosymbiosis_multimetab (defaults, seed=1, 120 steps): settled symbiont_a_conc=1.70, host_b_conc=1.52, Liebig min (mutualistic_exchange_benefit) = 1.516 > 0 => PASS. Threshold is the existence bound (>0), not an emergence/super-additivity bound, which this single-arm study cannot test.'
-visualizations: []
+visualizations:
+- name: emergent-exchange-benefit
+  address: html:workspace/studies/mw-s3-emergent-capability-vs-additive-benefit/viz/emergent-exchange-benefit.html
+  config:
+    title: A realized bidirectional exchange benefit — Liebig-limited mutual benefit over time
+  rendered: workspace/studies/mw-s3-emergent-capability-vs-additive-benefit/viz/emergent-exchange-benefit.html
 findings:
 - id: mw-s3-realized-bidirectional-exchange-benefit-exists
   statement: 'Baseline multimetabolite exchange (proto_endosymbiosis_multimetab, defaults, 120 steps): a realized bidirectional exchange benefit exists — the Liebig-limited minimum of the two reciprocally exchanged settled fluxes is 1.516 (settled symbiont_a_conc=1.70, host_b_conc=1.52). The partnership delivers a positive mutual benefit at contact. This does NOT by itself demonstrate emergence: with no single-partner / partner-exclusion control arm in this baseline, super-additivity vs the best single partner is untested, so the additive-vs-emergent question is unresolved — a matched single-partner arm is the capability gap.'
@@ -312,3 +317,7 @@ pipeline_gate:
     blocked_by: []
     evaluated_by: code
     diverges_from_authored: false
+confidence: Investigating
+conclusion_logic:
+  if_primary_tests_pass: "The partnership realizes a bidirectional exchange benefit (Liebig-minimum of the reciprocal fluxes > 0) — a mutual capability rather than a bare additive sum."
+  if_primary_tests_fail: "No realized mutual exchange benefit above the bound — the partnership would be additive at best; free-living and one-way controls are required to separate emergent from additive capability."

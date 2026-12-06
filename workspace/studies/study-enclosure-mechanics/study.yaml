@@ -7,7 +7,7 @@ simulator:
   ref: 0.1.5
   registry: git
 question: Can selected contact transition to stable enclosure under physical constraints?
-claim:
+claim: "Stable, persistent enclosure is the majority outcome (P=0.95) only in the geometry-first regime where adhesion overcomes the bending neck-closure barrier and survives perturbation; under conflict it falls to P=0.14 (seals but unwraps) — supporting geometry-first conditionally rather than parasitism-first. Investigating."
 hypothesis: Physically constrained remodelling reaches stable enclosure in a majority of the feasible regime.
 concept: endosymbiosis transition bridge
 topic: eukaryogenesis
@@ -58,7 +58,7 @@ behavior_tests:
     value: 0.5
 visualizations:
 - name: enclosure-phase-map
-  address: local:EnclosurePhaseViz
+  address: html:workspace/studies/study-enclosure-mechanics/viz/enclosure-phase-map.html
   config:
     title: Stable enclosure is regime-dependent — a mechanical budget, not a given
   rendered: workspace/studies/study-enclosure-mechanics/viz/enclosure-phase-map.html
