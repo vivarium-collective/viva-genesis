@@ -1,0 +1,19 @@
+{
+  "insight": "Obligate bidirectional (two-metabolite, Liebig-limited) syntrophy is proximity-dependent much like the one-way case when production is BALANCED (54x contact-vs-distal advantage, cf. M6's 49x), but adds a new constraint: the mutual benefit is capped at the SCARCER reciprocal flux, so asymmetric production (B=0.2 vs A=1.0) yields only 0.30 vs 1.52 \u2014 20% of balanced \u2014 even at contact. So the syntrophy/hydrogen hypotheses require metabolic RECIPROCITY, not just proximity; an imbalanced pair is starved regardless of contact.",
+  "overall": "mismatch",
+  "schema": "conclusion_card/v1",
+  "tracks": {
+    "biological_validation": {
+      "basis": "",
+      "result": "FAIL"
+    },
+    "explanatory_gain": {
+      "basis": "",
+      "result": "PARTIAL"
+    },
+    "regression_compatibility": {
+      "basis": "",
+      "result": "PASS"
+    }
+  }
+}

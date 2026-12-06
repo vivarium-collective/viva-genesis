@@ -1,0 +1,19 @@
+{
+  "insight": "Calibrated (k_diffusion=0.001, 250 steps): proximate (mixed) partners sustain cross-lineage flux 4.0e-22 mol/tick while distant (segregated) partners sustain only 1.8e-23 \u2014 a 22x proximity advantage, so selection favours persistent contact. The advantage is diffusion- dependent: at k_diffusion=0.1 the mixed/segregated ratio is 1.26 (proximity barely matters, diffusion carries the intermediate). Establishes that proximity selection is a spatial- structure effect, not a given \u2014 a precondition for intimate symbiosis. Direct in-process run.",
+  "overall": "drift",
+  "schema": "conclusion_card/v1",
+  "tracks": {
+    "biological_validation": {
+      "basis": "",
+      "result": "PASS"
+    },
+    "explanatory_gain": {
+      "basis": "",
+      "result": "PARTIAL"
+    },
+    "regression_compatibility": {
+      "basis": "",
+      "result": "PASS"
+    }
+  }
+}

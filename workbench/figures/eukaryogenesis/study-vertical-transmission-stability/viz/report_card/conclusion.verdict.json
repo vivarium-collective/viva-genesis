@@ -1,0 +1,19 @@
+{
+  "insight": "An established endosymbiosis is evolutionarily STABLE (retention 0.78) only when transmission fidelity and the selective benefit together outrun conflict/partner-loss and segregational leakage; under high conflict it decays to 0.03 even though it established. Establishment (M3) does NOT guarantee permanence \u2014 retention also collapses under low transmission fidelity (0.19) or no net benefit (0.06).",
+  "overall": "mismatch",
+  "schema": "conclusion_card/v1",
+  "tracks": {
+    "biological_validation": {
+      "basis": "",
+      "result": "FAIL"
+    },
+    "explanatory_gain": {
+      "basis": "",
+      "result": "PARTIAL"
+    },
+    "regression_compatibility": {
+      "basis": "",
+      "result": "PASS"
+    }
+  }
+}

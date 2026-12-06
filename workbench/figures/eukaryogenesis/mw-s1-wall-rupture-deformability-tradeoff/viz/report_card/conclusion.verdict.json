@@ -1,0 +1,19 @@
+{
+  "insight": "Baseline enclosure (proto_endosymbiosis_enclosure, defaults, 120 steps): the settled sealed (membrane-intact) fraction is 0.627 \u2014 stable enclosure is the majority outcome, consistent with a geometry-first route to enclosure. Physical enclosure is thus achievable at the default adhesion/bending/perturbation balance.",
+  "overall": "mismatch",
+  "schema": "conclusion_card/v1",
+  "tracks": {
+    "biological_validation": {
+      "basis": "",
+      "result": "FAIL"
+    },
+    "explanatory_gain": {
+      "basis": "",
+      "result": "PARTIAL"
+    },
+    "regression_compatibility": {
+      "basis": "",
+      "result": "PASS"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "insight": "A self-reinforcing contact+enclosure regime EXISTS: joint_feasibility_region=0.91 when exchange selects contact AND contact's adhesion overcomes the bending barrier AND the seal persists. It collapses to 0.07 when contact is not selected (benefit<cost), and (directly measured) toward zero when enclosure destabilises (0.14) or the bending barrier blocks sealing (0.21). So selection-for-contact and stable enclosure CO-SUCCEED only when all three conditions align \u2014 the coupled eukaryogenesis transition is feasible along the syntrophy->enclosure path, but narrowly.",
+  "overall": "mismatch",
+  "schema": "conclusion_card/v1",
+  "tracks": {
+    "biological_validation": {
+      "basis": "",
+      "result": "FAIL"
+    },
+    "explanatory_gain": {
+      "basis": "",
+      "result": "PARTIAL"
+    },
+    "regression_compatibility": {
+      "basis": "",
+      "result": "PASS"
+    }
+  }
+}

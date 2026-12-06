@@ -1,6 +1,6 @@
 {
   "mode": "snapshot",
   "repo": "https://github.com/vivarium-collective/viva-genesis.git",
-  "commit": "dda90a709f5624fe685ce1115c751556b6b72059",
-  "generated_from_ref": "fix/s1-community-redundancy-viz"
+  "commit": "be52c4faf4ba11f22083f95c4ebf7eb880767741",
+  "generated_from_ref": "runs/eukaryogenesis-evidence"
 }

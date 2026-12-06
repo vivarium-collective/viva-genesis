@@ -1,0 +1,66 @@
+{
+  "count_split": {
+    "acceptance_criteria": {
+      "fail": 0,
+      "pass": 0,
+      "total": 0
+    },
+    "committed_rerunnable": 2,
+    "expected_fail": {
+      "behaved": 0,
+      "total": 0
+    },
+    "label": "pins: 0/0; acceptance: 0/0; unclassified: 2",
+    "narrated": 0,
+    "regression_pins": {
+      "fail": 0,
+      "pass": 0,
+      "total": 0
+    },
+    "unclassified": 2
+  },
+  "n_fail": 0,
+  "n_pass": 0,
+  "n_total": 2,
+  "overall": "drift",
+  "schema": "behavior_test_card/v1",
+  "tests": [
+    {
+      "band": "expected > 0.5",
+      "band_basis": "Calibrated at p_diacid=1e-8, p_monoacid=1e-7, k_wash=0.01, 250 steps (og-07 nominal): the connected arm (coupling=shared) settles to 0.536 (PASS) while the isolated control (coupling=private, the `isolated-control` variant) settles to 0.464 (FAIL) \u2014 a partner-dependent advantage of connected/isolated = 1.15. A majority of capabilities are redundantly covered only with cross-feeding.",
+      "cites": [
+        "imachi-nature-2020",
+        "santana-molina-nee-2025"
+      ],
+      "detail": "derived-scalar computer 'settled_metacommunity_robustness' error: 'community/metacommunity_robustness'",
+      "en": "The connected community develops functional redundancy \u2014 a majority of protometabolic capabilities held by >= 2 compartments (robust to a single-compartment loss). This only rises above the ~0.46 seeded floor when cross-feeding fills in capabilities, so the >0.5 threshold discriminates the connected community from the isolated (no-exchange) control: the partner dependence IS the gap between the two arms.",
+      "expected_fail": false,
+      "gate_class": null,
+      "margin": null,
+      "measured_value": null,
+      "meter": null,
+      "name": "community-redundancy-develops",
+      "result": "SKIP",
+      "severity": null,
+      "units": "",
+      "verdict": null
+    },
+    {
+      "band": "",
+      "band_basis": "Exchange fluxes must conserve carbon; worst-case C residual stays ~0 (observed 5.6e-11).",
+      "cites": [],
+      "detail": "derived-scalar computer 'exchange_mass_balance_residual' error: 'ledger/C_residual_max'",
+      "en": "Exchanged metabolites close an elemental carbon mass balance (no free lunch).",
+      "expected_fail": false,
+      "gate_class": null,
+      "margin": null,
+      "measured_value": null,
+      "meter": null,
+      "name": "exchange-mass-balanced",
+      "result": "SKIP",
+      "severity": null,
+      "units": "",
+      "verdict": null
+    }
+  ]
+}

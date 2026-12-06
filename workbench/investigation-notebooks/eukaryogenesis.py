@@ -37,1204 +37,11 @@ if _os.environ.get("PYTHONUTF8") != "1":
 
 # **Competing frameworks**
 #
-# - T
-# - h
-# - e
-# - 
-# - c
-# - a
-# - m
-# - p
-# - a
-# - i
-# - g
-# - n
-# - 
-# - t
-# - e
-# - s
-# - t
-# - s
-# - 
-# - f
-# - i
-# - v
-# - e
-# - 
-# - h
-# - y
-# - p
-# - o
-# - t
-# - h
-# - e
-# - s
-# - i
-# - s
-# - 
-# - f
-# - a
-# - m
-# - i
-# - l
-# - i
-# - e
-# - s
-# - 
-# - h
-# - e
-# - a
-# - d
-# - 
-# - t
-# - o
-# - 
-# - h
-# - e
-# - a
-# - d
-# - 
-# - r
-# - a
-# - t
-# - h
-# - e
-# - r
-# - 
-# - t
-# - h
-# - a
-# - n
-# - 
-# - a
-# - s
-# - s
-# - u
-# - m
-# - i
-# - n
-# - g
-# - 
-# - o
-# - n
-# - e
-# - 
-# - h
-# - i
-# - s
-# - t
-# - o
-# - r
-# - y
-# - ,
-# - 
-# - e
-# - a
-# - c
-# - h
-# - 
-# - a
-# - u
-# - t
-# - h
-# - o
-# - r
-# - e
-# - d
-# - 
-# - s
-# - o
-# - 
-# - t
-# - h
-# - e
-# - 
-# - c
-# - y
-# - c
-# - l
-# - e
-# - 
-# - c
-# - a
-# - n
-# - 
-# - h
-# - o
-# - l
-# - d
-# - 
-# - t
-# - h
-# - e
-# - m
-# - 
-# - i
-# - n
-# - 
-# - t
-# - e
-# - n
-# - s
-# - i
-# - o
-# - n
-# - :
-# - 
-# - H
-# - 1
-# - 
-# - S
-# - y
-# - n
-# - t
-# - r
-# - o
-# - p
-# - h
-# - y
-# - -
-# - f
-# - i
-# - r
-# - s
-# - t
-# - 
-# - —
-# - 
-# - m
-# - e
-# - t
-# - a
-# - b
-# - o
-# - l
-# - i
-# - c
-# - 
-# - c
-# - o
-# - m
-# - p
-# - l
-# - e
-# - m
-# - e
-# - n
-# - t
-# - a
-# - r
-# - i
-# - t
-# - y
-# - 
-# - s
-# - e
-# - l
-# - e
-# - c
-# - t
-# - s
-# - 
-# - f
-# - o
-# - r
-# - 
-# - p
-# - r
-# - o
-# - x
-# - i
-# - m
-# - i
-# - t
-# - y
-# - 
-# - b
-# - e
-# - f
-# - o
-# - r
-# - e
-# - 
-# - e
-# - n
-# - c
-# - l
-# - o
-# - s
-# - u
-# - r
-# - e
-# - 
-# - (
-# - d
-# - i
-# - s
-# - c
-# - r
-# - i
-# - m
-# - i
-# - n
-# - a
-# - t
-# - o
-# - r
-# - :
-# - 
-# - s
-# - e
-# - l
-# - e
-# - c
-# - t
-# - i
-# - o
-# - n
-# - 
-# - f
-# - o
-# - r
-# - 
-# - a
-# - d
-# - h
-# - e
-# - s
-# - i
-# - o
-# - n
-# - 
-# - /
-# - 
-# - e
-# - n
-# - c
-# - o
-# - u
-# - n
-# - t
-# - e
-# - r
-# - 
-# - p
-# - e
-# - r
-# - s
-# - i
-# - s
-# - t
-# - e
-# - n
-# - c
-# - e
-# - 
-# - u
-# - n
-# - d
-# - e
-# - r
-# - 
-# - d
-# - i
-# - f
-# - f
-# - u
-# - s
-# - i
-# - o
-# - n
-# - -
-# - l
-# - i
-# - m
-# - i
-# - t
-# - e
-# - d
-# - 
-# - e
-# - x
-# - c
-# - h
-# - a
-# - n
-# - g
-# - e
-# - ;
-# - 
-# - c
-# - f
-# - .
-# - 
-# - I
-# - m
-# - a
-# - c
-# - h
-# - i
-# - 
-# - 2
-# - 0
-# - 2
-# - 0
-# - 
-# - e
-# - n
-# - t
-# - a
-# - n
-# - g
-# - l
-# - e
-# - -
-# - e
-# - n
-# - g
-# - u
-# - l
-# - f
-# - -
-# - e
-# - n
-# - d
-# - o
-# - g
-# - e
-# - n
-# - i
-# - z
-# - e
-# - )
-# - .
-# - 
-# - H
-# - 2
-# - 
-# - H
-# - o
-# - s
-# - t
-# - -
-# - c
-# - o
-# - m
-# - p
-# - l
-# - e
-# - x
-# - i
-# - t
-# - y
-# - -
-# - f
-# - i
-# - r
-# - s
-# - t
-# - 
-# - —
-# - 
-# - p
-# - r
-# - o
-# - t
-# - r
-# - u
-# - s
-# - i
-# - o
-# - n
-# - s
-# - 
-# - a
-# - n
-# - d
-# - 
-# - c
-# - o
-# - m
-# - p
-# - a
-# - r
-# - t
-# - m
-# - e
-# - n
-# - t
-# - a
-# - l
-# - 
-# - m
-# - a
-# - c
-# - h
-# - i
-# - n
-# - e
-# - r
-# - y
-# - 
-# - p
-# - a
-# - r
-# - t
-# - i
-# - a
-# - l
-# - l
-# - y
-# - 
-# - p
-# - r
-# - e
-# - c
-# - e
-# - d
-# - e
-# - 
-# - s
-# - y
-# - m
-# - b
-# - i
-# - o
-# - s
-# - i
-# - s
-# - 
-# - (
-# - d
-# - i
-# - s
-# - c
-# - r
-# - i
-# - m
-# - i
-# - n
-# - a
-# - t
-# - o
-# - r
-# - :
-# - 
-# - e
-# - n
-# - c
-# - l
-# - o
-# - s
-# - u
-# - r
-# - e
-# - 
-# - a
-# - c
-# - c
-# - e
-# - s
-# - s
-# - i
-# - b
-# - i
-# - l
-# - i
-# - t
-# - y
-# - 
-# - a
-# - s
-# - 
-# - a
-# - 
-# - f
-# - u
-# - n
-# - c
-# - t
-# - i
-# - o
-# - n
-# - 
-# - o
-# - f
-# - 
-# - p
-# - r
-# - e
-# - -
-# - e
-# - x
-# - i
-# - s
-# - t
-# - i
-# - n
-# - g
-# - 
-# - h
-# - o
-# - s
-# - t
-# - 
-# - m
-# - o
-# - r
-# - p
-# - h
-# - o
-# - l
-# - o
-# - g
-# - y
-# - ;
-# - 
-# - c
-# - f
-# - .
-# - 
-# - B
-# - a
-# - u
-# - m
-# - 
-# - &
-# - 
-# - B
-# - a
-# - u
-# - m
-# - 
-# - 2
-# - 0
-# - 1
-# - 4
-# - 
-# - i
-# - n
-# - s
-# - i
-# - d
-# - e
-# - -
-# - o
-# - u
-# - t
-# - 
-# - t
-# - o
-# - p
-# - o
-# - l
-# - o
-# - g
-# - y
-# - )
-# - .
-# - 
-# - H
-# - 3
-# - 
-# - R
-# - e
-# - s
-# - p
-# - i
-# - r
-# - a
-# - t
-# - o
-# - r
-# - y
-# - -
-# - c
-# - a
-# - p
-# - a
-# - b
-# - l
-# - e
-# - 
-# - h
-# - o
-# - s
-# - t
-# - 
-# - —
-# - 
-# - t
-# - h
-# - e
-# - 
-# - h
-# - o
-# - s
-# - t
-# - 
-# - a
-# - l
-# - r
-# - e
-# - a
-# - d
-# - y
-# - 
-# - p
-# - o
-# - s
-# - s
-# - e
-# - s
-# - s
-# - e
-# - s
-# - 
-# - s
-# - u
-# - b
-# - s
-# - t
-# - a
-# - n
-# - t
-# - i
-# - a
-# - l
-# - 
-# - e
-# - n
-# - e
-# - r
-# - g
-# - y
-# - 
-# - m
-# - e
-# - t
-# - a
-# - b
-# - o
-# - l
-# - i
-# - s
-# - m
-# - 
-# - (
-# - d
-# - i
-# - s
-# - c
-# - r
-# - i
-# - m
-# - i
-# - n
-# - a
-# - t
-# - o
-# - r
-# - :
-# - 
-# - m
-# - a
-# - r
-# - g
-# - i
-# - n
-# - a
-# - l
-# - 
-# - A
-# - T
-# - P
-# - 
-# - /
-# - 
-# - f
-# - i
-# - t
-# - n
-# - e
-# - s
-# - s
-# - 
-# - a
-# - d
-# - v
-# - a
-# - n
-# - t
-# - a
-# - g
-# - e
-# - 
-# - o
-# - f
-# - 
-# - i
-# - n
-# - t
-# - e
-# - r
-# - n
-# - a
-# - l
-# - i
-# - z
-# - a
-# - t
-# - i
-# - o
-# - n
-# - 
-# - a
-# - c
-# - r
-# - o
-# - s
-# - s
-# - 
-# - O
-# - 2
-# - 
-# - a
-# - n
-# - d
-# - 
-# - r
-# - e
-# - d
-# - o
-# - x
-# - 
-# - r
-# - e
-# - g
-# - i
-# - m
-# - e
-# - s
-# - )
-# - .
-# - 
-# - H
-# - 4
-# - 
-# - C
-# - o
-# - m
-# - m
-# - u
-# - n
-# - i
-# - t
-# - y
-# - 
-# - /
-# - 
-# - s
-# - e
-# - q
-# - u
-# - e
-# - n
-# - t
-# - i
-# - a
-# - l
-# - 
-# - a
-# - s
-# - s
-# - o
-# - c
-# - i
-# - a
-# - t
-# - i
-# - o
-# - n
-# - 
-# - —
-# - 
-# - m
-# - u
-# - l
-# - t
-# - i
-# - p
-# - l
-# - e
-# - 
-# - p
-# - a
-# - r
-# - t
-# - n
-# - e
-# - r
-# - s
-# - 
-# - o
-# - r
-# - 
-# - e
-# - a
-# - r
-# - l
-# - i
-# - e
-# - r
-# - 
-# - e
-# - c
-# - o
-# - l
-# - o
-# - g
-# - i
-# - c
-# - a
-# - l
-# - 
-# - g
-# - u
-# - i
-# - l
-# - d
-# - s
-# - 
-# - p
-# - r
-# - e
-# - c
-# - e
-# - d
-# - e
-# - 
-# - s
-# - t
-# - a
-# - b
-# - l
-# - e
-# - 
-# - i
-# - n
-# - t
-# - e
-# - g
-# - r
-# - a
-# - t
-# - i
-# - o
-# - n
-# - 
-# - (
-# - d
-# - i
-# - s
-# - c
-# - r
-# - i
-# - m
-# - i
-# - n
-# - a
-# - t
-# - o
-# - r
-# - :
-# - 
-# - t
-# - w
-# - o
-# - -
-# - s
-# - p
-# - e
-# - c
-# - i
-# - e
-# - s
-# - 
-# - v
-# - s
-# - 
-# - m
-# - u
-# - l
-# - t
-# - i
-# - s
-# - p
-# - e
-# - c
-# - i
-# - e
-# - s
-# - 
-# - h
-# - i
-# - s
-# - t
-# - o
-# - r
-# - i
-# - e
-# - s
-# - ,
-# - 
-# - i
-# - n
-# - c
-# - l
-# - u
-# - d
-# - i
-# - n
-# - g
-# - 
-# - p
-# - a
-# - r
-# - t
-# - n
-# - e
-# - r
-# - 
-# - r
-# - e
-# - p
-# - l
-# - a
-# - c
-# - e
-# - m
-# - e
-# - n
-# - t
-# - )
-# - .
-# - 
-# - H
-# - 5
-# - 
-# - S
-# - t
-# - a
-# - b
-# - l
-# - e
-# - 
-# - e
-# - c
-# - t
-# - o
-# - s
-# - y
-# - m
-# - b
-# - i
-# - o
-# - s
-# - i
-# - s
-# - 
-# - —
-# - 
-# - i
-# - n
-# - t
-# - i
-# - m
-# - a
-# - t
-# - e
-# - 
-# - c
-# - o
-# - n
-# - t
-# - a
-# - c
-# - t
-# - 
-# - r
-# - e
-# - m
-# - a
-# - i
-# - n
-# - s
-# - 
-# - f
-# - a
-# - v
-# - o
-# - r
-# - e
-# - d
-# - 
-# - w
-# - i
-# - t
-# - h
-# - o
-# - u
-# - t
-# - 
-# - i
-# - n
-# - t
-# - e
-# - r
-# - n
-# - a
-# - l
-# - i
-# - z
-# - a
-# - t
-# - i
-# - o
-# - n
-# - 
-# - (
-# - d
-# - i
-# - s
-# - c
-# - r
-# - i
-# - m
-# - i
-# - n
-# - a
-# - t
-# - o
-# - r
-# - :
-# - 
-# - p
-# - e
-# - r
-# - s
-# - i
-# - s
-# - t
-# - e
-# - n
-# - t
-# - 
-# - s
-# - u
-# - r
-# - f
-# - a
-# - c
-# - e
-# - 
-# - a
-# - s
-# - s
-# - o
-# - c
-# - i
-# - a
-# - t
-# - i
-# - o
-# - n
-# - 
-# - b
-# - e
-# - a
-# - t
-# - s
-# - 
-# - e
-# - n
-# - c
-# - l
-# - o
-# - s
-# - u
-# - r
-# - e
-# - 
-# - o
-# - v
-# - e
-# - r
-# - 
-# - p
-# - a
-# - r
-# - t
-# - 
-# - o
-# - f
-# - 
-# - p
-# - a
-# - r
-# - a
-# - m
-# - e
-# - t
-# - e
-# - r
-# - 
-# - s
-# - p
-# - a
-# - c
-# - e
-# - ,
-# - 
-# - t
-# - h
-# - e
-# - 
-# - e
-# - x
-# - p
-# - l
-# - i
-# - c
-# - i
-# - t
-# - 
-# - n
-# - u
-# - l
-# - l
-# - 
-# - t
-# - o
-# - 
-# - o
-# - r
-# - g
-# - a
-# - n
-# - e
-# - l
-# - l
-# - o
-# - g
-# - e
-# - n
-# - e
-# - s
-# - i
-# - s
-# - )
-# - .
+# - **Syntrophy-first**
+# - **Host-complexity-first**
+# - **Respiratory-capable host**
+# - **Community / sequential association**
+# - **Stable ectosymbiosis**
 
 """Setup — environment & helpers (runs automatically; open only to inspect).
 
@@ -1267,8 +74,8 @@ if _env and Path(_env).is_dir():
     REPO = Path(_env)
 if REPO is None:
     REPO = _find_repo_root(Path.cwd().resolve())
-if REPO is None and Path('/Users/eranagmon/code/viva-genesis--fix-s1-viz').is_dir():
-    REPO = Path('/Users/eranagmon/code/viva-genesis--fix-s1-viz')
+if REPO is None and Path('/Users/eranagmon/code/viva-genesis--discover-eukaryo').is_dir():
+    REPO = Path('/Users/eranagmon/code/viva-genesis--discover-eukaryo')
 if REPO is None:
     REPO = Path.cwd()
 sys.path.insert(0, str(REPO))
@@ -1457,7 +264,10 @@ def _render_one(address, config, runs_db, study_yaml, overrides=None):
 #
 # | simulation | composite | steps | params |
 # | --- | --- | --- | --- |
-# | `baseline` | `viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community` | 0 | lineages=fixer:4,reducer:4, coupling=shared, model_proto_ecology=reaction_universe, p_diacid=1e-08, p_monoacid=1e-07, k_wash=0.01 |
+# | `baseline` | `viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community` | 120 | lineages=fixer:4,reducer:4, coupling=shared, model_proto_ecology=reaction_universe, p_diacid=1e-08, p_monoacid=1e-07, k_wash=0.01 |
+# | `baseline` | `viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community` | 250 | lineages=fixer:4,reducer:4, coupling=shared, model_proto_ecology=reaction_universe, p_diacid=1e-08, p_monoacid=1e-07, k_wash=0.01 |
+# | `baseline` | `viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community` | 250 | lineages=fixer:4,reducer:4, coupling=shared, model_proto_ecology=reaction_universe, p_diacid=1e-08, p_monoacid=1e-07, k_wash=0.01 |
+# | `isolated-control` | `viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community` | 250 | lineages=fixer:4,reducer:4, coupling=shared, model_proto_ecology=reaction_universe, p_diacid=1e-08, p_monoacid=1e-07, k_wash=0.01 |
 
 # ### The model & its parameters
 #
@@ -1508,11 +318,15 @@ STUDY_DIR = REPO / 'workspace/studies' / STUDY
 STUDY_YAML = str(STUDY_DIR / "study.yaml")
 RUNS_DB = str(STUDY_DIR / "runs.db")
 
-# This study has no *recorded* runs yet. RERUN builds its declared
-# composite(s) live and runs them; a composite whose module processes
-# are not implemented yet reports the error instead of crashing.
-STEPS_baseline = 100
+# Reproduce the recorded run(s). STEPS = composite steps.
+STEPS_baseline = 120
 INTERVAL_baseline = 1.0
+STEPS_baseline = 250
+INTERVAL_baseline = 1.0
+STEPS_baseline = 250
+INTERVAL_baseline = 1.0
+STEPS_isolated_control = 250
+INTERVAL_isolated_control = 1.0
 
 if RERUN:
     from process_bigraph import Composite
@@ -1525,6 +339,33 @@ if RERUN:
         print('ran', 'baseline', f'(viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community) for', STEPS_baseline, 'steps')
     except Exception as _e:
         print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community if 'ov_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community = materialize_composite('viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community['state']}, core=core)
+            _comp.run(STEPS_baseline)
+        print('ran', 'baseline', f'(viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community) for', STEPS_baseline, 'steps')
+    except Exception as _e:
+        print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community if 'ov_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community = materialize_composite('viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community['state']}, core=core)
+            _comp.run(STEPS_baseline)
+        print('ran', 'baseline', f'(viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community) for', STEPS_baseline, 'steps')
+    except Exception as _e:
+        print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community if 'ov_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community = materialize_composite('viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community['state']}, core=core)
+            _comp.run(STEPS_isolated_control)
+        print('ran', 'isolated-control', f'(viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community) for', STEPS_isolated_control, 'steps')
+    except Exception as _e:
+        print(f"isolated-control not runnable yet: {type(_e).__name__}: {_e}")
 else:
     print("RERUN=False — not re-simulating.")
 
@@ -1577,7 +418,9 @@ _save_viz('s1-metabolic-partnership', 'partner-dependent-advantage', _render_one
 #
 # | simulation | composite | steps | params |
 # | --- | --- | --- | --- |
-# | `baseline` | `viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community` | 0 | lineages=fixer:4,reducer:4, coupling=shared, model_proto_ecology=reaction_universe, p_diacid=1e-08, p_monoacid=1e-07, k_wash=0.01, placement=mixed, k_diffusion=0.001 |
+# | `baseline` | `viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community` | 250 | lineages=fixer:4,reducer:4, coupling=shared, model_proto_ecology=reaction_universe, p_diacid=1e-08, p_monoacid=1e-07, k_wash=0.01, placement=mixed, k_diffusion=0.001 |
+# | `distant-control` | `viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community` | 250 | lineages=fixer:4,reducer:4, coupling=shared, model_proto_ecology=reaction_universe, p_diacid=1e-08, p_monoacid=1e-07, k_wash=0.01, placement=mixed, k_diffusion=0.001 |
+# | `well-mixed-control` | `viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community` | 250 | lineages=fixer:4,reducer:4, coupling=shared, model_proto_ecology=reaction_universe, p_diacid=1e-08, p_monoacid=1e-07, k_wash=0.01, placement=mixed, k_diffusion=0.001 |
 
 # ### The model & its parameters
 #
@@ -1628,11 +471,13 @@ STUDY_DIR = REPO / 'workspace/studies' / STUDY
 STUDY_YAML = str(STUDY_DIR / "study.yaml")
 RUNS_DB = str(STUDY_DIR / "runs.db")
 
-# This study has no *recorded* runs yet. RERUN builds its declared
-# composite(s) live and runs them; a composite whose module processes
-# are not implemented yet reports the error instead of crashing.
-STEPS_baseline = 100
+# Reproduce the recorded run(s). STEPS = composite steps.
+STEPS_baseline = 250
 INTERVAL_baseline = 1.0
+STEPS_distant_control = 250
+INTERVAL_distant_control = 1.0
+STEPS_well_mixed_control = 250
+INTERVAL_well_mixed_control = 1.0
 
 if RERUN:
     from process_bigraph import Composite
@@ -1645,6 +490,24 @@ if RERUN:
         print('ran', 'baseline', f'(viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community) for', STEPS_baseline, 'steps')
     except Exception as _e:
         print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community if 'ov_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community = materialize_composite('viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community['state']}, core=core)
+            _comp.run(STEPS_distant_control)
+        print('ran', 'distant-control', f'(viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community) for', STEPS_distant_control, 'steps')
+    except Exception as _e:
+        print(f"distant-control not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community if 'ov_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community = materialize_composite('viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community['state']}, core=core)
+            _comp.run(STEPS_well_mixed_control)
+        print('ran', 'well-mixed-control', f'(viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community) for', STEPS_well_mixed_control, 'steps')
+    except Exception as _e:
+        print(f"well-mixed-control not runnable yet: {type(_e).__name__}: {_e}")
 else:
     print("RERUN=False — not re-simulating.")
 
@@ -1683,9 +546,11 @@ _save_viz('s2-ecology-to-proximity', 'proximity-selects-contact', _render_one('l
 #
 # | simulation | composite | steps | params |
 # | --- | --- | --- | --- |
-# | `baseline` | `viva_genesis.composites.protrusion_enclosure.protrusion_enclosure` | 0 | topology=classical_engulfment, protrusion_area_um2=4.0, adhesion_energy_kT=600.0, bending_modulus_kT=20.0 |
-# | `cpm-spatial` | `viva_genesis.composites.protrusion_enclosure_cpm.protrusion_enclosure_cpm` | 0 | j_hs=6.0, j_sM=16.0, j_hM=4.0 |
-# | `membrane-wrapping` | `viva_genesis.composites.protrusion_enclosure_membrane.protrusion_enclosure_membrane` | 0 | topology=classical_engulfment, bending_modulus_kT=20.0, adhesion_per_um2_kT=250.0, tension_per_um2_kT=200.0, protrusion_force_pN=10.0, max_membrane_area_um2=4.0 |
+# | `baseline` | `viva_genesis.composites.protrusion_enclosure.protrusion_enclosure` | 250 | topology=classical_engulfment, protrusion_area_um2=4.0, adhesion_energy_kT=600.0, bending_modulus_kT=20.0 |
+# | `cpm-weak-adhesion` | `viva_genesis.composites.protrusion_enclosure.protrusion_enclosure` | 250 | topology=classical_engulfment, protrusion_area_um2=4.0, adhesion_energy_kT=600.0, bending_modulus_kT=20.0 |
+# | `inside-out` | `viva_genesis.composites.protrusion_enclosure.protrusion_enclosure` | 250 | topology=classical_engulfment, protrusion_area_um2=4.0, adhesion_energy_kT=600.0, bending_modulus_kT=20.0 |
+# | `no-enclosure-control` | `viva_genesis.composites.protrusion_enclosure.protrusion_enclosure` | 250 | topology=classical_engulfment, protrusion_area_um2=4.0, adhesion_energy_kT=600.0, bending_modulus_kT=20.0 |
+# | `weak-adhesion-control` | `viva_genesis.composites.protrusion_enclosure.protrusion_enclosure` | 250 | topology=classical_engulfment, protrusion_area_um2=4.0, adhesion_energy_kT=600.0, bending_modulus_kT=20.0 |
 
 # ### The model & its parameters
 #
@@ -1706,36 +571,6 @@ ov_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure = {
     'partner_radius_max_um': 0.8,   # Ensemble max partner radius (um)
 }
 
-# **The model — `viva_genesis.composites.protrusion_enclosure_cpm.protrusion_enclosure_cpm`**
-#
-# Eukaryogenesis S3 (protrusions to enclosure), SPATIAL campaign composite B. A host and a symbiont on the real Rust CPM engine with actual boundaries; sweeping host-symbiont adhesion j_hs across j_sM - j_hM moves the system through the wrapping transition (stable enclosure -> transient -> partial cup -> free symbiont). Emits enc/enclosure_fraction (1 = fully enclosed) and enc/enclosed. Enclosure is emergent, not an imposed threshold.
-
-# === Parameters — edit any value, then re-run from the Run cell below ===
-# Each entry is the composite's current default; the comment explains it.
-ov_viva_genesis_composites_protrusion_enclosure_cpm_protrusion_enclosure_cpm = {
-    'j_hs': 6.0,   # host-symbiont adhesion (low = strong adhesion = enclosure; transition at j_sM - j_hM = 12)
-    'j_sM': 16.0,   # symbiont-medium surface tension
-    'j_hM': 4.0,   # host-medium surface tension (host cortical tension)
-    'seed': 7,   # RNG seed for the realization
-}
-
-# **The model — `viva_genesis.composites.protrusion_enclosure_membrane.protrusion_enclosure_membrane`**
-#
-# Active-protrusion membrane-wrapping mechanics (eukaryogenesis S3, continuum energetics). Tests whether an actin-driven host protrusion supplies enough work to carry a lipid membrane over the Helfrich bending barrier to a stable fully wrapped state around a bacterial partner, given adhesion, membrane tension, and a finite protrusion-area reservoir. Emits enclosure PROBABILITY over a partner-radius ensemble and the share of enclosures that require the active force — the mechanism the question is about, not passive differential adhesion. Validated against the classic wrapping threshold (reduced adhesion = 2). The next fidelity rung is a triangulated-mesh run (pbg-mem3dg).
-
-# === Parameters — edit any value, then re-run from the Run cell below ===
-# Each entry is the composite's current default; the comment explains it.
-ov_viva_genesis_composites_protrusion_enclosure_membrane_protrusion_enclosure_membrane = {
-    'topology'             : 'classical_engulfment',   # classical_engulfment | inside_out | no_enclosure (control)
-    'bending_modulus_kT'   : 20.0,   # Helfrich kappa (lipid bilayer)
-    'adhesion_per_um2_kT'  : 250.0,   # specific adhesion energy per area
-    'tension_per_um2_kT'   : 200.0,   # membrane tension (low-tension regime)
-    'protrusion_force_pN'  : 10.0,   # active protrusion force (actin/Radler 2026 scale)
-    'max_membrane_area_um2': 4.0,   # membrane area the protrusion can deploy
-    'partner_radius_min_um': 0.2,   # ensemble min partner radius (um)
-    'partner_radius_max_um': 0.8,   # ensemble max partner radius (um)
-}
-
 # ### Run
 #
 # _Set `STEPS`, then run. Each composite is built live from its (edited) spec above and run; a composite whose module processes aren't implemented yet reports the error instead of crashing. Set `RERUN = False` to skip re-simulating._
@@ -1746,15 +581,17 @@ STUDY_DIR = REPO / 'workspace/studies' / STUDY
 STUDY_YAML = str(STUDY_DIR / "study.yaml")
 RUNS_DB = str(STUDY_DIR / "runs.db")
 
-# This study has no *recorded* runs yet. RERUN builds its declared
-# composite(s) live and runs them; a composite whose module processes
-# are not implemented yet reports the error instead of crashing.
-STEPS_baseline = 100
+# Reproduce the recorded run(s). STEPS = composite steps.
+STEPS_baseline = 250
 INTERVAL_baseline = 1.0
-STEPS_cpm_spatial = 100
-INTERVAL_cpm_spatial = 1.0
-STEPS_membrane_wrapping = 100
-INTERVAL_membrane_wrapping = 1.0
+STEPS_cpm_weak_adhesion = 250
+INTERVAL_cpm_weak_adhesion = 1.0
+STEPS_inside_out = 250
+INTERVAL_inside_out = 1.0
+STEPS_no_enclosure_control = 250
+INTERVAL_no_enclosure_control = 1.0
+STEPS_weak_adhesion_control = 250
+INTERVAL_weak_adhesion_control = 1.0
 
 if RERUN:
     from process_bigraph import Composite
@@ -1769,22 +606,40 @@ if RERUN:
         print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
     try:
         with quiet():  # keep per-step stdout out of the notebook
-            _ov = ov_viva_genesis_composites_protrusion_enclosure_cpm_protrusion_enclosure_cpm if 'ov_viva_genesis_composites_protrusion_enclosure_cpm_protrusion_enclosure_cpm' in dir() else None  # edits from the panel cell, if any
-            spec_viva_genesis_composites_protrusion_enclosure_cpm_protrusion_enclosure_cpm = materialize_composite('viva_genesis.composites.protrusion_enclosure_cpm.protrusion_enclosure_cpm', _ov)
-            _comp = Composite({'state': spec_viva_genesis_composites_protrusion_enclosure_cpm_protrusion_enclosure_cpm['state']}, core=core)
-            _comp.run(STEPS_cpm_spatial)
-        print('ran', 'cpm-spatial', f'(viva_genesis.composites.protrusion_enclosure_cpm.protrusion_enclosure_cpm) for', STEPS_cpm_spatial, 'steps')
+            _ov = ov_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure if 'ov_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure = materialize_composite('viva_genesis.composites.protrusion_enclosure.protrusion_enclosure', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure['state']}, core=core)
+            _comp.run(STEPS_cpm_weak_adhesion)
+        print('ran', 'cpm-weak-adhesion', f'(viva_genesis.composites.protrusion_enclosure.protrusion_enclosure) for', STEPS_cpm_weak_adhesion, 'steps')
     except Exception as _e:
-        print(f"cpm-spatial not runnable yet: {type(_e).__name__}: {_e}")
+        print(f"cpm-weak-adhesion not runnable yet: {type(_e).__name__}: {_e}")
     try:
         with quiet():  # keep per-step stdout out of the notebook
-            _ov = ov_viva_genesis_composites_protrusion_enclosure_membrane_protrusion_enclosure_membrane if 'ov_viva_genesis_composites_protrusion_enclosure_membrane_protrusion_enclosure_membrane' in dir() else None  # edits from the panel cell, if any
-            spec_viva_genesis_composites_protrusion_enclosure_membrane_protrusion_enclosure_membrane = materialize_composite('viva_genesis.composites.protrusion_enclosure_membrane.protrusion_enclosure_membrane', _ov)
-            _comp = Composite({'state': spec_viva_genesis_composites_protrusion_enclosure_membrane_protrusion_enclosure_membrane['state']}, core=core)
-            _comp.run(STEPS_membrane_wrapping)
-        print('ran', 'membrane-wrapping', f'(viva_genesis.composites.protrusion_enclosure_membrane.protrusion_enclosure_membrane) for', STEPS_membrane_wrapping, 'steps')
+            _ov = ov_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure if 'ov_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure = materialize_composite('viva_genesis.composites.protrusion_enclosure.protrusion_enclosure', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure['state']}, core=core)
+            _comp.run(STEPS_inside_out)
+        print('ran', 'inside-out', f'(viva_genesis.composites.protrusion_enclosure.protrusion_enclosure) for', STEPS_inside_out, 'steps')
     except Exception as _e:
-        print(f"membrane-wrapping not runnable yet: {type(_e).__name__}: {_e}")
+        print(f"inside-out not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure if 'ov_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure = materialize_composite('viva_genesis.composites.protrusion_enclosure.protrusion_enclosure', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure['state']}, core=core)
+            _comp.run(STEPS_no_enclosure_control)
+        print('ran', 'no-enclosure-control', f'(viva_genesis.composites.protrusion_enclosure.protrusion_enclosure) for', STEPS_no_enclosure_control, 'steps')
+    except Exception as _e:
+        print(f"no-enclosure-control not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure if 'ov_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure = materialize_composite('viva_genesis.composites.protrusion_enclosure.protrusion_enclosure', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_protrusion_enclosure_protrusion_enclosure['state']}, core=core)
+            _comp.run(STEPS_weak_adhesion_control)
+        print('ran', 'weak-adhesion-control', f'(viva_genesis.composites.protrusion_enclosure.protrusion_enclosure) for', STEPS_weak_adhesion_control, 'steps')
+    except Exception as _e:
+        print(f"weak-adhesion-control not runnable yet: {type(_e).__name__}: {_e}")
 else:
     print("RERUN=False — not re-simulating.")
 
@@ -1839,7 +694,8 @@ _save_viz('s3-protrusions-to-enclosure', 'wrapping-size-window', _render_one('',
 #
 # | simulation | composite | steps | params |
 # | --- | --- | --- | --- |
-# | `baseline` | `viva_genesis.composites.bioenergetic_internalization.bioenergetic_internalization` | 0 | catalyst_efficiency=1.0, v_start=0.4, decline_rate=0.01, gradient_floor=0.02 |
+# | `baseline` | `viva_genesis.composites.bioenergetic_internalization.bioenergetic_internalization` | 250 | catalyst_efficiency=1.0, v_start=0.4, decline_rate=0.01, gradient_floor=0.02 |
+# | `weak-pump-control` | `viva_genesis.composites.bioenergetic_internalization.bioenergetic_internalization` | 250 | catalyst_efficiency=1.0, v_start=0.4, decline_rate=0.01, gradient_floor=0.02 |
 
 # ### The model & its parameters
 #
@@ -1868,11 +724,11 @@ STUDY_DIR = REPO / 'workspace/studies' / STUDY
 STUDY_YAML = str(STUDY_DIR / "study.yaml")
 RUNS_DB = str(STUDY_DIR / "runs.db")
 
-# This study has no *recorded* runs yet. RERUN builds its declared
-# composite(s) live and runs them; a composite whose module processes
-# are not implemented yet reports the error instead of crashing.
-STEPS_baseline = 100
+# Reproduce the recorded run(s). STEPS = composite steps.
+STEPS_baseline = 250
 INTERVAL_baseline = 1.0
+STEPS_weak_pump_control = 250
+INTERVAL_weak_pump_control = 1.0
 
 if RERUN:
     from process_bigraph import Composite
@@ -1885,6 +741,15 @@ if RERUN:
         print('ran', 'baseline', f'(viva_genesis.composites.bioenergetic_internalization.bioenergetic_internalization) for', STEPS_baseline, 'steps')
     except Exception as _e:
         print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_bioenergetic_internalization_bioenergetic_internalization if 'ov_viva_genesis_composites_bioenergetic_internalization_bioenergetic_internalization' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_bioenergetic_internalization_bioenergetic_internalization = materialize_composite('viva_genesis.composites.bioenergetic_internalization.bioenergetic_internalization', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_bioenergetic_internalization_bioenergetic_internalization['state']}, core=core)
+            _comp.run(STEPS_weak_pump_control)
+        print('ran', 'weak-pump-control', f'(viva_genesis.composites.bioenergetic_internalization.bioenergetic_internalization) for', STEPS_weak_pump_control, 'steps')
+    except Exception as _e:
+        print(f"weak-pump-control not runnable yet: {type(_e).__name__}: {_e}")
 else:
     print("RERUN=False — not re-simulating.")
 
@@ -1923,7 +788,9 @@ _save_viz('s4-compartmental-energetic-coupling', 'internalization-net-benefit', 
 #
 # | simulation | composite | steps | params |
 # | --- | --- | --- | --- |
-# | `baseline` | `viva_genesis.composites.heredity_lineage.heredity_lineage_comparison` | 0 | module=template, per_site_fidelity=0.99 |
+# | `baseline` | `viva_genesis.composites.heredity_lineage.heredity_lineage_comparison` | 250 | module=template, per_site_fidelity=0.99 |
+# | `low-fidelity-control` | `viva_genesis.composites.heredity_lineage.heredity_lineage_comparison` | 250 | module=template, per_site_fidelity=0.99 |
+# | `non-heritable-control` | `viva_genesis.composites.heredity_lineage.heredity_lineage_comparison` | 250 | module=template, per_site_fidelity=0.99 |
 
 # ### The model & its parameters
 #
@@ -1953,11 +820,13 @@ STUDY_DIR = REPO / 'workspace/studies' / STUDY
 STUDY_YAML = str(STUDY_DIR / "study.yaml")
 RUNS_DB = str(STUDY_DIR / "runs.db")
 
-# This study has no *recorded* runs yet. RERUN builds its declared
-# composite(s) live and runs them; a composite whose module processes
-# are not implemented yet reports the error instead of crashing.
-STEPS_baseline = 100
+# Reproduce the recorded run(s). STEPS = composite steps.
+STEPS_baseline = 250
 INTERVAL_baseline = 1.0
+STEPS_low_fidelity_control = 250
+INTERVAL_low_fidelity_control = 1.0
+STEPS_non_heritable_control = 250
+INTERVAL_non_heritable_control = 1.0
 
 if RERUN:
     from process_bigraph import Composite
@@ -1970,6 +839,24 @@ if RERUN:
         print('ran', 'baseline', f'(viva_genesis.composites.heredity_lineage.heredity_lineage_comparison) for', STEPS_baseline, 'steps')
     except Exception as _e:
         print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_heredity_lineage_heredity_lineage_comparison if 'ov_viva_genesis_composites_heredity_lineage_heredity_lineage_comparison' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_heredity_lineage_heredity_lineage_comparison = materialize_composite('viva_genesis.composites.heredity_lineage.heredity_lineage_comparison', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_heredity_lineage_heredity_lineage_comparison['state']}, core=core)
+            _comp.run(STEPS_low_fidelity_control)
+        print('ran', 'low-fidelity-control', f'(viva_genesis.composites.heredity_lineage.heredity_lineage_comparison) for', STEPS_low_fidelity_control, 'steps')
+    except Exception as _e:
+        print(f"low-fidelity-control not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_heredity_lineage_heredity_lineage_comparison if 'ov_viva_genesis_composites_heredity_lineage_heredity_lineage_comparison' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_heredity_lineage_heredity_lineage_comparison = materialize_composite('viva_genesis.composites.heredity_lineage.heredity_lineage_comparison', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_heredity_lineage_heredity_lineage_comparison['state']}, core=core)
+            _comp.run(STEPS_non_heritable_control)
+        print('ran', 'non-heritable-control', f'(viva_genesis.composites.heredity_lineage.heredity_lineage_comparison) for', STEPS_non_heritable_control, 'steps')
+    except Exception as _e:
+        print(f"non-heritable-control not runnable yet: {type(_e).__name__}: {_e}")
 else:
     print("RERUN=False — not re-simulating.")
 
@@ -2006,7 +893,10 @@ _save_viz('s5-symbiont-to-organelle', 'heritable-integration', _render_one('loca
 #
 # | simulation | composite | steps | params |
 # | --- | --- | --- | --- |
-# | `baseline` | `viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community` | 0 | lineages=fixer:4,reducer:4, coupling=shared, model_proto_ecology=reaction_universe, p_diacid=1e-08, p_monoacid=1e-07, k_wash=0.01, placement=mixed, k_diffusion=0.001 |
+# | `baseline` | `viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community` | 30 | lineages=fixer:4,reducer:4, coupling=shared, model_proto_ecology=reaction_universe, p_diacid=1e-08, p_monoacid=1e-07, k_wash=0.01, placement=mixed, k_diffusion=0.001 |
+# | `coupled-no-exchange` | `viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid` | 30 | exchange=off, benefit_coeff=1.2, cost_coeff=0.3, init_freq_high=0.6, n_initial=100.0 |
+# | `coupled-selection` | `viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid` | 30 | exchange=on, benefit_coeff=1.2, cost_coeff=0.3, init_freq_high=0.6, n_initial=100.0 |
+# | `no-exchange-control` | `viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community` | 30 | lineages=fixer:4,reducer:4, coupling=private, model_proto_ecology=reaction_universe, p_diacid=1e-08, p_monoacid=1e-07, k_wash=0.01, placement=mixed, k_diffusion=0.001 |
 #
 # Declared parameter sets (`study.yaml` variants):
 #
@@ -2053,6 +943,24 @@ ov_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_com
     'seed'                  : 1,   # Placement seed (random placement only)
 }
 
+# **The model — `viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid`**
+#
+# Coupled bridge model M1: measures selection for a heritable contact propensity under frequency-dependent exchange benefit vs adhesion cost.
+
+# === Parameters — edit any value, then re-run from the Run cell below ===
+# Each entry is the composite's current default; the comment explains it.
+ov_viva_genesis_composites_proto_endosymbiosis_hybrid_proto_endosymbiosis_hybrid = {
+    'exchange'          : 'on',   # 'on' = exchange available; 'off' = no-exchange control
+    'benefit_coeff'     : 0.6,   # max energetic benefit per unit realised contact
+    'cost_coeff'        : 0.3,   # energetic adhesion cost per unit contact propensity
+    'selection_strength': 1.0,   # replicator step scaling
+    'cp_high'           : 1.0,   # contact propensity of the high phenotype
+    'cp_low'            : 0.0,   # contact propensity of the low phenotype
+    'n_initial'         : 100.0,   # initial population size
+    'init_freq_high'    : 0.3,   # initial frequency of contact-seekers
+    'seed'              : 1,   # random seed
+}
+
 # ### Run
 #
 # _Set `STEPS`, then run. Each composite is built live from its (edited) spec above and run; a composite whose module processes aren't implemented yet reports the error instead of crashing. Set `RERUN = False` to skip re-simulating._
@@ -2063,11 +971,15 @@ STUDY_DIR = REPO / 'workspace/studies' / STUDY
 STUDY_YAML = str(STUDY_DIR / "study.yaml")
 RUNS_DB = str(STUDY_DIR / "runs.db")
 
-# This study has no *recorded* runs yet. RERUN builds its declared
-# composite(s) live and runs them; a composite whose module processes
-# are not implemented yet reports the error instead of crashing.
-STEPS_baseline = 100
+# Reproduce the recorded run(s). STEPS = composite steps.
+STEPS_baseline = 30
 INTERVAL_baseline = 1.0
+STEPS_coupled_no_exchange = 30
+INTERVAL_coupled_no_exchange = 1.0
+STEPS_coupled_selection = 30
+INTERVAL_coupled_selection = 1.0
+STEPS_no_exchange_control = 30
+INTERVAL_no_exchange_control = 1.0
 
 if RERUN:
     from process_bigraph import Composite
@@ -2080,6 +992,33 @@ if RERUN:
         print('ran', 'baseline', f'(viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community) for', STEPS_baseline, 'steps')
     except Exception as _e:
         print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_proto_endosymbiosis_hybrid_proto_endosymbiosis_hybrid if 'ov_viva_genesis_composites_proto_endosymbiosis_hybrid_proto_endosymbiosis_hybrid' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_proto_endosymbiosis_hybrid_proto_endosymbiosis_hybrid = materialize_composite('viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_proto_endosymbiosis_hybrid_proto_endosymbiosis_hybrid['state']}, core=core)
+            _comp.run(STEPS_coupled_no_exchange)
+        print('ran', 'coupled-no-exchange', f'(viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid) for', STEPS_coupled_no_exchange, 'steps')
+    except Exception as _e:
+        print(f"coupled-no-exchange not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_proto_endosymbiosis_hybrid_proto_endosymbiosis_hybrid if 'ov_viva_genesis_composites_proto_endosymbiosis_hybrid_proto_endosymbiosis_hybrid' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_proto_endosymbiosis_hybrid_proto_endosymbiosis_hybrid = materialize_composite('viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_proto_endosymbiosis_hybrid_proto_endosymbiosis_hybrid['state']}, core=core)
+            _comp.run(STEPS_coupled_selection)
+        print('ran', 'coupled-selection', f'(viva_genesis.composites.proto_endosymbiosis_hybrid.proto_endosymbiosis_hybrid) for', STEPS_coupled_selection, 'steps')
+    except Exception as _e:
+        print(f"coupled-selection not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community if 'ov_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community = materialize_composite('viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_metabolite_exchange_community_metabolite_exchange_community['state']}, core=core)
+            _comp.run(STEPS_no_exchange_control)
+        print('ran', 'no-exchange-control', f'(viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community) for', STEPS_no_exchange_control, 'steps')
+    except Exception as _e:
+        print(f"no-exchange-control not runnable yet: {type(_e).__name__}: {_e}")
 else:
     print("RERUN=False — not re-simulating.")
 
@@ -2113,7 +1052,8 @@ _save_viz('study-selection-for-proximity', 'selection-invasion', _render_one('lo
 #
 # | simulation | composite | steps | params |
 # | --- | --- | --- | --- |
-# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure` | 0 | adhesion_energy=0.9, bending_modulus=0.2, perturbation=0.1 |
+# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure` | 120 | adhesion_energy=0.9, bending_modulus=0.2, perturbation=0.1 |
+# | `enclosure-conflict` | `viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure` | 120 | adhesion_energy=0.6, bending_modulus=0.3, perturbation=0.9 |
 #
 # Declared parameter sets (`study.yaml` variants):
 #
@@ -2151,11 +1091,11 @@ STUDY_DIR = REPO / 'workspace/studies' / STUDY
 STUDY_YAML = str(STUDY_DIR / "study.yaml")
 RUNS_DB = str(STUDY_DIR / "runs.db")
 
-# This study has no *recorded* runs yet. RERUN builds its declared
-# composite(s) live and runs them; a composite whose module processes
-# are not implemented yet reports the error instead of crashing.
-STEPS_baseline = 100
+# Reproduce the recorded run(s). STEPS = composite steps.
+STEPS_baseline = 120
 INTERVAL_baseline = 1.0
+STEPS_enclosure_conflict = 120
+INTERVAL_enclosure_conflict = 1.0
 
 if RERUN:
     from process_bigraph import Composite
@@ -2168,6 +1108,15 @@ if RERUN:
         print('ran', 'baseline', f'(viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure) for', STEPS_baseline, 'steps')
     except Exception as _e:
         print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_proto_endosymbiosis_enclosure_proto_endosymbiosis_enclosure if 'ov_viva_genesis_composites_proto_endosymbiosis_enclosure_proto_endosymbiosis_enclosure' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_proto_endosymbiosis_enclosure_proto_endosymbiosis_enclosure = materialize_composite('viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_proto_endosymbiosis_enclosure_proto_endosymbiosis_enclosure['state']}, core=core)
+            _comp.run(STEPS_enclosure_conflict)
+        print('ran', 'enclosure-conflict', f'(viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure) for', STEPS_enclosure_conflict, 'steps')
+    except Exception as _e:
+        print(f"enclosure-conflict not runnable yet: {type(_e).__name__}: {_e}")
 else:
     print("RERUN=False — not re-simulating.")
 
@@ -2198,7 +1147,8 @@ _save_viz('study-enclosure-mechanics', 'enclosure-phase-map', _render_one('local
 #
 # | simulation | composite | steps | params |
 # | --- | --- | --- | --- |
-# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled` | 0 | benefit_coeff=1.2, cost_coeff=0.3, base_adhesion=0.8, bending_modulus=0.2, perturbation=0.1 |
+# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled` | 200 | benefit_coeff=1.2, cost_coeff=0.3, base_adhesion=0.8, bending_modulus=0.2, perturbation=0.1 |
+# | `decoupled-control` | `viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled` | 200 | benefit_coeff=0.3, cost_coeff=0.5, base_adhesion=0.8, bending_modulus=0.2, perturbation=0.1 |
 #
 # Declared parameter sets (`study.yaml` variants):
 #
@@ -2239,11 +1189,11 @@ STUDY_DIR = REPO / 'workspace/studies' / STUDY
 STUDY_YAML = str(STUDY_DIR / "study.yaml")
 RUNS_DB = str(STUDY_DIR / "runs.db")
 
-# This study has no *recorded* runs yet. RERUN builds its declared
-# composite(s) live and runs them; a composite whose module processes
-# are not implemented yet reports the error instead of crashing.
-STEPS_baseline = 100
+# Reproduce the recorded run(s). STEPS = composite steps.
+STEPS_baseline = 200
 INTERVAL_baseline = 1.0
+STEPS_decoupled_control = 200
+INTERVAL_decoupled_control = 1.0
 
 if RERUN:
     from process_bigraph import Composite
@@ -2256,6 +1206,15 @@ if RERUN:
         print('ran', 'baseline', f'(viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled) for', STEPS_baseline, 'steps')
     except Exception as _e:
         print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_proto_endosymbiosis_coupled_proto_endosymbiosis_coupled if 'ov_viva_genesis_composites_proto_endosymbiosis_coupled_proto_endosymbiosis_coupled' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_proto_endosymbiosis_coupled_proto_endosymbiosis_coupled = materialize_composite('viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_proto_endosymbiosis_coupled_proto_endosymbiosis_coupled['state']}, core=core)
+            _comp.run(STEPS_decoupled_control)
+        print('ran', 'decoupled-control', f'(viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled) for', STEPS_decoupled_control, 'steps')
+    except Exception as _e:
+        print(f"decoupled-control not runnable yet: {type(_e).__name__}: {_e}")
 else:
     print("RERUN=False — not re-simulating.")
 
@@ -2284,7 +1243,8 @@ _save_viz('study-contact-to-enclosure-coupling', 'coupling-overlap', _render_one
 #
 # | simulation | composite | steps | params |
 # | --- | --- | --- | --- |
-# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_transmission.proto_endosymbiosis_transmission` | 0 | fidelity=0.98, benefit=0.6, cost=0.1, loss_rate=0.03 |
+# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_transmission.proto_endosymbiosis_transmission` | 300 | fidelity=0.98, benefit=0.6, cost=0.1, loss_rate=0.03 |
+# | `high-conflict` | `viva_genesis.composites.proto_endosymbiosis_transmission.proto_endosymbiosis_transmission` | 300 | fidelity=0.95, benefit=0.6, cost=0.1, loss_rate=0.5 |
 #
 # Declared parameter sets (`study.yaml` variants):
 #
@@ -2322,11 +1282,11 @@ STUDY_DIR = REPO / 'workspace/studies' / STUDY
 STUDY_YAML = str(STUDY_DIR / "study.yaml")
 RUNS_DB = str(STUDY_DIR / "runs.db")
 
-# This study has no *recorded* runs yet. RERUN builds its declared
-# composite(s) live and runs them; a composite whose module processes
-# are not implemented yet reports the error instead of crashing.
-STEPS_baseline = 100
+# Reproduce the recorded run(s). STEPS = composite steps.
+STEPS_baseline = 300
 INTERVAL_baseline = 1.0
+STEPS_high_conflict = 300
+INTERVAL_high_conflict = 1.0
 
 if RERUN:
     from process_bigraph import Composite
@@ -2339,6 +1299,15 @@ if RERUN:
         print('ran', 'baseline', f'(viva_genesis.composites.proto_endosymbiosis_transmission.proto_endosymbiosis_transmission) for', STEPS_baseline, 'steps')
     except Exception as _e:
         print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_proto_endosymbiosis_transmission_proto_endosymbiosis_transmission if 'ov_viva_genesis_composites_proto_endosymbiosis_transmission_proto_endosymbiosis_transmission' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_proto_endosymbiosis_transmission_proto_endosymbiosis_transmission = materialize_composite('viva_genesis.composites.proto_endosymbiosis_transmission.proto_endosymbiosis_transmission', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_proto_endosymbiosis_transmission_proto_endosymbiosis_transmission['state']}, core=core)
+            _comp.run(STEPS_high_conflict)
+        print('ran', 'high-conflict', f'(viva_genesis.composites.proto_endosymbiosis_transmission.proto_endosymbiosis_transmission) for', STEPS_high_conflict, 'steps')
+    except Exception as _e:
+        print(f"high-conflict not runnable yet: {type(_e).__name__}: {_e}")
 else:
     print("RERUN=False — not re-simulating.")
 
@@ -2367,7 +1336,8 @@ _save_viz('study-vertical-transmission-stability', 'transmission-fan', _render_o
 #
 # | simulation | composite | steps | params |
 # | --- | --- | --- | --- |
-# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_spatial.proto_endosymbiosis_spatial` | 0 | consumer_distance=1, diffusion=0.4, decay=0.08 |
+# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_spatial.proto_endosymbiosis_spatial` | 400 | consumer_distance=1, diffusion=0.4, decay=0.08 |
+# | `distal` | `viva_genesis.composites.proto_endosymbiosis_spatial.proto_endosymbiosis_spatial` | 400 | consumer_distance=10, diffusion=0.4, decay=0.08 |
 #
 # Declared parameter sets (`study.yaml` variants):
 #
@@ -2403,11 +1373,11 @@ STUDY_DIR = REPO / 'workspace/studies' / STUDY
 STUDY_YAML = str(STUDY_DIR / "study.yaml")
 RUNS_DB = str(STUDY_DIR / "runs.db")
 
-# This study has no *recorded* runs yet. RERUN builds its declared
-# composite(s) live and runs them; a composite whose module processes
-# are not implemented yet reports the error instead of crashing.
-STEPS_baseline = 100
+# Reproduce the recorded run(s). STEPS = composite steps.
+STEPS_baseline = 400
 INTERVAL_baseline = 1.0
+STEPS_distal = 400
+INTERVAL_distal = 1.0
 
 if RERUN:
     from process_bigraph import Composite
@@ -2420,6 +1390,15 @@ if RERUN:
         print('ran', 'baseline', f'(viva_genesis.composites.proto_endosymbiosis_spatial.proto_endosymbiosis_spatial) for', STEPS_baseline, 'steps')
     except Exception as _e:
         print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_proto_endosymbiosis_spatial_proto_endosymbiosis_spatial if 'ov_viva_genesis_composites_proto_endosymbiosis_spatial_proto_endosymbiosis_spatial' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_proto_endosymbiosis_spatial_proto_endosymbiosis_spatial = materialize_composite('viva_genesis.composites.proto_endosymbiosis_spatial.proto_endosymbiosis_spatial', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_proto_endosymbiosis_spatial_proto_endosymbiosis_spatial['state']}, core=core)
+            _comp.run(STEPS_distal)
+        print('ran', 'distal', f'(viva_genesis.composites.proto_endosymbiosis_spatial.proto_endosymbiosis_spatial) for', STEPS_distal, 'steps')
+    except Exception as _e:
+        print(f"distal not runnable yet: {type(_e).__name__}: {_e}")
 else:
     print("RERUN=False — not re-simulating.")
 
@@ -2453,7 +1432,8 @@ _save_viz('study-spatial-exchange-proximity', 'spatial-distance', _render_one('l
 #
 # | simulation | composite | steps | params |
 # | --- | --- | --- | --- |
-# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_multimetab.proto_endosymbiosis_multimetab` | 0 | symbiont_distance=1, production_a=1.0, production_b=1.0 |
+# | `asymmetric` | `viva_genesis.composites.proto_endosymbiosis_multimetab.proto_endosymbiosis_multimetab` | 400 | symbiont_distance=1, production_a=1.0, production_b=0.2 |
+# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_multimetab.proto_endosymbiosis_multimetab` | 400 | symbiont_distance=1, production_a=1.0, production_b=1.0 |
 #
 # Declared parameter sets (`study.yaml` variants):
 #
@@ -2490,14 +1470,23 @@ STUDY_DIR = REPO / 'workspace/studies' / STUDY
 STUDY_YAML = str(STUDY_DIR / "study.yaml")
 RUNS_DB = str(STUDY_DIR / "runs.db")
 
-# This study has no *recorded* runs yet. RERUN builds its declared
-# composite(s) live and runs them; a composite whose module processes
-# are not implemented yet reports the error instead of crashing.
-STEPS_baseline = 100
+# Reproduce the recorded run(s). STEPS = composite steps.
+STEPS_asymmetric = 400
+INTERVAL_asymmetric = 1.0
+STEPS_baseline = 400
 INTERVAL_baseline = 1.0
 
 if RERUN:
     from process_bigraph import Composite
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_proto_endosymbiosis_multimetab_proto_endosymbiosis_multimetab if 'ov_viva_genesis_composites_proto_endosymbiosis_multimetab_proto_endosymbiosis_multimetab' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_proto_endosymbiosis_multimetab_proto_endosymbiosis_multimetab = materialize_composite('viva_genesis.composites.proto_endosymbiosis_multimetab.proto_endosymbiosis_multimetab', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_proto_endosymbiosis_multimetab_proto_endosymbiosis_multimetab['state']}, core=core)
+            _comp.run(STEPS_asymmetric)
+        print('ran', 'asymmetric', f'(viva_genesis.composites.proto_endosymbiosis_multimetab.proto_endosymbiosis_multimetab) for', STEPS_asymmetric, 'steps')
+    except Exception as _e:
+        print(f"asymmetric not runnable yet: {type(_e).__name__}: {_e}")
     try:
         with quiet():  # keep per-step stdout out of the notebook
             _ov = ov_viva_genesis_composites_proto_endosymbiosis_multimetab_proto_endosymbiosis_multimetab if 'ov_viva_genesis_composites_proto_endosymbiosis_multimetab_proto_endosymbiosis_multimetab' in dir() else None  # edits from the panel cell, if any
@@ -2535,7 +1524,7 @@ _save_viz('study-bidirectional-syntrophy', 'reciprocity-liebig', _render_one('lo
 #
 # | simulation | composite | steps | params |
 # | --- | --- | --- | --- |
-# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure` | 0 | — |
+# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure` | 250 | — |
 
 # ### The model & its parameters
 #
@@ -2569,10 +1558,8 @@ STUDY_DIR = REPO / 'workspace/studies' / STUDY
 STUDY_YAML = str(STUDY_DIR / "study.yaml")
 RUNS_DB = str(STUDY_DIR / "runs.db")
 
-# This study has no *recorded* runs yet. RERUN builds its declared
-# composite(s) live and runs them; a composite whose module processes
-# are not implemented yet reports the error instead of crashing.
-STEPS_baseline = 100
+# Reproduce the recorded run(s). STEPS = composite steps.
+STEPS_baseline = 250
 INTERVAL_baseline = 1.0
 
 if RERUN:
@@ -2595,11 +1582,8 @@ else:
 #
 # | test | measures | passes if |
 # | --- | --- | --- |
-# | mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability _(primary)_ | lysis_probability | op < value 0.1 |
-# | mw-s1-wall-rupture-deformability-tradeoff-membrane-tension _(secondary)_ | membrane_tension |  |
-# | mw-s1-wall-rupture-deformability-tradeoff-osmotic-pressure-difference _(secondary)_ | osmotic_pressure_difference |  |
-# | mw-s1-wall-rupture-deformability-tradeoff-deformation-energy _(secondary)_ | deformation_energy |  |
-# | mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure _(primary)_ | probability_of_membrane_intact_enclosure | op >= value 0.5 |
+# | mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability _(primary)_ | kind=derived_scalar path=n_stalled / (n_attempting + n_sealed + n_stalled) | op < value 0.1 provenance {'kind': 'calibration', 'note': 'Baseline run of proto_endosymbiosis_enclosure (defaults, seed=1, 120 steps): trajectory-mean ruptured fraction = 0.271 (settled last-quartile stalled fraction = 0.313). The baseline exceeds the 0.1 safe-enclosure bound, so this discriminating test FAILs honestly — roughly 27-31% of enclosure attempts rupture under the default unwrap (wall-rupture) rate.'} |
+# | mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure _(primary)_ | probability_of_stable_enclosure | op >= value 0.5 provenance {'kind': 'calibration', 'note': 'Baseline run of proto_endosymbiosis_enclosure (defaults, seed=1, 120 steps): settled sealed fraction = 0.627, above the 0.5 majority bound => PASS. The complementary ~0.31 ruptured + ~0.06 still-attempting fractions account for the balance.'} |
 
 # ## Study: Does the partnership create a capability neither free-living partner sustains alone, or only an additive benefit? (`mw-s3-emergent-capability-vs-additive-benefit`)
 #
@@ -2609,7 +1593,7 @@ else:
 #
 # | simulation | composite | steps | params |
 # | --- | --- | --- | --- |
-# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_multimetab.proto_endosymbiosis_multimetab` | 0 | — |
+# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_multimetab.proto_endosymbiosis_multimetab` | 250 | — |
 
 # ### The model & its parameters
 #
@@ -2642,10 +1626,8 @@ STUDY_DIR = REPO / 'workspace/studies' / STUDY
 STUDY_YAML = str(STUDY_DIR / "study.yaml")
 RUNS_DB = str(STUDY_DIR / "runs.db")
 
-# This study has no *recorded* runs yet. RERUN builds its declared
-# composite(s) live and runs them; a composite whose module processes
-# are not implemented yet reports the error instead of crashing.
-STEPS_baseline = 100
+# Reproduce the recorded run(s). STEPS = composite steps.
+STEPS_baseline = 250
 INTERVAL_baseline = 1.0
 
 if RERUN:
@@ -2668,10 +1650,7 @@ else:
 #
 # | test | measures | passes if |
 # | --- | --- | --- |
-# | mw-s3-emergent-capability-vs-additive-benefit-discriminates-emergent-capability-gain _(primary)_ | emergent_capability_gain | op > value 0.0 |
-# | mw-s3-emergent-capability-vs-additive-benefit-capability-under-restriction _(secondary)_ | capability_under_restriction |  |
-# | mw-s3-emergent-capability-vs-additive-benefit-atp-yield-vs-best-single-partner _(secondary)_ | atp_yield_vs_best_single_partner |  |
-# | mw-s3-emergent-capability-vs-additive-benefit-discriminates-net-fitness-advantage-of-internalization _(primary)_ | net_fitness_advantage_of_internalization | op <= value 0.0 |
+# | mw-s3-emergent-capability-vs-additive-benefit-discriminates-emergent-capability-gain _(primary)_ | mutualistic_exchange_benefit | op > value 0.0 provenance {'kind': 'calibration', 'note': 'Baseline run of proto_endosymbiosis_multimetab (defaults, seed=1, 120 steps): settled symbiont_a_conc=1.70, host_b_conc=1.52, Liebig min (mutualistic_exchange_benefit) = 1.516 > 0 => PASS. Threshold is the existence bound (>0), not an emergence/super-additivity bound, which this single-arm study cannot test.'} |
 
 # ## Study: Do division synchronization, copy-number segregation, and conflict suppression make host and partner a single heritable individual? (`mw-s5-division-sync-and-conflict-suppression`)
 #
@@ -2681,7 +1660,7 @@ else:
 #
 # | simulation | composite | steps | params |
 # | --- | --- | --- | --- |
-# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_transmission.proto_endosymbiosis_transmission` | 0 | — |
+# | `baseline` | `viva_genesis.composites.proto_endosymbiosis_transmission.proto_endosymbiosis_transmission` | 250 | — |
 
 # ### The model & its parameters
 #
@@ -2715,10 +1694,8 @@ STUDY_DIR = REPO / 'workspace/studies' / STUDY
 STUDY_YAML = str(STUDY_DIR / "study.yaml")
 RUNS_DB = str(STUDY_DIR / "runs.db")
 
-# This study has no *recorded* runs yet. RERUN builds its declared
-# composite(s) live and runs them; a composite whose module processes
-# are not implemented yet reports the error instead of crashing.
-STEPS_baseline = 100
+# Reproduce the recorded run(s). STEPS = composite steps.
+STEPS_baseline = 250
 INTERVAL_baseline = 1.0
 
 if RERUN:
@@ -2741,10 +1718,7 @@ else:
 #
 # | test | measures | passes if |
 # | --- | --- | --- |
-# | mw-s5-division-sync-and-conflict-suppression-discriminates-transmission-fidelity-under-conflict _(primary)_ | transmission_fidelity_under_conflict | op >= value 0.5 |
-# | mw-s5-division-sync-and-conflict-suppression-cheater-invasion-resistance _(secondary)_ | cheater_invasion_resistance |  |
-# | mw-s5-division-sync-and-conflict-suppression-division-synchronization-index _(secondary)_ | division_synchronization_index |  |
-# | mw-s5-division-sync-and-conflict-suppression-lineage-heritability _(secondary)_ | lineage_heritability |  |
+# | mw-s5-division-sync-and-conflict-suppression-discriminates-transmission-fidelity-under-conflict _(primary)_ | endosymbiont_retention_fraction | op >= value 0.5 provenance {'kind': 'calibration', 'note': 'Baseline run of proto_endosymbiosis_transmission (defaults: fidelity=0.95, loss_rate=0.05, seed=1, 120 steps): settled symbiont-bearing fraction = 0.609 (settled n_sym=121.9, n_free=78.1), above the 0.5 majority-retention bound => PASS.'} |
 
 # ## Open decisions
 # - Which two or more candidate archaeal-host / bacterial-partner genome pairs anchor S1 (e.g. Asgard + alphaproteobacterium selections from GTDB/NCBI), and under which redox / substrate regimes (anaerobic, micro-aerobic, oxygen-tolerant) are they first tested?

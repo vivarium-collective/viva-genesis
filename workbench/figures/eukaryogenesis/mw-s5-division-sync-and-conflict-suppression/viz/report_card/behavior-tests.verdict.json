@@ -1,0 +1,46 @@
+{
+  "count_split": {
+    "acceptance_criteria": {
+      "fail": 0,
+      "pass": 0,
+      "total": 0
+    },
+    "committed_rerunnable": 1,
+    "expected_fail": {
+      "behaved": 0,
+      "total": 0
+    },
+    "label": "pins: 0/0; acceptance: 0/0; unclassified: 1",
+    "narrated": 0,
+    "regression_pins": {
+      "fail": 0,
+      "pass": 0,
+      "total": 0
+    },
+    "unclassified": 1
+  },
+  "n_fail": 0,
+  "n_pass": 0,
+  "n_total": 1,
+  "overall": "drift",
+  "schema": "behavior_test_card/v1",
+  "tests": [
+    {
+      "band": "expected \u2265 0.5",
+      "band_basis": "Baseline run of proto_endosymbiosis_transmission (defaults: fidelity=0.95, loss_rate=0.05, seed=1, 120 steps): settled symbiont-bearing fraction = 0.609 (settled n_sym=121.9, n_free=78.1), above the 0.5 majority-retention bound => PASS.",
+      "cites": [],
+      "detail": "bare-string measure 'transmission_fidelity_under_conflict' error: composite module 'viva_genesis.composites.proto_endosymbiosis_transmission' has no callable bare-string measure 'transmission_fidelity_under_conflict'",
+      "en": "Transmission fidelity under conflict = settled fraction of host lineages still bearing a functional symbiont after many generations under vertical transmission + conflict/partner-loss + selection (composite helper endosymbiont_retention_fraction, settled over the last quartile). >=0.5 => faithful co-inheritance is retained against conflict (the established endosymbiosis is heritable/stable); ~0 => it decays. This baseline measures retention under conflict only; an explicit cheater-invasion arm and a division-synchronization index are unmodeled capability gaps.",
+      "expected_fail": false,
+      "gate_class": null,
+      "margin": null,
+      "measured_value": null,
+      "meter": null,
+      "name": "mw-s5-division-sync-and-conflict-suppression-discriminates-transmission-fidelity-under-conflict",
+      "result": "SKIP",
+      "severity": null,
+      "units": "",
+      "verdict": null
+    }
+  ]
+}
