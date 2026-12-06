@@ -74,8 +74,8 @@ if _env and Path(_env).is_dir():
     REPO = Path(_env)
 if REPO is None:
     REPO = _find_repo_root(Path.cwd().resolve())
-if REPO is None and Path('/home/runner/work/viva-genesis/viva-genesis').is_dir():
-    REPO = Path('/home/runner/work/viva-genesis/viva-genesis')
+if REPO is None and Path('/Users/eranagmon/code/viva-genesis--claims').is_dir():
+    REPO = Path('/Users/eranagmon/code/viva-genesis--claims')
 if REPO is None:
     REPO = Path.cwd()
 sys.path.insert(0, str(REPO))
@@ -808,6 +808,8 @@ _save_viz('s5-symbiont-to-organelle', 'heritable-integration', _render_one('loca
 # **Question.** Does exchange increase the fitness of contact-seeking phenotypes?
 #
 # **Hypothesis.** Exchange creates positive selection for contact (adhesion-seeking phenotypes invade and persist).
+#
+# **Claim.** Metabolic exchange is necessary to select for contact — a heritable adhesion propensity is positively selected (selection coefficient +0.63, contact fixes) with exchange on, but negatively selected (-0.36, contact eliminated) in the matched no-exchange control. Investigating.
 
 # ### Parameters
 #
@@ -897,7 +899,7 @@ else:
 # **selection-invasion**
 
 # selection-invasion
-_save_viz('study-selection-for-proximity', 'selection-invasion', _render_one('local:SelectionInvasionViz', {'title': 'Exchange selects for contact — the adhesive phenotype invades to fixation'}, RUNS_DB, STUDY_YAML))
+_save_viz('study-selection-for-proximity', 'selection-invasion', _render_one('html:workspace/studies/study-selection-for-proximity/viz/selection-invasion.html', {'title': 'Exchange selects for contact — the adhesive phenotype invades to fixation'}, RUNS_DB, STUDY_YAML))
 
 # ### Acceptance criteria
 #
@@ -915,6 +917,8 @@ _save_viz('study-selection-for-proximity', 'selection-invasion', _render_one('lo
 # **Question.** Can selected contact transition to stable enclosure under physical constraints?
 #
 # **Hypothesis.** Physically constrained remodelling reaches stable enclosure in a majority of the feasible regime.
+#
+# **Claim.** Stable, persistent enclosure is the majority outcome (P=0.95) only in the geometry-first regime where adhesion overcomes the bending neck-closure barrier and survives perturbation; under conflict it falls to P=0.14 (seals but unwraps) — supporting geometry-first conditionally rather than parasitism-first. Investigating.
 
 # ### Parameters
 #
@@ -985,7 +989,7 @@ else:
 # **enclosure-phase-map**
 
 # enclosure-phase-map
-_save_viz('study-enclosure-mechanics', 'enclosure-phase-map', _render_one('local:EnclosurePhaseViz', {'title': 'Stable enclosure is regime-dependent — a mechanical budget, not a given'}, RUNS_DB, STUDY_YAML))
+_save_viz('study-enclosure-mechanics', 'enclosure-phase-map', _render_one('html:workspace/studies/study-enclosure-mechanics/viz/enclosure-phase-map.html', {'title': 'Stable enclosure is regime-dependent — a mechanical budget, not a given'}, RUNS_DB, STUDY_YAML))
 
 # ### Acceptance criteria
 #
@@ -1000,6 +1004,8 @@ _save_viz('study-enclosure-mechanics', 'enclosure-phase-map', _render_one('local
 # **Question.** Do the same conditions that select proximity also permit enclosure?
 #
 # **Hypothesis.** The selected-contact regime and the feasible-enclosure regime overlap (continuous bridge exists).
+#
+# **Claim.** A self-reinforcing contact-plus-enclosure regime exists but is narrow — joint feasibility is 0.91 when exchange selects contact, adhesion overcomes the bending barrier, and the seal persists, collapsing to 0.07 when contact is not selected — so the coupled transition is feasible only when selection, sealing, and persistence align. Investigating.
 
 # ### Parameters
 #
@@ -1073,7 +1079,7 @@ else:
 # **coupling-overlap**
 
 # coupling-overlap
-_save_viz('study-contact-to-enclosure-coupling', 'coupling-overlap', _render_one('local:CouplingOverlapViz', {'title': 'A narrow joint-feasible regime — selection and enclosure must align'}, RUNS_DB, STUDY_YAML))
+_save_viz('study-contact-to-enclosure-coupling', 'coupling-overlap', _render_one('html:workspace/studies/study-contact-to-enclosure-coupling/viz/coupling-overlap.html', {'title': 'A narrow joint-feasible regime — selection and enclosure must align'}, RUNS_DB, STUDY_YAML))
 
 # ### Acceptance criteria
 #
@@ -1086,6 +1092,8 @@ _save_viz('study-contact-to-enclosure-coupling', 'coupling-overlap', _render_one
 # ## Study: Is the established endosymbiosis evolutionarily stable? (`study-vertical-transmission-stability`)
 #
 # **Question.** Once contact+enclosure establish the symbiosis (M3), is the symbiont heritably retained across generations, or does conflict/partner-loss decay it?
+#
+# **Claim.** An established endosymbiosis is evolutionarily stable (retention 0.78) only when transmission fidelity and selective benefit outrun conflict and segregational loss; under high conflict it decays to 0.03 despite having established — establishment does not guarantee permanence. Investigating.
 
 # ### Parameters
 #
@@ -1156,7 +1164,7 @@ else:
 # **transmission-fan**
 
 # transmission-fan
-_save_viz('study-vertical-transmission-stability', 'transmission-fan', _render_one('local:TransmissionFanViz', {'title': 'Establishment ≠ permanence — retention survives only below a conflict threshold'}, RUNS_DB, STUDY_YAML))
+_save_viz('study-vertical-transmission-stability', 'transmission-fan', _render_one('html:workspace/studies/study-vertical-transmission-stability/viz/transmission-fan.html', {'title': 'Establishment ≠ permanence — retention survives only below a conflict threshold'}, RUNS_DB, STUDY_YAML))
 
 # ### Acceptance criteria
 #
@@ -1169,6 +1177,8 @@ _save_viz('study-vertical-transmission-stability', 'transmission-fan', _render_o
 # ## Study: Does contact mechanistically confer an exchange advantage? (`study-spatial-exchange-proximity`)
 #
 # **Question.** M1 assumes contact scales exchange access. Under explicit diffusion, is realised metabolite exchange strongly proximity-dependent, or well-mixed (premise invalid)?
+#
+# **Claim.** Realized metabolite exchange is strongly proximity-dependent in the screened-diffusion regime — a contact partner receives 49x the exchange of a distal one (1.70 vs 0.034) — confirming the contact-scales-access premise, with the well-mixed regime as the boundary where it fails. Investigating.
 
 # ### Parameters
 #
@@ -1237,12 +1247,12 @@ else:
 # **spatial-field**
 
 # spatial-field
-_save_viz('study-spatial-exchange-proximity', 'spatial-field', _render_one('local:SpatialExchangeFieldViz', {'title': 'Spatial exchange — the metabolite field a consumer sees at distance'}, RUNS_DB, STUDY_YAML))
+_save_viz('study-spatial-exchange-proximity', 'spatial-field', _render_one('html:workspace/studies/study-spatial-exchange-proximity/viz/spatial-field.html', {'title': 'Spatial exchange — the metabolite field a consumer sees at distance'}, RUNS_DB, STUDY_YAML))
 
 # **spatial-distance**
 
 # spatial-distance
-_save_viz('study-spatial-exchange-proximity', 'spatial-distance', _render_one('local:SpatialDistanceViz', {'title': 'Contact confers the exchange advantage — realised exchange collapses with distance'}, RUNS_DB, STUDY_YAML))
+_save_viz('study-spatial-exchange-proximity', 'spatial-distance', _render_one('html:workspace/studies/study-spatial-exchange-proximity/viz/spatial-distance.html', {'title': 'Contact confers the exchange advantage — realised exchange collapses with distance'}, RUNS_DB, STUDY_YAML))
 
 # ### Acceptance criteria
 #
@@ -1255,6 +1265,8 @@ _save_viz('study-spatial-exchange-proximity', 'spatial-distance', _render_one('l
 # ## Study: Does obligate bidirectional syntrophy add a constraint beyond proximity? (`study-bidirectional-syntrophy`)
 #
 # **Question.** The syntrophy/hydrogen hypotheses are obligate two-metabolite mutualisms. Does Liebig-limited reciprocal exchange require metabolic BALANCE, not just contact?
+#
+# **Claim.** Obligate bidirectional syntrophy is proximity-dependent like the one-way case but adds a reciprocity constraint — the mutual benefit is capped at the scarcer flux, so balanced production gives 1.52 while asymmetric (B=0.2) gives only 0.30 at the same contact — syntrophy requires metabolic balance, not just proximity. Investigating: the automated re-grade of the balanced run diverges from this authored value (a known readout issue), so the verdict is not yet finalized.
 
 # ### Parameters
 #
@@ -1324,7 +1336,7 @@ else:
 # **reciprocity-liebig**
 
 # reciprocity-liebig
-_save_viz('study-bidirectional-syntrophy', 'reciprocity-liebig', _render_one('local:ReciprocityLiebigViz', {'title': 'Reciprocity beyond proximity — the mutual benefit is capped at the scarcer flux'}, RUNS_DB, STUDY_YAML))
+_save_viz('study-bidirectional-syntrophy', 'reciprocity-liebig', _render_one('html:workspace/studies/study-bidirectional-syntrophy/viz/reciprocity-liebig.html', {'title': 'Reciprocity beyond proximity — the mutual benefit is capped at the scarcer flux'}, RUNS_DB, STUDY_YAML))
 
 # ### Acceptance criteria
 #
@@ -1337,6 +1349,8 @@ _save_viz('study-bidirectional-syntrophy', 'reciprocity-liebig', _render_one('lo
 # ## Study: Across wall-present, wall-attenuated, wall-free-with-cortex, and wall-free-without-cortex arms, where does the cell gain the deformability to enclose a partner without osmotic rupture? (`mw-s1-wall-rupture-deformability-tradeoff`)
 #
 # **Question.** Across wall-present, wall-attenuated, wall-free-with-cortex, and wall-free-without-cortex arms, where does the cell gain the deformability to enclose a partner without osmotic rupture?
+#
+# **Claim.** Membrane-intact enclosure is the majority baseline outcome (settled sealed fraction 0.64), but the lysis test fails honestly — the ruptured fraction is 0.27, above the 0.1 safe bound — so physical enclosure is achievable yet not low-lysis-safe at the default unwrap rate. Investigating: only the baseline arm has run; the matched wall-present/attenuated/free arms are not yet executed.
 
 # ### Parameters
 #
@@ -1408,6 +1422,8 @@ else:
 # ## Study: Does the partnership create a capability neither free-living partner sustains alone, or only an additive benefit? (`mw-s3-emergent-capability-vs-additive-benefit`)
 #
 # **Question.** Does the partnership create a capability neither free-living partner sustains alone, or only an additive benefit?
+#
+# **Claim.** Baseline multimetabolite exchange delivers a positive mutual benefit — the Liebig-limited minimum of the two reciprocally exchanged settled fluxes is 1.52 — a realized bidirectional exchange, not merely additive. Investigating: baseline arm only; the free-living and one-way controls that would separate emergent from additive capability are not yet run.
 
 # ### Parameters
 #
@@ -1477,6 +1493,8 @@ else:
 # ## Study: Do division synchronization, copy-number segregation, and conflict suppression make host and partner a single heritable individual? (`mw-s5-division-sync-and-conflict-suppression`)
 #
 # **Question.** Do division synchronization, copy-number segregation, and conflict suppression make host and partner a single heritable individual?
+#
+# **Claim.** Faithful co-inheritance is retained at baseline — the settled symbiont-bearing lineage fraction is 0.61, above the 0.5 majority-retention bound — consistent with host and symbiont behaving as one heritable individual under default fidelity and loss. Investigating: baseline arm only; division-synchronization and conflict-suppression contrasts are not yet run.
 
 # ### Parameters
 #
