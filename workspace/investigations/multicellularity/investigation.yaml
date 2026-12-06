@@ -66,7 +66,7 @@ executive:
       adv~0; B (+predation/settling) gives adv>0 (+0.15); C (+O2-limited growth) bounds the advantage
       to small/intermediate size. Ecology is sufficient for the advantage; adhesion alone is not; transport
       sets a size optimum.'
-  computed_verdict_status: failing
+  computed_verdict_status: in-progress
   computed_acceptance:
     criteria:
     - study: s01-formation
@@ -101,13 +101,13 @@ executive:
       result: in-progress
     - study: s11-developmental-regulation
       behavior: s11-evolved-fate-beats-controls
-      result: in-progress
+      result: passing
     - study: s12-physiological-transport
       behavior: s12-transport-overcomes-constraint
       result: in-progress
     - study: s13-individuality-conflict
       behavior: s13-group-selection-overcomes-conflict
-      result: failing
+      result: passing
     - study: s14-diversification
       behavior: s14-stable-coexistence
       result: in-progress
@@ -124,19 +124,13 @@ executive:
     - study: s10-cooperation
       behavior: s10-cooperation-without-predation
       result: in-progress
-    - study: s11-developmental-regulation
-      behavior: s11-evolved-fate-beats-controls
-      result: in-progress
     - study: s12-physiological-transport
       behavior: s12-transport-overcomes-constraint
       result: in-progress
-    - study: s13-individuality-conflict
-      behavior: s13-group-selection-overcomes-conflict
-      result: failing
     - study: s14-diversification
       behavior: s14-stable-coexistence
       result: in-progress
-    diverges_from_authored: true
+    diverges_from_authored: false
   cycle: 2
 studies:
 - s01-formation
