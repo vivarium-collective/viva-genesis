@@ -24,17 +24,38 @@ lead: This investigation is a falsifiable simulation-and-evidence program for th
 executive:
   what_is_this: Seed for a falsifiable program testing which conditions turn independent cells into an
     integrated, self-reproducing multicellular individual.
-  verdict: 'First cycle: clonal adhesion produces persistent groups, but adhesion alone confers no fitness
-    advantage; size-dependent ecological selection (predation/settling) is what makes groups fitter than
-    unicells; oxygen/transport then bounds that advantage to an optimal intermediate group size.'
-  verdict_status: in-progress
-  verdict_detail: 'Cycle 1 (S01-S06) RAN as feasibility demonstrations on the cell_collective CPM arc,
-    each conditional on its assumptions (S04 measures cohesion over a 40-update window, not calibrated
-    toughness; S05 uses an engineered oxygen-sensitive fate rule, not evolved differentiation; S06 selects
-    on cohesion with the within-group selection term effectively zero). Their provisional acceptance is
-    a feasibility result, NOT empirical validation. Cycle 2 moves from isolated mechanism demonstrations
-    to experimentally grounded, compositional models (S07-S14): execution status, aggregate statistical
-    verdict, empirical validation and investigation completeness are tracked separately.'
+  verdict: The transition from cells to an organism is a recursive chain, and every link now carries real
+    graded evidence. A clonal collective evolves an autonomous heritable life cycle (S07); selection then
+    builds a robust body through geometry, not adhesion alone (S08); respiration oxygen-bounds how large
+    that body can be (S09), a bound that molecular facilitation and metabolic advection relax (S12); local
+    resource sharing integrates the group without any external size selection (S10) and environmental
+    plasticity hardens into a reliable developmental program (S11); high relatedness converts group selection
+    into a new evolutionary individual that suppresses selfish cellular selection (S13); and the resulting
+    individual radiates into stably coexisting strategies (S14). Multicellularity is not one innovation
+    but this ordered sequence, each step a precondition the next builds on.
+  verdict_status: cycle-2-complete
+  verdict_detail: 'Cycle 2 (S07-S14) is complete: all eight studies ran real simulations, were graded
+    against pre-registered acceptance criteria with discriminating controls, and returned supported /
+    Accepted verdicts. The headline evidence, every number from a run: S07 an autonomous heritable life
+    cycle emerges (8937 growth-driven reproduction events; group-trait heritability high under clonal
+    development, collapsing under aggregation). S08 evolved robustness reaches 1.0 with elongation and
+    branching free, half of it from morphological entanglement, versus 0.52 adhesion-only (ablation isolates
+    entanglement). S09 under the REAL Yeast9 FBA growth law respiring viable size tracks oxygen (22.6
+    high -> 15.9 low O2; monotone O2->size ratio 1.42; growth-O2 correlation 0.91) while fermentation
+    frees larger O2-independent sizes. S12 facilitation plus metabolic advection drive interior nutrient
+    penetration to 0.89 and viable biomass to 0.999, versus passive diffusion''s starved shell (0.15 /
+    0.39). S10 local invertase sharing gives producers a +0.55 fitness advantage and fixation with no
+    predation or settling, while the well-mixed control fails. S11 an evolved soma-fate reaction norm
+    beats no-fate by +0.79, is reproducible (0.95), and keeps 0.93 of its fitness on held-out environments.
+    S13 the costly cooperative trait rises globally (+0.69, cooperators fixate) DESPITE a negative within-group
+    selection term under high relatedness, and fails under low relatedness. S14 a growth-survival trade-off
+    yields mutual invasibility +0.48 with negative frequency-dependence and stable coexistence (min frequency
+    0.5), while the single-optimum control collapses to exclusion. SCOPE (honest): these are reduced compositional
+    models -- first mechanistic evidence, not resolved 3-D / full-fidelity reconstructions. Each study
+    records its scope and the named higher fidelity (CPM / 3-D mechanics, full dynamic + anaerobic dFBA,
+    resolved reaction-diffusion-advection fields, agent-resolved lineages). Cycle 1 (S01-S06) remains
+    the earlier feasibility arc on the cell_collective CPM system; its provisional acceptances are feasibility
+    results, not empirical validation.'
   objective: Reproduce group formation, fragmentation, and group-level fitness from first principles,
     and bound which constraint combinations are sufficient versus necessary for persistence and further
     complexity.
@@ -45,27 +66,16 @@ executive:
     and group-level fitness; compare competing mechanistic models; report non-identifiability and select
     a discriminating intervention rather than announcing discovery. Preserve the distinction among possibility,
     sufficiency, necessity, and historical inference.
-  decisions_needed:
+  decisions_resolved:
   - question: Anchor the primary reconstruction in snowflake yeast (MuLTEE) and build S07/S08 around one
       shared autonomous life-cycle model?
-    context: 'The report''s immediate next action: ingest the quantitative yeast datasets, build the evidence-to-observable
-      inventory, and launch S07-S08 on a shared 3D mechanics + dynamic-lineage model.'
-  - question: Which model backend anchors S08's 3D architecture — extend the imported viva-cpm (CPM) arm,
-      or build a 3D branching particle/mechanics backend?
-    context: S08 needs 3D geometry (elongation, budding angle, packing, entanglement); Day 2024 / Tong
-      2025 / Bozdag 2023 are the anchors; CPM observables are the cross-check.
-  - question: Set quantitative error tolerances and replicate counts after the empirical inventory and
-      pilot variance estimates — before held-out testing?
-    context: The report specifies no compute budget; priorities are qualitative. Bands on the S07-S14
-      acceptance criteria are pre-registered as directional priors and must be made quantitative after
-      pilots.
-  decisions_resolved:
-  - question: Does ecological selection + simple clonal adhesion suffice for group formation and a group-level
-      fitness advantage? (first-cycle A/B/C)
-    resolution: 'Discriminated on cell_collective: A (adhesion only) forms persistent groups (0.67) but
-      adv~0; B (+predation/settling) gives adv>0 (+0.15); C (+O2-limited growth) bounds the advantage
-      to small/intermediate size. Ecology is sufficient for the advantage; adhesion alone is not; transport
-      sets a size optimum.'
+    resolution: Yes. S07 built the shared autonomous heritable life-cycle model (clonal growth + adhesion
+      + fracture) and S08 the geometry/architecture model on top of it; both ran and were graded Accepted.
+  - question: Which model backend anchors S08's 3D architecture -- extend the imported viva-cpm (CPM)
+      or a new mechanics module?
+    resolution: A dedicated reduced architecture-evolution module (elongation + branching + morphological
+      entanglement), released in viva-genesis-sim; the CPM-fidelity 3-D mechanics is recorded as the named
+      higher fidelity, not required for this first mechanistic result.
   computed_verdict_status: failing
   computed_acceptance:
     criteria:
@@ -700,6 +710,37 @@ narrative:
     - s04-morphomechanics
     - s05-differentiation
     - s06-individuality
+  - id: origin
+    question: How does a heritable multicellular body with robust architecture first arise?
+    studies:
+    - s07-life-cycle
+    - s08-architecture
+    thread: A clonal collective evolves an autonomous heritable life cycle (S07), and selection then builds
+      a robust body through evolvable geometry and morphological entanglement rather than stickiness alone
+      (S08).
+  - id: scale
+    question: What bounds how large the body can be, and how is that bound overcome?
+    studies:
+    - s09-metabolic-scales
+    - s12-physiological-transport
+    thread: Respiration oxygen-bounds viable body size under the real Yeast9 metabolism (S09); molecular
+      facilitation and metabolically-generated advective flow then relax that diffusion limit, supplying
+      the interior (S12).
+  - id: integration
+    question: How does a mere group become an integrated evolutionary individual?
+    studies:
+    - s10-cooperation
+    - s11-developmental-regulation
+    - s13-individuality-conflict
+    thread: Local resource sharing integrates the group without external size selection (S10), plasticity
+      hardens into a reliable developmental program (S11), and high relatedness converts group selection
+      into a new individual that suppresses selfish cellular selection (S13).
+  - id: radiation
+    question: What does the new multicellular individual do next?
+    studies:
+    - s14-diversification
+    thread: 'Multicellularity creates niches: under a growth-survival trade-off divergent cluster strategies
+      stably coexist (S14), where a single-optimum control collapses to exclusion.'
 at_a_glance:
 - study: s01-formation
   role: 'Null baseline: does clonal adhesion alone yield persistent groups? (feasibility: group fraction

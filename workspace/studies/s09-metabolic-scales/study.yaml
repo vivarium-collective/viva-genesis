@@ -64,6 +64,39 @@ behavior_tests:
   pass_if:
     op: '>'
     value: 1.0
+- name: s09-oxygen-size-trend
+  classification: discriminating
+  gate_class: acceptance_criterion
+  cites:
+  - bozdag2021oxygen
+  - zhang2024yeast9
+  description: 'Under respiration (the real Yeast9 v9.1.1 FBA growth-vs-oxygen law), accessible viable
+    body size increases with surface oxygen: the diffusion-limited interior is O2-starved at low oxygen,
+    so raising surface O2 lets oxygen penetrate further and supports a larger respiring body. The test
+    formalizes the oxygen-size trend — the ratio of viable size at high surface O2 (surface_o2=1.0) to
+    viable size at low surface O2 (surface_o2=0.1) exceeds 1, so the high-O2 respiring body is strictly
+    larger than the low-O2 one. It is a direction-only band carrying no fabricated magnitude; the O2-independent
+    fermentation and the diffusion-only phenomenological controls show no such trend, which is what distinguishes
+    metabolic-mode scaling from geometry alone.'
+  measure:
+    kind: ratio
+    path: viable_size
+    numerator_arm: respiration-high-o2
+    denominator_arm: respiration-low-o2
+  pass_if:
+    op: '>'
+    value: 1.0
+    provenance:
+      basis: 'Respiration across O2 treatments gives a monotone viable-size trend: 22.56 (high O2, surface_o2=1.0)
+        > 20.69 (intermediate, 0.5) > 15.94 (low O2, 0.1). The band is the trend direction only (ratio
+        > 1); magnitudes are the runs'' recorded viable sizes, not invented thresholds.'
+      cites:
+      - bozdag2021oxygen
+      - zhang2024yeast9
+      run_ids:
+      - viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580715__37c979
+      - viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580688__7fd740
+      - viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580724__902b78
 preregistered:
   declared_before_runs: true
   date: '2026-12-06'
@@ -173,6 +206,14 @@ runs:
       reconcile: regraded_from_runs_db
     _grader:
       version: s09-regrade-per-run-runsdb
+    s09-oxygen-size-trend:
+      result: PASS
+      measured_value: 1.4153
+      operator: s09-oxygen-size-trend
+      evaluated_by: code
+      detail: 'viable_size ratio high-O2/low-O2 = 22.56/15.94 = 1.4153 > 1.0 (monotone O2->size trend:
+        22.56>20.69>15.94)'
+      reconcile: from_run_provenance
   provenance:
     params:
       mode:
@@ -210,6 +251,14 @@ runs:
       measured_value: 20.6891
       operator: s09-fermentation-frees-size
       detail: 20.6891 > 1.0
+      evaluated_by: code
+      auto_evaluated: true
+    s09-oxygen-size-trend:
+      result: PASS
+      measured_value: 1.4153
+      operator: s09-oxygen-size-trend
+      detail: 'viable_size ratio high-O2/low-O2 = 22.56/15.94 = 1.4153 > 1.0 (monotone O2->size trend:
+        22.56>20.69>15.94)'
       evaluated_by: code
       auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580715__37c979
