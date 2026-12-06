@@ -2,15 +2,6 @@
   "_note": "Sanctioned opt-outs for report-completeness ERRORS on the 9 eukaryogenesis studies that are Investigating (open): they ran and have real evidence but are not report-finalised. study_claim_empty / incomplete_summaries / visualization_address_unresolved / missing_provenance were FIXED in the study YAML, not overridden. Remove an entry when the study is finalised.",
   "overrides": [
     {
-      "key": "missing_visualizations:mw-s1-wall-rupture-deformability-tradeoff:f9655cc784fb",
-      "check": "missing_visualizations",
-      "study": "mw-s1-wall-rupture-deformability-tradeoff",
-      "field_path": "visualizations",
-      "reason": "Investigating (open): baseline-only bridge study with real run evidence but no finished figure yet. The matched control arms are not yet run, so a figure is deferred rather than fabricated. Remove when a real figure lands.",
-      "added_by": "content/study-claims (honest in-progress remediation)",
-      "added_at": "2026-12-06"
-    },
-    {
       "key": "verdict_divergence:mw-s1-wall-rupture-deformability-tradeoff:ac995aa45109",
       "check": "verdict_divergence",
       "study": "mw-s1-wall-rupture-deformability-tradeoff",
@@ -61,24 +52,6 @@
       "study": "mw-s1-wall-rupture-deformability-tradeoff",
       "field_path": "runs[5].computed_outcomes.mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure.reconcile",
       "reason": "Investigating (open): the code-computed grade is correct and matches the authored findings (lysis 0.271 FAIL, membrane-intact 0.640 PASS); the 'divergent' authored outcome on these runs is a stale agent SKIP from an unresolved bare-string measure, so the divergence is an artifact, not a real conflict.",
-      "added_by": "content/study-claims (honest in-progress remediation)",
-      "added_at": "2026-12-06"
-    },
-    {
-      "key": "missing_visualizations:mw-s3-emergent-capability-vs-additive-benefit:339259ba3ba1",
-      "check": "missing_visualizations",
-      "study": "mw-s3-emergent-capability-vs-additive-benefit",
-      "field_path": "visualizations",
-      "reason": "Investigating (open): baseline-only bridge study with real run evidence but no finished figure yet. The matched control arms are not yet run, so a figure is deferred rather than fabricated. Remove when a real figure lands.",
-      "added_by": "content/study-claims (honest in-progress remediation)",
-      "added_at": "2026-12-06"
-    },
-    {
-      "key": "missing_visualizations:mw-s5-division-sync-and-conflict-suppression:fcf1ba486121",
-      "check": "missing_visualizations",
-      "study": "mw-s5-division-sync-and-conflict-suppression",
-      "field_path": "visualizations",
-      "reason": "Investigating (open): baseline-only bridge study with real run evidence but no finished figure yet. The matched control arms are not yet run, so a figure is deferred rather than fabricated. Remove when a real figure lands.",
       "added_by": "content/study-claims (honest in-progress remediation)",
       "added_at": "2026-12-06"
     },

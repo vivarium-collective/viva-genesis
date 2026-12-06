@@ -50,7 +50,12 @@ behavior_tests:
     provenance:
       kind: calibration
       note: 'Baseline run of proto_endosymbiosis_transmission (defaults: fidelity=0.95, loss_rate=0.05, seed=1, 120 steps): settled symbiont-bearing fraction = 0.609 (settled n_sym=121.9, n_free=78.1), above the 0.5 majority-retention bound => PASS.'
-visualizations: []
+visualizations:
+- name: retention-under-conflict
+  address: html:workspace/studies/mw-s5-division-sync-and-conflict-suppression/viz/retention-under-conflict.html
+  config:
+    title: Faithful co-inheritance retained — symbiont-bearing fraction vs the majority bound
+  rendered: workspace/studies/mw-s5-division-sync-and-conflict-suppression/viz/retention-under-conflict.html
 findings:
 - id: mw-s5-symbiont-retained-against-conflict-at-baseline
   statement: 'Baseline vertical transmission (proto_endosymbiosis_transmission, defaults: fidelity=0.95, loss_rate=0.05, 120 steps): the settled symbiont-bearing lineage fraction is 0.609, above the 0.5 majority-retention bound — faithful co-inheritance is retained against conflict/partner-loss, consistent with host+symbiont behaving as a single heritable individual at these parameters. Retention (0.61) is the majority but not overwhelming outcome: conflict at loss_rate=0.05 is counterbalanced by high fidelity (0.95) and net benefit, leaving ~39% of lineages symbiont-free. Note this measures retention only; an explicit cheater-invasion arm and a division-synchronization index are unmodeled capability gaps, so integrated individuality is supported but not yet stress-tested against invasion.'
