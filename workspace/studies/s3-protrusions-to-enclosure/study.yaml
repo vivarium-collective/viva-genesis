@@ -172,39 +172,12 @@ runs:
   env_id: f5cfabae9de14681
   params: '{"topology": "classical_engulfment", "protrusion_area_um2": 4.0, "adhesion_energy_kT": 600.0, "bending_modulus_kT": 20.0}'
   computed_outcomes:
-    enclosure-geometrically-feasible:
-      result: PASS
-      measured_value: 0.609756
-      evaluated_by: code
-      operator: derived_scalar/>
-      detail: 0.6098 > 0.5
-      axis:
-        id: enclosure-geometrically-feasible
-        label: At least one topology reaches stable enclosure for a majority of the partner-size ensemble (enclosure probability > 0.5). The threshold discriminates the wrapping topologies from the no-enclosure and weak-adhesion controls.
-        verdict: within_tol
-        value: 0.609756
-        meter: 0.609756
-        detail:
-        expected:
-          kind: value
-          value: 0.5
-          low:
-          high:
-          op: '>'
-          tol: 0.05
-          statement:
-          units:
-        margin: 0.10975599999999996
-        severity: hard
-        units:
-        knob:
-        citation: rodrigues-oliveira-nature-2023; radler-nature-2026
-    membrane-area-conserved:
-      result: PASS
-      measured_value: 0.0
-      evaluated_by: code
-      operator: derived_scalar/<
-      detail: 0 < 0.0001
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:59:25.632267+00:00'
+      inputs_hash: e97d31e82d23c20a
+      store: unresolved
   provenance:
     params:
       adhesion_energy_kT:
@@ -260,6 +233,389 @@ runs:
       operator: derived_scalar/<
       evaluated_by: code
       auto_evaluated: true
+- name: viva_genesis.composites.protrusion_enclosure.protrusion_enclosure__1796525962__1d5e5e
+  status: completed
+  timestamp: 1796525964.942086
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s3-protrusions-to-enclosure/runs.viva_genesis.composites.protrusion_enclosure.protrusion_enclosure__1796525962__1d5e5e.zarr
+  env_id: 7dbd468b6daecd72
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 2
+  params: '{"topology": "classical_engulfment", "protrusion_area_um2": 4.0, "adhesion_energy_kT": 600.0, "bending_modulus_kT": 20.0}'
+  computed_outcomes:
+    enclosure-geometrically-feasible:
+      result: PASS
+      measured_value: 0.609756
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 0.6098 > 0.5
+      axis:
+        id: enclosure-geometrically-feasible
+        label: At least one topology reaches stable enclosure for a majority of the partner-size ensemble (enclosure probability > 0.5). The threshold discriminates the wrapping topologies from the no-enclosure and weak-adhesion controls.
+        verdict: within_tol
+        value: 0.609756
+        meter: 0.609756
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.10975599999999996
+        severity: hard
+        units:
+        knob:
+        citation: rodrigues-oliveira-nature-2023; radler-nature-2026
+      reconcile: agree
+    membrane-area-conserved:
+      result: PASS
+      measured_value: 0.0
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 0 < 0.0001
+      reconcile: agree
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:59:25.869826+00:00'
+      inputs_hash: aadfe62f30a0aa7c
+      store: resolved
+  provenance:
+    params:
+      adhesion_energy_kT:
+        value: 600.0
+        source: override
+      bending_modulus_kT:
+        value: 20.0
+        source: override
+      n_steps:
+        value: 250
+        source: resolved
+      protrusion_area_um2:
+        value: 4.0
+        source: override
+      topology:
+        value: classical_engulfment
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+  outcomes:
+    enclosure-geometrically-feasible:
+      result: PASS
+      measured_value: 0.609756
+      detail: 0.6098 > 0.5
+      operator: derived_scalar/>
+      evaluated_by: code
+      axis:
+        id: enclosure-geometrically-feasible
+        label: At least one topology reaches stable enclosure for a majority of the partner-size ensemble (enclosure probability > 0.5). The threshold discriminates the wrapping topologies from the no-enclosure and weak-adhesion controls.
+        verdict: within_tol
+        value: 0.609756
+        meter: 0.609756
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.10975599999999996
+        severity: hard
+        units:
+        knob:
+        citation: rodrigues-oliveira-nature-2023; radler-nature-2026
+      auto_evaluated: true
+    membrane-area-conserved:
+      result: PASS
+      measured_value: 0.0
+      detail: 0 < 0.0001
+      operator: derived_scalar/<
+      evaluated_by: code
+      auto_evaluated: true
+- name: viva_genesis.composites.protrusion_enclosure.protrusion_enclosure__1796525966__5f1c10
+  status: completed
+  timestamp: 1796525969.3566148
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s3-protrusions-to-enclosure/runs.viva_genesis.composites.protrusion_enclosure.protrusion_enclosure__1796525966__5f1c10.zarr
+  env_id: 7dbd468b6daecd72
+  variant: inside-out
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 2
+  params: '{"topology": "classical_engulfment", "protrusion_area_um2": 4.0, "adhesion_energy_kT": 600.0, "bending_modulus_kT": 20.0}'
+  computed_outcomes:
+    enclosure-geometrically-feasible:
+      result: PASS
+      measured_value: 0.609756
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 0.6098 > 0.5
+      axis:
+        id: enclosure-geometrically-feasible
+        label: At least one topology reaches stable enclosure for a majority of the partner-size ensemble (enclosure probability > 0.5). The threshold discriminates the wrapping topologies from the no-enclosure and weak-adhesion controls.
+        verdict: within_tol
+        value: 0.609756
+        meter: 0.609756
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.10975599999999996
+        severity: hard
+        units:
+        knob:
+        citation: rodrigues-oliveira-nature-2023; radler-nature-2026
+      reconcile: no_authored
+    membrane-area-conserved:
+      result: PASS
+      measured_value: 0.0
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 0 < 0.0001
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:59:31.099762+00:00'
+      inputs_hash: b71745facfc0a3a7
+      store: resolved
+  provenance:
+    params:
+      adhesion_energy_kT:
+        value: 600.0
+        source: override
+      bending_modulus_kT:
+        value: 20.0
+        source: override
+      protrusion_area_um2:
+        value: 4.0
+        source: override
+      topology:
+        value: classical_engulfment
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+- name: viva_genesis.composites.protrusion_enclosure.protrusion_enclosure__1796525971__a0eaf4
+  status: completed
+  timestamp: 1796525976.170468
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s3-protrusions-to-enclosure/runs.viva_genesis.composites.protrusion_enclosure.protrusion_enclosure__1796525971__a0eaf4.zarr
+  env_id: 7dbd468b6daecd72
+  variant: no-enclosure-control
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 2
+  params: '{"topology": "classical_engulfment", "protrusion_area_um2": 4.0, "adhesion_energy_kT": 600.0, "bending_modulus_kT": 20.0}'
+  computed_outcomes:
+    enclosure-geometrically-feasible:
+      result: PASS
+      measured_value: 0.609756
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 0.6098 > 0.5
+      axis:
+        id: enclosure-geometrically-feasible
+        label: At least one topology reaches stable enclosure for a majority of the partner-size ensemble (enclosure probability > 0.5). The threshold discriminates the wrapping topologies from the no-enclosure and weak-adhesion controls.
+        verdict: within_tol
+        value: 0.609756
+        meter: 0.609756
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.10975599999999996
+        severity: hard
+        units:
+        knob:
+        citation: rodrigues-oliveira-nature-2023; radler-nature-2026
+      reconcile: no_authored
+    membrane-area-conserved:
+      result: PASS
+      measured_value: 0.0
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 0 < 0.0001
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:59:38.325430+00:00'
+      inputs_hash: 0e5707c738d4bd26
+      store: resolved
+  provenance:
+    params:
+      adhesion_energy_kT:
+        value: 600.0
+        source: override
+      bending_modulus_kT:
+        value: 20.0
+        source: override
+      protrusion_area_um2:
+        value: 4.0
+        source: override
+      topology:
+        value: classical_engulfment
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+- name: viva_genesis.composites.protrusion_enclosure.protrusion_enclosure__1796525978__3059ea
+  status: completed
+  timestamp: 1796525981.7389948
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s3-protrusions-to-enclosure/runs.viva_genesis.composites.protrusion_enclosure.protrusion_enclosure__1796525978__3059ea.zarr
+  env_id: 7dbd468b6daecd72
+  variant: weak-adhesion-control
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 2
+  params: '{"topology": "classical_engulfment", "protrusion_area_um2": 4.0, "adhesion_energy_kT": 600.0, "bending_modulus_kT": 20.0}'
+  computed_outcomes:
+    enclosure-geometrically-feasible:
+      result: PASS
+      measured_value: 0.609756
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 0.6098 > 0.5
+      axis:
+        id: enclosure-geometrically-feasible
+        label: At least one topology reaches stable enclosure for a majority of the partner-size ensemble (enclosure probability > 0.5). The threshold discriminates the wrapping topologies from the no-enclosure and weak-adhesion controls.
+        verdict: within_tol
+        value: 0.609756
+        meter: 0.609756
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.10975599999999996
+        severity: hard
+        units:
+        knob:
+        citation: rodrigues-oliveira-nature-2023; radler-nature-2026
+      reconcile: no_authored
+    membrane-area-conserved:
+      result: PASS
+      measured_value: 0.0
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 0 < 0.0001
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:59:44.526300+00:00'
+      inputs_hash: c705206dc2425f16
+      store: resolved
+  provenance:
+    params:
+      adhesion_energy_kT:
+        value: 600.0
+        source: override
+      bending_modulus_kT:
+        value: 20.0
+        source: override
+      protrusion_area_um2:
+        value: 4.0
+        source: override
+      topology:
+        value: classical_engulfment
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+- name: viva_genesis.composites.protrusion_enclosure.protrusion_enclosure__1796525984__cf9773
+  status: completed
+  timestamp: 1796525987.856033
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s3-protrusions-to-enclosure/runs.viva_genesis.composites.protrusion_enclosure.protrusion_enclosure__1796525984__cf9773.zarr
+  env_id: 7dbd468b6daecd72
+  variant: cpm-weak-adhesion
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 2
+  params: '{"topology": "classical_engulfment", "protrusion_area_um2": 4.0, "adhesion_energy_kT": 600.0, "bending_modulus_kT": 20.0}'
+  computed_outcomes:
+    enclosure-geometrically-feasible:
+      result: PASS
+      measured_value: 0.609756
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 0.6098 > 0.5
+      axis:
+        id: enclosure-geometrically-feasible
+        label: At least one topology reaches stable enclosure for a majority of the partner-size ensemble (enclosure probability > 0.5). The threshold discriminates the wrapping topologies from the no-enclosure and weak-adhesion controls.
+        verdict: within_tol
+        value: 0.609756
+        meter: 0.609756
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.10975599999999996
+        severity: hard
+        units:
+        knob:
+        citation: rodrigues-oliveira-nature-2023; radler-nature-2026
+      reconcile: no_authored
+    membrane-area-conserved:
+      result: PASS
+      measured_value: 0.0
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 0 < 0.0001
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:59:51.326909+00:00'
+      inputs_hash: 6548c56428426e76
+      store: resolved
+  provenance:
+    params:
+      adhesion_energy_kT:
+        value: 600.0
+        source: override
+      bending_modulus_kT:
+        value: 20.0
+        source: override
+      protrusion_area_um2:
+        value: 4.0
+        source: override
+      topology:
+        value: classical_engulfment
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
 simulation_set:
 - name: baseline-baseline
   kind: single

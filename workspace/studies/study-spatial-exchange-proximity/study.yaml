@@ -5,9 +5,7 @@ simulator:
   ref: 0.1.5
   registry: git
 title: Does contact mechanistically confer an exchange advantage?
-question: M1 assumes contact scales exchange access. Under explicit diffusion, is
-  realised metabolite exchange strongly proximity-dependent, or well-mixed (premise
-  invalid)?
+question: M1 assumes contact scales exchange access. Under explicit diffusion, is realised metabolite exchange strongly proximity-dependent, or well-mixed (premise invalid)?
 parent_studies:
 - study: study-selection-for-proximity
   relation: builds-on
@@ -30,8 +28,7 @@ variants:
 behavior_tests:
 - name: study-spatial-exchange-proximity-discriminates
   classification: primary
-  description: Realised exchange at contact is substantial (and >> distal), confirming
-    contact confers exchange access mechanistically.
+  description: Realised exchange at contact is substantial (and >> distal), confirming contact confers exchange access mechanistically.
   measure: realised_exchange_level
   pass_if:
     op: '>='
@@ -65,6 +62,13 @@ runs:
         source: override
     params_captured_at: '2026-11-01'
     params_source: dashboard-runner
+  computed_outcomes:
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:56.342702+00:00'
+      inputs_hash: 8906cdec492d70d2
+      store: unresolved
 - name: viva_genesis.composites.proto_endosymbiosis_spatial.proto_endosymbiosis_spatial__1793507245__06dd85
   status: completed
   timestamp: 1793507246.67276
@@ -86,6 +90,91 @@ runs:
         source: override
     params_captured_at: '2026-11-01'
     params_source: dashboard-runner
+  computed_outcomes:
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:56.343188+00:00'
+      inputs_hash: 215588d16643d9d6
+      store: unresolved
+- name: viva_genesis.composites.proto_endosymbiosis_spatial.proto_endosymbiosis_spatial__1796526054__524391
+  status: completed
+  timestamp: 1796526056.067492
+  emitter:
+    kind: unknown
+  env_id: 7dbd468b6daecd72
+  params: '{"consumer_distance": 1, "diffusion": 0.4, "decay": 0.08}'
+  computed_outcomes:
+    study-spatial-exchange-proximity-discriminates:
+      result: FAIL
+      measured_value: 0.034494
+      evaluated_by: code
+      operator: realised_exchange_level
+      detail: 0.03449 >= 0.5
+      reconcile: divergent
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:56.349942+00:00'
+      inputs_hash: 9b78407e637e69e2
+      store: resolved
+  provenance:
+    params:
+      consumer_distance:
+        value: 1
+        source: override
+      decay:
+        value: 0.08
+        source: override
+      diffusion:
+        value: 0.4
+        source: override
+      n_steps:
+        value: 400
+        source: resolved
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+  outcomes:
+    study-spatial-exchange-proximity-discriminates:
+      result: PASS
+      measured_value: 1.70079
+      detail: 1.701 >= 0.5
+      operator: realised_exchange_level
+      evaluated_by: code
+      auto_evaluated: true
+- name: viva_genesis.composites.proto_endosymbiosis_spatial.proto_endosymbiosis_spatial__1796526056__e3a9c5
+  status: completed
+  timestamp: 1796526058.199156
+  emitter:
+    kind: unknown
+  env_id: 7dbd468b6daecd72
+  variant: distal
+  params: '{"consumer_distance": 10, "diffusion": 0.4, "decay": 0.08}'
+  computed_outcomes:
+    study-spatial-exchange-proximity-discriminates:
+      result: FAIL
+      measured_value: 0.034494
+      evaluated_by: code
+      operator: realised_exchange_level
+      detail: 0.03449 >= 0.5
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:58.491761+00:00'
+      inputs_hash: e111eba7d4622bcd
+      store: resolved
+  provenance:
+    params:
+      consumer_distance:
+        value: 10
+        source: override
+      decay:
+        value: 0.08
+        source: override
+      diffusion:
+        value: 0.4
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
 simulation_set:
 - name: baseline-baseline
   kind: single
@@ -96,6 +185,8 @@ simulation_set:
     consumer_distance: 1
     diffusion: 0.4
     decay: 0.08
+  pass_fail_tests: &id001
+  - study-spatial-exchange-proximity-discriminates
 - name: distal
   kind: single
   base_model: viva_genesis.composites.proto_endosymbiosis_spatial.proto_endosymbiosis_spatial
@@ -104,37 +195,31 @@ simulation_set:
     diffusion: 0.4
     decay: 0.08
   status: ran
+  pass_fail_tests: *id001
 pipeline_gate:
   gate_evaluator:
-    result: blocked
+    result: failed
     blocked_by:
     - study-spatial-exchange-proximity-discriminates
     evaluated_by: code
     diverges_from_authored: false
 findings:
 - id: s-spatial-contact-confers-exchange
-  statement: 'Realised metabolite exchange is strongly proximity-dependent in the
-    screened diffusion regime: a contact partner receives 49x the exchange of a distal
-    one (1.70 vs 0.034 at screening length lambda~2.2), rising to ~1900x under strong
-    screening. The advantage collapses to ~3x only when the metabolite is effectively
-    well-mixed (lambda>>distance). So M1''s lumped premise — contact scales exchange
-    access — is MECHANISTICALLY justified wherever the metabolite decays on the inter-partner
-    length scale, not an imposed assumption.'
+  statement: 'Realised metabolite exchange is strongly proximity-dependent in the screened diffusion regime: a contact partner receives 49x the exchange of a distal one (1.70 vs 0.034 at screening length lambda~2.2), rising to ~1900x under strong screening. The advantage collapses to ~3x only when the metabolite is effectively well-mixed (lambda>>distance). So M1''s lumped premise — contact scales exchange access — is MECHANISTICALLY justified wherever the metabolite decays on the inter-partner length scale, not an imposed assumption.'
   status: confirms
   evidence:
     observed: 1.701
     from_test: study-spatial-exchange-proximity-discriminates
-    from_run: proto_endosymbiosis_spatial contact (d=1) vs distal (d=10) baseline,
-      seed 1
-  inferential_scope: Reduced 1-D screened reaction-diffusion field at steady state
-    (producer source, decay, consumer uptake), reflecting boundaries. Establishes
-    the proximity-benefit relationship and its screening regime; not a 3-D geometry,
-    advection, or multi-metabolite stoichiometry.
+    from_run: proto_endosymbiosis_spatial contact (d=1) vs distal (d=10) baseline, seed 1
+  inferential_scope: Reduced 1-D screened reaction-diffusion field at steady state (producer source, decay, consumer uptake), reflecting boundaries. Establishes the proximity-benefit relationship and its screening regime; not a 3-D geometry, advection, or multi-metabolite stoichiometry.
+  expected: {}
+  provenance:
+    run_ids:
+    - viva_genesis.composites.proto_endosymbiosis_spatial.proto_endosymbiosis_spatial__1796526054__524391
+    model_version: mv:c5aa64e3bf338f90
 verdict: supported
-confidence: provisional
-verdict_rationale: 'Spatial-exchange campaign: realised_exchange_level 1.70 at contact
-  vs 0.034 distal (49x). Confirms M1''s contact-scales-access premise in the screened
-  regime; flags well-mixed regime as the boundary where it fails.'
+confidence: Investigating
+verdict_rationale: 'Spatial-exchange campaign: realised_exchange_level 1.70 at contact vs 0.034 distal (49x). Confirms M1''s contact-scales-access premise in the screened regime; flags well-mixed regime as the boundary where it fails.'
 evidence_tier: mechanistic_prediction
 visualizations:
 - name: spatial-field
@@ -145,6 +230,5 @@ visualizations:
 - name: spatial-distance
   address: local:SpatialDistanceViz
   config:
-    title: Contact confers the exchange advantage — realised exchange collapses with
-      distance
+    title: Contact confers the exchange advantage — realised exchange collapses with distance
   rendered: workspace/studies/study-spatial-exchange-proximity/viz/spatial-distance.html

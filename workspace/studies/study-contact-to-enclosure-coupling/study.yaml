@@ -7,9 +7,8 @@ simulator:
   ref: 0.1.5
   registry: git
 question: Do the same conditions that select proximity also permit enclosure?
-claim: null
-hypothesis: The selected-contact regime and the feasible-enclosure regime overlap
-  (continuous bridge exists).
+claim:
+hypothesis: The selected-contact regime and the feasible-enclosure regime overlap (continuous bridge exists).
 concept: endosymbiosis transition bridge
 topic: eukaryogenesis
 status: planned
@@ -53,15 +52,13 @@ variants:
     base_adhesion: 0.8
     bending_modulus: 0.2
     perturbation: 0.1
-  note: 'Contact not selected (benefit<cost): the coupling has no high-contact substrate
-    to seal.'
+  note: 'Contact not selected (benefit<cost): the coupling has no high-contact substrate to seal.'
 observables:
 - joint_feasibility_region
 behavior_tests:
 - name: study-contact-to-enclosure-coupling-discriminates
   classification: primary
-  description: A self-reinforcing contact+enclosure regime exists (joint feasibility
-    is substantial), not imposed.
+  description: A self-reinforcing contact+enclosure regime exists (joint feasibility is substantial), not imposed.
   measure: joint_feasibility_region
   pass_if:
     op: '>='
@@ -74,24 +71,18 @@ visualizations:
   rendered: workspace/studies/study-contact-to-enclosure-coupling/viz/coupling-overlap.html
 findings:
 - id: s-coupling-joint-regime-exists
-  statement: 'A self-reinforcing contact+enclosure regime EXISTS: joint_feasibility_region=0.91
-    when exchange selects contact AND contact''s adhesion overcomes the bending barrier
-    AND the seal persists. It collapses to 0.07 when contact is not selected (benefit<cost),
-    and (directly measured) toward zero when enclosure destabilises (0.14) or the
-    bending barrier blocks sealing (0.21). So selection-for-contact and stable enclosure
-    CO-SUCCEED only when all three conditions align — the coupled eukaryogenesis transition
-    is feasible along the syntrophy->enclosure path, but narrowly.'
+  statement: 'A self-reinforcing contact+enclosure regime EXISTS: joint_feasibility_region=0.91 when exchange selects contact AND contact''s adhesion overcomes the bending barrier AND the seal persists. It collapses to 0.07 when contact is not selected (benefit<cost), and (directly measured) toward zero when enclosure destabilises (0.14) or the bending barrier blocks sealing (0.21). So selection-for-contact and stable enclosure CO-SUCCEED only when all three conditions align — the coupled eukaryogenesis transition is feasible along the syntrophy->enclosure path, but narrowly.'
   status: confirms
   evidence:
     observed: 0.906
     from_test: study-contact-to-enclosure-coupling-discriminates
-    from_run: proto_endosymbiosis_coupled baseline (aligned) vs decoupled-control
-      variant, seed 1
-  inferential_scope: Reduced four-compartment coupled model (lc<->hc_un<->hc_se, hc_st
-    stalled trap) with contact providing enclosure's adhesion and enclosure locking
-    in the exchange benefit. Establishes that a jointly-feasible regime EXISTS and
-    is contingent on all three sub-mechanisms; does not resolve the spatial membrane
-    PDE or full energy accounting (M4).
+    from_run: proto_endosymbiosis_coupled baseline (aligned) vs decoupled-control variant, seed 1
+  inferential_scope: Reduced four-compartment coupled model (lc<->hc_un<->hc_se, hc_st stalled trap) with contact providing enclosure's adhesion and enclosure locking in the exchange benefit. Establishes that a jointly-feasible regime EXISTS and is contingent on all three sub-mechanisms; does not resolve the spatial membrane PDE or full energy accounting (M4).
+  expected: {}
+  provenance:
+    run_ids:
+    - viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled__1796526045__f7dba2
+    model_version: mv:d5a69e7d60ff9a58
 runs:
 - name: viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled__1793505450__a3acc2
   status: completed
@@ -99,8 +90,7 @@ runs:
   emitter:
     kind: unknown
   env_id: 4cf318f473d3c8ec
-  params: '{"benefit_coeff": 1.2, "cost_coeff": 0.3, "base_adhesion": 0.8, "bending_modulus":
-    0.2, "perturbation": 0.1, "seed": 1}'
+  params: '{"benefit_coeff": 1.2, "cost_coeff": 0.3, "base_adhesion": 0.8, "bending_modulus": 0.2, "perturbation": 0.1, "seed": 1}'
   provenance:
     params:
       base_adhesion:
@@ -126,6 +116,13 @@ runs:
         source: override
     params_captured_at: '2026-10-31'
     params_source: dashboard-runner
+  computed_outcomes:
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:47.665793+00:00'
+      inputs_hash: 784aca4b7a8064fb
+      store: unresolved
 - name: viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled__1793505453__5903e3
   status: completed
   timestamp: 1793505454.621556
@@ -133,8 +130,7 @@ runs:
     kind: unknown
   env_id: 4cf318f473d3c8ec
   variant: decoupled-control
-  params: '{"benefit_coeff": 0.3, "cost_coeff": 0.5, "base_adhesion": 0.8, "bending_modulus":
-    0.2, "perturbation": 0.1}'
+  params: '{"benefit_coeff": 0.3, "cost_coeff": 0.5, "base_adhesion": 0.8, "bending_modulus": 0.2, "perturbation": 0.1}'
   provenance:
     params:
       base_adhesion:
@@ -154,6 +150,103 @@ runs:
         source: override
     params_captured_at: '2026-10-31'
     params_source: dashboard-runner
+  computed_outcomes:
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:47.666313+00:00'
+      inputs_hash: 0b40fdd6708aa7ed
+      store: unresolved
+- name: viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled__1796526045__f7dba2
+  status: completed
+  timestamp: 1796526047.263482
+  emitter:
+    kind: unknown
+  env_id: 7dbd468b6daecd72
+  params: '{"benefit_coeff": 1.2, "cost_coeff": 0.3, "base_adhesion": 0.8, "bending_modulus": 0.2, "perturbation": 0.1}'
+  computed_outcomes:
+    study-contact-to-enclosure-coupling-discriminates:
+      result: FAIL
+      measured_value: 0.0799143
+      evaluated_by: code
+      operator: joint_feasibility_region
+      detail: 0.07991 >= 0.5
+      reconcile: divergent
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:47.678622+00:00'
+      inputs_hash: ec3fec1af65d8e9e
+      store: resolved
+  provenance:
+    params:
+      base_adhesion:
+        value: 0.8
+        source: override
+      bending_modulus:
+        value: 0.2
+        source: override
+      benefit_coeff:
+        value: 1.2
+        source: override
+      cost_coeff:
+        value: 0.3
+        source: override
+      n_steps:
+        value: 200
+        source: resolved
+      perturbation:
+        value: 0.1
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+  outcomes:
+    study-contact-to-enclosure-coupling-discriminates:
+      result: PASS
+      measured_value: 0.905954
+      detail: 0.906 >= 0.5
+      operator: joint_feasibility_region
+      evaluated_by: code
+      auto_evaluated: true
+- name: viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled__1796526048__a59fd5
+  status: completed
+  timestamp: 1796526049.5391371
+  emitter:
+    kind: unknown
+  env_id: 7dbd468b6daecd72
+  variant: decoupled-control
+  params: '{"benefit_coeff": 0.3, "cost_coeff": 0.5, "base_adhesion": 0.8, "bending_modulus": 0.2, "perturbation": 0.1}'
+  computed_outcomes:
+    study-contact-to-enclosure-coupling-discriminates:
+      result: FAIL
+      measured_value: 0.0799143
+      evaluated_by: code
+      operator: joint_feasibility_region
+      detail: 0.07991 >= 0.5
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:49.982956+00:00'
+      inputs_hash: 43cddf9f518f0929
+      store: resolved
+  provenance:
+    params:
+      base_adhesion:
+        value: 0.8
+        source: override
+      bending_modulus:
+        value: 0.2
+        source: override
+      benefit_coeff:
+        value: 0.3
+        source: override
+      cost_coeff:
+        value: 0.5
+        source: override
+      perturbation:
+        value: 0.1
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
 tags:
 - bridge
 - discriminating
@@ -170,6 +263,8 @@ simulation_set:
     base_adhesion: 0.8
     bending_modulus: 0.2
     perturbation: 0.1
+  pass_fail_tests: &id001
+  - study-contact-to-enclosure-coupling-discriminates
 - name: decoupled-control
   kind: single
   base_model: viva_genesis.composites.proto_endosymbiosis_coupled.proto_endosymbiosis_coupled
@@ -180,16 +275,15 @@ simulation_set:
     bending_modulus: 0.2
     perturbation: 0.1
   status: ran
+  pass_fail_tests: *id001
 pipeline_gate:
   gate_evaluator:
-    result: blocked
+    result: failed
     blocked_by:
     - study-contact-to-enclosure-coupling-discriminates
     evaluated_by: code
     diverges_from_authored: false
 verdict: supported
-confidence: provisional
-verdict_rationale: 'Discriminating campaign on proto_endosymbiosis_coupled: joint_feasibility_region>=0.5
-  in the aligned regime, <<0.5 in the decoupled control. The coupled transition is
-  feasible but narrow — requires selection, sealing, and persistence to align.'
+confidence: Investigating
+verdict_rationale: 'Discriminating campaign on proto_endosymbiosis_coupled: joint_feasibility_region>=0.5 in the aligned regime, <<0.5 in the decoupled control. The coupled transition is feasible but narrow — requires selection, sealing, and persistence to align.'
 evidence_tier: mechanistic_prediction

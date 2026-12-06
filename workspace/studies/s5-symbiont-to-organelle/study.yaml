@@ -132,33 +132,12 @@ runs:
   env_id: f5cfabae9de14681
   params: '{"module": "template", "per_site_fidelity": 0.99}'
   computed_outcomes:
-    heritable-integration-stable:
-      result: PASS
-      measured_value: 0.990054
-      evaluated_by: code
-      operator: derived_scalar/>
-      detail: 0.9901 > 0.95
-      axis:
-        id: heritable-integration-stable
-        label: Vertical-transmission fidelity (heritability of the chemical phenotype across the lineage tree) stays high across many generations — only then does the lineage persist with function. The threshold discriminates high-fidelity inheritance from the Eigen-collapse and non-heritable controls.
-        verdict: within_tol
-        value: 0.990054
-        meter: 0.521081052631579
-        detail:
-        expected:
-          kind: value
-          value: 0.95
-          low:
-          high:
-          op: '>'
-          tol: 0.05
-          statement:
-          units:
-        margin: 0.040054000000000034
-        severity: hard
-        units:
-        knob:
-        citation: vosseberg-nature-2024
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:06.156280+00:00'
+      inputs_hash: 72614ee0af16be5f
+      store: unresolved
   provenance:
     params:
       module:
@@ -201,6 +180,205 @@ runs:
         knob:
         citation: vosseberg-nature-2024
       auto_evaluated: true
+- name: viva_genesis.composites.heredity_lineage.heredity_lineage_comparison__1796525999__4ed3c0
+  status: completed
+  timestamp: 1796526002.902789
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s5-symbiont-to-organelle/runs.viva_genesis.composites.heredity_lineage.heredity_lineage_comparison__1796525999__4ed3c0.zarr
+  env_id: 7dbd468b6daecd72
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 1
+  params: '{"module": "template", "per_site_fidelity": 0.99}'
+  computed_outcomes:
+    heritable-integration-stable:
+      result: PASS
+      measured_value: 0.990056
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 0.9901 > 0.95
+      axis:
+        id: heritable-integration-stable
+        label: Vertical-transmission fidelity (heritability of the chemical phenotype across the lineage tree) stays high across many generations — only then does the lineage persist with function. The threshold discriminates high-fidelity inheritance from the Eigen-collapse and non-heritable controls.
+        verdict: within_tol
+        value: 0.990056
+        meter: 0.5210821052631579
+        detail:
+        expected:
+          kind: value
+          value: 0.95
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.04005600000000009
+        severity: hard
+        units:
+        knob:
+        citation: vosseberg-nature-2024
+      reconcile: agree
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:06.269580+00:00'
+      inputs_hash: 1a79b77e09cae8c0
+      store: resolved
+  provenance:
+    params:
+      module:
+        value: template
+        source: override
+      n_steps:
+        value: 250
+        source: resolved
+      per_site_fidelity:
+        value: 0.99
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+  outcomes:
+    heritable-integration-stable:
+      result: PASS
+      measured_value: 0.990056
+      detail: 0.9901 > 0.95
+      operator: derived_scalar/>
+      evaluated_by: code
+      axis:
+        id: heritable-integration-stable
+        label: Vertical-transmission fidelity (heritability of the chemical phenotype across the lineage tree) stays high across many generations — only then does the lineage persist with function. The threshold discriminates high-fidelity inheritance from the Eigen-collapse and non-heritable controls.
+        verdict: within_tol
+        value: 0.990056
+        meter: 0.5210821052631579
+        detail:
+        expected:
+          kind: value
+          value: 0.95
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.04005600000000009
+        severity: hard
+        units:
+        knob:
+        citation: vosseberg-nature-2024
+      auto_evaluated: true
+- name: viva_genesis.composites.heredity_lineage.heredity_lineage_comparison__1796526006__188ae9
+  status: completed
+  timestamp: 1796526010.012785
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s5-symbiont-to-organelle/runs.viva_genesis.composites.heredity_lineage.heredity_lineage_comparison__1796526006__188ae9.zarr
+  env_id: 7dbd468b6daecd72
+  variant: low-fidelity-control
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 1
+  params: '{"module": "template", "per_site_fidelity": 0.99}'
+  computed_outcomes:
+    heritable-integration-stable:
+      result: PASS
+      measured_value: 0.990056
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 0.9901 > 0.95
+      axis:
+        id: heritable-integration-stable
+        label: Vertical-transmission fidelity (heritability of the chemical phenotype across the lineage tree) stays high across many generations — only then does the lineage persist with function. The threshold discriminates high-fidelity inheritance from the Eigen-collapse and non-heritable controls.
+        verdict: within_tol
+        value: 0.990056
+        meter: 0.5210821052631579
+        detail:
+        expected:
+          kind: value
+          value: 0.95
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.04005600000000009
+        severity: hard
+        units:
+        knob:
+        citation: vosseberg-nature-2024
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:13.970758+00:00'
+      inputs_hash: 1cda6d4df9e96a77
+      store: resolved
+  provenance:
+    params:
+      module:
+        value: template
+        source: override
+      per_site_fidelity:
+        value: 0.99
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+- name: viva_genesis.composites.heredity_lineage.heredity_lineage_comparison__1796526014__6b7994
+  status: completed
+  timestamp: 1796526017.634184
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s5-symbiont-to-organelle/runs.viva_genesis.composites.heredity_lineage.heredity_lineage_comparison__1796526014__6b7994.zarr
+  env_id: 7dbd468b6daecd72
+  variant: non-heritable-control
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 1
+  params: '{"module": "template", "per_site_fidelity": 0.99}'
+  computed_outcomes:
+    heritable-integration-stable:
+      result: PASS
+      measured_value: 0.990056
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 0.9901 > 0.95
+      axis:
+        id: heritable-integration-stable
+        label: Vertical-transmission fidelity (heritability of the chemical phenotype across the lineage tree) stays high across many generations — only then does the lineage persist with function. The threshold discriminates high-fidelity inheritance from the Eigen-collapse and non-heritable controls.
+        verdict: within_tol
+        value: 0.990056
+        meter: 0.5210821052631579
+        detail:
+        expected:
+          kind: value
+          value: 0.95
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.04005600000000009
+        severity: hard
+        units:
+        knob:
+        citation: vosseberg-nature-2024
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:21.960172+00:00'
+      inputs_hash: 48fa1815c8dcf686
+      store: resolved
+  provenance:
+    params:
+      module:
+        value: template
+        source: override
+      per_site_fidelity:
+        value: 0.99
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
 simulation_set:
 - name: baseline-baseline
   kind: single

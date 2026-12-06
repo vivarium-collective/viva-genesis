@@ -74,18 +74,12 @@ runs:
   env_id: 1f4f884e800a972a
   params: '{}'
   computed_outcomes:
-    mw-s5-division-sync-and-conflict-suppression-discriminates-transmission-fidelity-under-conflict:
-      result: PASS
-      measured_value: 0.603316
-      evaluated_by: code
-      operator: endosymbiont_retention_fraction
-      detail: 0.6033 >= 0.5
-      reconcile: divergent
+    _status: store_unresolved
     _grader:
       version: 3-freshness
       graded_at: '2026-11-28T20:38:10.036594+00:00'
       inputs_hash: 7f8d4de08f02b6d8
-      store: resolved
+      store: unresolved
   provenance:
     params: {}
     params_captured_at: '2026-11-28'
@@ -119,18 +113,12 @@ runs:
   env_id: 0b0656288e91f807
   params: '{}'
   computed_outcomes:
-    mw-s5-division-sync-and-conflict-suppression-discriminates-transmission-fidelity-under-conflict:
-      result: PASS
-      measured_value: 0.603316
-      evaluated_by: code
-      operator: endosymbiont_retention_fraction
-      detail: 0.6033 >= 0.5
-      reconcile: no_authored
+    _status: store_unresolved
     _grader:
       version: 3-freshness
       graded_at: '2026-11-28T20:38:10.046967+00:00'
       inputs_hash: 0e969ebd0c94f6ac
-      store: resolved
+      store: unresolved
 - name: viva_genesis.composites.proto_endosymbiosis_transmission.proto_endosymbiosis_transmission__1795897913__1f70da
   status: completed
   timestamp: 1795897914.7315671
@@ -139,18 +127,12 @@ runs:
   env_id: 1f4f884e800a972a
   params: '{}'
   computed_outcomes:
-    mw-s5-division-sync-and-conflict-suppression-discriminates-transmission-fidelity-under-conflict:
-      result: PASS
-      measured_value: 0.603316
-      evaluated_by: code
-      operator: endosymbiont_retention_fraction
-      detail: 0.6033 >= 0.5
-      reconcile: divergent
+    _status: store_unresolved
     _grader:
       version: 3-freshness
       graded_at: '2026-11-28T20:38:10.057372+00:00'
       inputs_hash: fa88bd11a3adad2e
-      store: resolved
+      store: unresolved
   provenance:
     params: {}
     params_captured_at: '2026-11-28'
@@ -184,18 +166,12 @@ runs:
   env_id: 1f4f884e800a972a
   params: '{}'
   computed_outcomes:
-    mw-s5-division-sync-and-conflict-suppression-discriminates-transmission-fidelity-under-conflict:
-      result: PASS
-      measured_value: 0.603316
-      evaluated_by: code
-      operator: endosymbiont_retention_fraction
-      detail: 0.6033 >= 0.5
-      reconcile: divergent
+    _status: store_unresolved
     _grader:
       version: 3-freshness
       graded_at: '2026-11-28T20:38:10.068130+00:00'
       inputs_hash: a7eac547469fb202
-      store: resolved
+      store: unresolved
   provenance:
     params: {}
     params_captured_at: '2026-11-28'
@@ -229,18 +205,12 @@ runs:
   env_id: 1f4f884e800a972a
   params: '{}'
   computed_outcomes:
-    mw-s5-division-sync-and-conflict-suppression-discriminates-transmission-fidelity-under-conflict:
-      result: PASS
-      measured_value: 0.603316
-      evaluated_by: code
-      operator: endosymbiont_retention_fraction
-      detail: 0.6033 >= 0.5
-      reconcile: agree
+    _status: store_unresolved
     _grader:
       version: 3-freshness
       graded_at: '2026-11-28T20:38:10.078608+00:00'
       inputs_hash: 93a429c4e40f2e6a
-      store: resolved
+      store: unresolved
   provenance:
     params: {}
     params_captured_at: '2026-11-28'
@@ -261,18 +231,12 @@ runs:
   env_id: 1f4f884e800a972a
   params: '{}'
   computed_outcomes:
-    mw-s5-division-sync-and-conflict-suppression-discriminates-transmission-fidelity-under-conflict:
-      result: PASS
-      measured_value: 0.603316
-      evaluated_by: code
-      operator: endosymbiont_retention_fraction
-      detail: 0.6033 >= 0.5
-      reconcile: agree
+    _status: store_unresolved
     _grader:
       version: 3-freshness
       graded_at: '2026-11-28T20:42:16.351438+00:00'
       inputs_hash: 85f77b7f1cfdac1d
-      store: resolved
+      store: unresolved
   provenance:
     params: {}
     params_captured_at: '2026-11-28'
@@ -282,6 +246,41 @@ runs:
       result: PASS
       measured_value: 0.603316
       detail: 0.6033 >= 0.5
+      operator: endosymbiont_retention_fraction
+      evaluated_by: code
+      auto_evaluated: true
+- name: viva_genesis.composites.proto_endosymbiosis_transmission.proto_endosymbiosis_transmission__1796526067__28bd08
+  status: completed
+  timestamp: 1796526068.8065338
+  emitter:
+    kind: unknown
+  env_id: 7dbd468b6daecd72
+  params: '{}'
+  computed_outcomes:
+    mw-s5-division-sync-and-conflict-suppression-discriminates-transmission-fidelity-under-conflict:
+      result: PASS
+      measured_value: 0.609398
+      evaluated_by: code
+      operator: endosymbiont_retention_fraction
+      detail: 0.6094 >= 0.5
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:01:08.974537+00:00'
+      inputs_hash: 38aa9be17bfbed22
+      store: resolved
+  provenance:
+    params:
+      n_steps:
+        value: 250
+        source: resolved
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+  outcomes:
+    mw-s5-division-sync-and-conflict-suppression-discriminates-transmission-fidelity-under-conflict:
+      result: PASS
+      measured_value: 0.609398
+      detail: 0.6094 >= 0.5
       operator: endosymbiont_retention_fraction
       evaluated_by: code
       auto_evaluated: true

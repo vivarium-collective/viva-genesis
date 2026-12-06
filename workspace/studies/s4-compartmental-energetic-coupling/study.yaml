@@ -132,33 +132,12 @@ runs:
   env_id: f5cfabae9de14681
   params: '{"catalyst_efficiency": 1.0, "v_start": 0.4, "decline_rate": 0.01, "gradient_floor": 0.02}'
   computed_outcomes:
-    internalization-net-energy-positive:
-      result: PASS
-      measured_value: 0.999999
-      evaluated_by: code
-      operator: derived_scalar/>
-      detail: 1 > 0.5
-      axis:
-        id: internalization-net-energy-positive
-        label: With an efficient pump the population internalizes gradient generation and SURVIVES the declining external gradient (net-positive). The survival threshold discriminates the favorable regime from the weak-pump control, which collapses.
-        verdict: within_tol
-        value: 0.999999
-        meter: 0.999999
-        detail:
-        expected:
-          kind: value
-          value: 0.5
-          low:
-          high:
-          op: '>'
-          tol: 0.05
-          statement:
-          units:
-        margin: 0.49999899999999997
-        severity: hard
-        units:
-        knob:
-        citation: santana-molina-nee-2025
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:59:55.016455+00:00'
+      inputs_hash: 064ddc4535e331bf
+      store: unresolved
   provenance:
     params:
       catalyst_efficiency:
@@ -207,6 +186,161 @@ runs:
         knob:
         citation: santana-molina-nee-2025
       auto_evaluated: true
+- name: viva_genesis.composites.bioenergetic_internalization.bioenergetic_internalization__1796525991__5ceb01
+  status: completed
+  timestamp: 1796525994.1886258
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s4-compartmental-energetic-coupling/runs.viva_genesis.composites.bioenergetic_internalization.bioenergetic_internalization__1796525991__5ceb01.zarr
+  env_id: 7dbd468b6daecd72
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 1
+  params: '{"catalyst_efficiency": 1.0, "v_start": 0.4, "decline_rate": 0.01, "gradient_floor": 0.02}'
+  computed_outcomes:
+    internalization-net-energy-positive:
+      result: PASS
+      measured_value: 0.999999
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 1 > 0.5
+      axis:
+        id: internalization-net-energy-positive
+        label: With an efficient pump the population internalizes gradient generation and SURVIVES the declining external gradient (net-positive). The survival threshold discriminates the favorable regime from the weak-pump control, which collapses.
+        verdict: within_tol
+        value: 0.999999
+        meter: 0.999999
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.49999899999999997
+        severity: hard
+        units:
+        knob:
+        citation: santana-molina-nee-2025
+      reconcile: agree
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:59:55.132217+00:00'
+      inputs_hash: 54b42d86ca778c84
+      store: resolved
+  provenance:
+    params:
+      catalyst_efficiency:
+        value: 1.0
+        source: override
+      decline_rate:
+        value: 0.01
+        source: override
+      gradient_floor:
+        value: 0.02
+        source: override
+      n_steps:
+        value: 250
+        source: resolved
+      v_start:
+        value: 0.4
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+  outcomes:
+    internalization-net-energy-positive:
+      result: PASS
+      measured_value: 0.999999
+      detail: 1 > 0.5
+      operator: derived_scalar/>
+      evaluated_by: code
+      axis:
+        id: internalization-net-energy-positive
+        label: With an efficient pump the population internalizes gradient generation and SURVIVES the declining external gradient (net-positive). The survival threshold discriminates the favorable regime from the weak-pump control, which collapses.
+        verdict: within_tol
+        value: 0.999999
+        meter: 0.999999
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.49999899999999997
+        severity: hard
+        units:
+        knob:
+        citation: santana-molina-nee-2025
+      auto_evaluated: true
+- name: viva_genesis.composites.bioenergetic_internalization.bioenergetic_internalization__1796525995__3a5f56
+  status: completed
+  timestamp: 1796525998.0900018
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s4-compartmental-energetic-coupling/runs.viva_genesis.composites.bioenergetic_internalization.bioenergetic_internalization__1796525995__3a5f56.zarr
+  env_id: 7dbd468b6daecd72
+  variant: weak-pump-control
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 1
+  params: '{"catalyst_efficiency": 1.0, "v_start": 0.4, "decline_rate": 0.01, "gradient_floor": 0.02}'
+  computed_outcomes:
+    internalization-net-energy-positive:
+      result: PASS
+      measured_value: 0.999999
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 1 > 0.5
+      axis:
+        id: internalization-net-energy-positive
+        label: With an efficient pump the population internalizes gradient generation and SURVIVES the declining external gradient (net-positive). The survival threshold discriminates the favorable regime from the weak-pump control, which collapses.
+        verdict: within_tol
+        value: 0.999999
+        meter: 0.999999
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.49999899999999997
+        severity: hard
+        units:
+        knob:
+        citation: santana-molina-nee-2025
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:59:59.337879+00:00'
+      inputs_hash: 72a1c9319a479b05
+      store: resolved
+  provenance:
+    params:
+      catalyst_efficiency:
+        value: 1.0
+        source: override
+      decline_rate:
+        value: 0.01
+        source: override
+      gradient_floor:
+        value: 0.02
+        source: override
+      v_start:
+        value: 0.4
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
 simulation_set:
 - name: baseline-baseline
   kind: single

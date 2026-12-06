@@ -138,12 +138,12 @@ runs:
   env_id: f5cfabae9de14681
   params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01, "placement": "mixed", "k_diffusion": 0.001}'
   computed_outcomes:
-    proximity-selected-under-finite-diffusion:
-      result: PASS
-      measured_value: 3.3397e-22
-      evaluated_by: code
-      operator: derived_scalar/>
-      detail: 3.34e-22 > 1e-22
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:58:56.699021+00:00'
+      inputs_hash: 8abce7165251c207
+      store: unresolved
   provenance:
     params:
       coupling:
@@ -191,10 +191,12 @@ runs:
   env_id: f5cfabae9de14681
   params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01, "placement": "mixed", "k_diffusion": 0.001}'
   computed_outcomes:
-    proximity-selected-under-finite-diffusion:
-      evaluated_by: agent
-      reason: observable 'settled_cross_lineage_flux' not resolvable
-      reconcile: no_authored
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:58:56.699509+00:00'
+      inputs_hash: 7161b734ed4adb90
+      store: unresolved
 - name: viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793460790__bb9f92
   status: completed
   timestamp: 1793460801.888395
@@ -203,10 +205,12 @@ runs:
   env_id: d9cc8078429aa75c
   params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01, "placement": "segregated", "k_diffusion": 0.001}'
   computed_outcomes:
-    proximity-selected-under-finite-diffusion:
-      evaluated_by: agent
-      reason: observable 'settled_cross_lineage_flux' not resolvable
-      reconcile: no_authored
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:58:56.700134+00:00'
+      inputs_hash: d694418b1ed4384e
+      store: unresolved
 - name: viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793460749__deaac5
   status: completed
   timestamp: 1793460763.557714
@@ -216,10 +220,12 @@ runs:
   variant: distant-control
   params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01, "placement": "mixed", "k_diffusion": 0.001}'
   computed_outcomes:
-    proximity-selected-under-finite-diffusion:
-      evaluated_by: agent
-      reason: observable 'settled_cross_lineage_flux' not resolvable
-      reconcile: no_authored
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:58:56.700633+00:00'
+      inputs_hash: fbaffc67a6cd0cfe
+      store: unresolved
 - name: viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793460657__46a017
   status: completed
   timestamp: 1793460668.5666602
@@ -228,10 +234,12 @@ runs:
   env_id: d9cc8078429aa75c
   params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01, "placement": "mixed", "k_diffusion": 0.001}'
   computed_outcomes:
-    proximity-selected-under-finite-diffusion:
-      evaluated_by: agent
-      reason: observable 'settled_cross_lineage_flux' not resolvable
-      reconcile: no_authored
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:58:56.701092+00:00'
+      inputs_hash: 003642efc0ecfdc7
+      store: unresolved
 - name: viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1793459879__93aa5f
   status: completed
   timestamp: 1793459890.706918
@@ -240,10 +248,181 @@ runs:
   env_id: 7ab11a154e044a33
   params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01, "placement": "mixed", "k_diffusion": 0.001}'
   computed_outcomes:
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:58:56.701490+00:00'
+      inputs_hash: d2f25e4881c6ac21
+      store: unresolved
+- name: viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1796525925__13071f
+  status: completed
+  timestamp: 1796525936.102865
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s2-ecology-to-proximity/runs.viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1796525925__13071f.zarr
+  env_id: 7dbd468b6daecd72
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 1
+  params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01, "placement": "mixed", "k_diffusion": 0.001}'
+  computed_outcomes:
     proximity-selected-under-finite-diffusion:
-      evaluated_by: agent
-      reason: observable 'settled_cross_lineage_flux' not resolvable
+      result: PASS
+      measured_value: 3.33992e-22
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 3.34e-22 > 1e-22
+      reconcile: agree
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:58:56.766156+00:00'
+      inputs_hash: bc612649a42da529
+      store: resolved
+  provenance:
+    params:
+      coupling:
+        value: shared
+        source: override
+      k_diffusion:
+        value: 0.001
+        source: override
+      k_wash:
+        value: 0.01
+        source: override
+      lineages:
+        value: fixer:4,reducer:4
+        source: override
+      model_proto_ecology:
+        value: reaction_universe
+        source: override
+      n_steps:
+        value: 250
+        source: resolved
+      p_diacid:
+        value: 1e-08
+        source: override
+      p_monoacid:
+        value: 1e-07
+        source: override
+      placement:
+        value: mixed
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+  outcomes:
+    proximity-selected-under-finite-diffusion:
+      result: PASS
+      measured_value: 3.33992e-22
+      detail: 3.34e-22 > 1e-22
+      operator: derived_scalar/>
+      evaluated_by: code
+      auto_evaluated: true
+- name: viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1796525937__df2593
+  status: completed
+  timestamp: 1796525948.3670568
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s2-ecology-to-proximity/runs.viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1796525937__df2593.zarr
+  env_id: 7dbd468b6daecd72
+  variant: distant-control
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 1
+  params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01, "placement": "mixed", "k_diffusion": 0.001}'
+  computed_outcomes:
+    proximity-selected-under-finite-diffusion:
+      result: PASS
+      measured_value: 3.33992e-22
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 3.34e-22 > 1e-22
       reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:59:09.174702+00:00'
+      inputs_hash: b7b5678ced86238f
+      store: resolved
+  provenance:
+    params:
+      coupling:
+        value: shared
+        source: override
+      k_diffusion:
+        value: 0.001
+        source: override
+      k_wash:
+        value: 0.01
+        source: override
+      lineages:
+        value: fixer:4,reducer:4
+        source: override
+      model_proto_ecology:
+        value: reaction_universe
+        source: override
+      p_diacid:
+        value: 1e-08
+        source: override
+      p_monoacid:
+        value: 1e-07
+        source: override
+      placement:
+        value: mixed
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+- name: viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1796525949__f9e7f2
+  status: completed
+  timestamp: 1796525960.593867
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s2-ecology-to-proximity/runs.viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1796525949__f9e7f2.zarr
+  env_id: 7dbd468b6daecd72
+  variant: well-mixed-control
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 1
+  params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01, "placement": "mixed", "k_diffusion": 0.001}'
+  computed_outcomes:
+    proximity-selected-under-finite-diffusion:
+      result: PASS
+      measured_value: 3.33992e-22
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 3.34e-22 > 1e-22
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:59:21.704749+00:00'
+      inputs_hash: 168a9688a4a74de4
+      store: resolved
+  provenance:
+    params:
+      coupling:
+        value: shared
+        source: override
+      k_diffusion:
+        value: 0.001
+        source: override
+      k_wash:
+        value: 0.01
+        source: override
+      lineages:
+        value: fixer:4,reducer:4
+        source: override
+      model_proto_ecology:
+        value: reaction_universe
+        source: override
+      p_diacid:
+        value: 1e-08
+        source: override
+      p_monoacid:
+        value: 1e-07
+        source: override
+      placement:
+        value: mixed
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
 simulation_set:
 - name: baseline-baseline
   kind: single
