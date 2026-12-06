@@ -3,7 +3,7 @@ name: s14-diversification
 investigation: multicellularity
 simulator:
   package: viva-genesis-sim
-  ref: 0.1.5
+  ref: 0.1.7
   registry: git
 created: '2026-12-06'
 title: Ecological diversification after multicellularity

@@ -3,7 +3,7 @@ name: s10-cooperation
 investigation: multicellularity
 simulator:
   package: viva-genesis-sim
-  ref: 0.1.6
+  ref: 0.1.7
   registry: git
 created: '2026-12-06'
 title: Metabolic cooperation and cellular conflict
