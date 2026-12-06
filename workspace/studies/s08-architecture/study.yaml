@@ -39,6 +39,13 @@ behavior_tests:
   pass_if:
     op: '>'
     value: 0.0
+  cites:
+  - bozdag2023denovo
+  - day2024morphological
+  - tong2025genome
+  - maree2001how
+  - larson2020biophysical
+  - cedenoperez2025cell
 preregistered:
   declared_before_runs: true
   date: '2026-12-06'

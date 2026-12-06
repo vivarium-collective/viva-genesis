@@ -36,6 +36,9 @@ behavior_tests:
   pass_if:
     op: '>'
     value: 0.0
+  cites:
+  - ratcliff2015origins
+  - pentz2023evolutionary
 preregistered:
   declared_before_runs: true
   date: '2026-12-06'

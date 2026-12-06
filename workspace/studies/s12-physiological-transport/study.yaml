@@ -37,6 +37,9 @@ behavior_tests:
   pass_if:
     op: '>'
     value: 0.0
+  cites:
+  - narayanasamy2025metabolically
+  - wong2025oxygen
 preregistered:
   declared_before_runs: true
   date: '2026-12-06'

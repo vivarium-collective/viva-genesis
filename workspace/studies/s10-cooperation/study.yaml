@@ -37,6 +37,9 @@ behavior_tests:
   pass_if:
     op: '>'
     value: 0.0
+  cites:
+  - koschwanez2011sucrose
+  - koschwanez2013improved
 preregistered:
   declared_before_runs: true
   date: '2026-12-06'

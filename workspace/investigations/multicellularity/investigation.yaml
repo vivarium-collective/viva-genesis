@@ -322,6 +322,118 @@ references:
     in colonies). Backs dataset NCBI BioProject PRJNA62005 for S05 differentiation.
   evidence_tier: data
   claims: []
+- key: bozdag2021oxygen
+  doi: 10.1038/s41467-021-23104-0
+  note: Oxygen suppression of macroscopic multicellularity; nonmonotonic O2 and respiration/fermentation
+    trade-off.
+  evidence_tier: experimental
+  supports_studies:
+  - s09-metabolic-scales
+- key: ratcliff2015origins
+  doi: 10.1038/ncomms7102
+  note: Origins of multicellular evolvability in snowflake yeast; developmental topology -> realized group
+    heritability.
+  evidence_tier: experimental
+  supports_studies:
+  - s07-life-cycle
+- key: pentz2023evolutionary
+  doi: 10.7554/eLife.84336
+  note: Evolutionary consequences of nascent multicellular life cycles; clonal vs aggregative.
+  evidence_tier: experimental
+  supports_studies:
+  - s07-life-cycle
+- key: pineau2024emergence
+  doi: 10.1038/s41559-024-02367-y
+  note: Emergence and maintenance of stable coexistence in a long-term multicellular evolution experiment.
+  evidence_tier: experimental
+  supports_studies:
+  - s14-diversification
+- key: hanschen2014early
+  doi: 10.1111/evo.12416
+  note: Early evolution of the genetic basis for soma in the Volvocaceae (regA-mediated specialization).
+  evidence_tier: comparative
+  supports_studies:
+  - s11-developmental-regulation
+- key: klein2017whole
+  doi: 10.1186/s12915-017-0450-y
+  note: Volvox carteri whole-transcriptome cell-type compartmentalization.
+  evidence_tier: comparative
+  supports_studies:
+  - s11-developmental-regulation
+- key: matt2018celltype
+  doi: 10.1534/g3.117.300253
+  note: Volvox carteri cell-type (germ/soma) transcriptomes; owner of GEO GSE104835.
+  evidence_tier: comparative
+  supports_studies:
+  - s11-developmental-regulation
+- key: jimenezmarin2024functional
+  doi: 10.1111/tpj.17081
+  note: Functional analysis of Volvox regA paralog rlsD; environmental growth regulation vs specialization.
+  evidence_tier: comparative
+  supports_studies:
+  - s11-developmental-regulation
+- key: koschwanez2011sucrose
+  doi: 10.1371/journal.pbio.1001122
+  note: Sucrose utilization as a model for the origin of undifferentiated multicellularity (public good).
+  evidence_tier: experimental
+  supports_studies:
+  - s10-cooperation
+- key: koschwanez2013improved
+  doi: 10.7554/eLife.00367
+  note: Improved use of a public good selects for undifferentiated multicellularity.
+  evidence_tier: experimental
+  supports_studies:
+  - s10-cooperation
+- key: maree2001how
+  doi: 10.1073/pnas.061535198
+  note: Dictyostelium CPM fruiting-body self-organization; signaling/migration/differentiation benchmark.
+  evidence_tier: model
+  supports_studies:
+  - s08-architecture
+  - s11-developmental-regulation
+- key: larson2020biophysical
+  doi: 10.1073/pnas.1909447117
+  note: Biophysical principles of choanoflagellate self-organization; geometry + ECM mechanics.
+  evidence_tier: experimental
+  supports_studies:
+  - s08-architecture
+- key: day2024morphological
+  doi: 10.1103/PhysRevX.14.011008
+  note: Morphological entanglement; topological mechanism for mechanical robustness beyond adhesion.
+  evidence_tier: theory
+  supports_studies:
+  - s08-architecture
+- key: narayanasamy2025metabolically
+  doi: 10.1126/sciadv.adr6399
+  note: Metabolically driven flows enable exponential growth; advection vs diffusion transport.
+  evidence_tier: experimental
+  supports_studies:
+  - s12-physiological-transport
+- key: tong2025genome
+  doi: 10.1038/s41586-025-08689-6
+  note: Genome duplication in a long-term multicellularity experiment; ploidy linked to cell shape.
+  evidence_tier: experimental
+  supports_studies:
+  - s08-architecture
+- key: wong2025oxygen
+  doi: 10.1371/journal.pbio.3002975
+  note: O2-binding proteins aid O2 diffusion; molecular transport innovation for collective life.
+  evidence_tier: experimental
+  supports_studies:
+  - s12-physiological-transport
+- key: cedenoperez2025cell
+  doi: 10.1101/2025.04.23.650085
+  note: Cell division timing shapes nascent organism morphology and size (bioRxiv preprint).
+  evidence_tier: preprint
+  supports_studies:
+  - s08-architecture
+- key: zhang2024yeast9
+  doi: 10.1038/s44320-024-00060-7
+  note: Yeast9 consensus genome-scale metabolic model for S. cerevisiae; executable metabolism.
+  evidence_tier: resource
+  supports_studies:
+  - s09-metabolic-scales
+  - s10-cooperation
 inputs:
   references:
   - morowitz2002emergence_multicellularity
@@ -337,6 +449,24 @@ inputs:
   - jacobeen2018cellular
   - brunet2017origin
   - fairclough2013premetazoan
+  - bozdag2021oxygen
+  - ratcliff2015origins
+  - pentz2023evolutionary
+  - pineau2024emergence
+  - hanschen2014early
+  - klein2017whole
+  - matt2018celltype
+  - jimenezmarin2024functional
+  - koschwanez2011sucrose
+  - koschwanez2013improved
+  - maree2001how
+  - larson2020biophysical
+  - day2024morphological
+  - narayanasamy2025metabolically
+  - tong2025genome
+  - wong2025oxygen
+  - cedenoperez2025cell
+  - zhang2024yeast9
   datasets:
   - name: Bozdag 2023 source data + code
     path: https://github.com/ozanbozdag/de_novo_evolution_of_macroscopic_multicellularity
@@ -350,9 +480,60 @@ inputs:
   - name: S. rosetta transcriptomes (single vs colonial cell types) — NCBI BioProject PRJNA62005
     path: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA62005
     supports_claims: []
+  - name: Herron 2019 Chlamydomonas predation (Dryad, CC0)
+    path: workspace/investigations/multicellularity/inputs/datasets/herron2019_chlamy_predation/dryad_53k345s.zip
+    license: CC0-1.0
+    sha256: 09282ac4
+    supports_studies:
+    - s02-ecological-selection
+    - s07-life-cycle
+    - s14-diversification
+  - name: Volvox carteri cell-type transcriptomes (GEO GSE104835, Matt & Umen 2018)
+    path: workspace/investigations/multicellularity/inputs/datasets/volvox_gse104835/
+    license: NCBI public
+    sha256: d76033be
+    supports_studies:
+    - s11-developmental-regulation
+    note: Comparative constraint (germ/soma), not yeast calibration.
+  - name: Bozdag 2021 oxygen source data (Nat Commun MOESM5, CC-BY)
+    path: workspace/investigations/multicellularity/inputs/datasets/bozdag2021_oxygen/41467_2021_23104_MOESM5_ESM.xlsx
+    license: CC-BY-4.0
+    sha256: 89f71907
+    supports_studies:
+    - s09-metabolic-scales
+  - name: SRA runinfo (PRJNA943273 WGD/MuLTEE, PRJNA907014 life cycles, PRJNA1064559 coexistence) — metadata
+      only
+    path: workspace/investigations/multicellularity/inputs/datasets/sra_metadata/
+    license: NCBI public
+    supports_studies:
+    - s08-architecture
+    - s07-life-cycle
+    - s14-diversification
+    note: Accession runinfo only; raw reads not downloaded.
+  - name: Yeast9 GEM v9.1.1 (SysBioChalmers, CC-BY) — reference only (not vendored)
+    path: https://github.com/SysBioChalmers/yeast-GEM
+    license: CC-BY-4.0
+    sha256: 30842b15
+    supports_studies:
+    - s09-metabolic-scales
+    - s10-cooperation
+    note: 11.57 MB SBML; fetch at build by version 9.1.1 + sha256 (see inputs/datasets/PROVENANCE.yaml).
+  - name: MuLTEE 2023 source data + code (GitHub, no license) — reference only
+    path: https://github.com/ozanbozdag/De_novo_evolution_of_macroscopic_multicellularity
+    license: none declared
+    sha256: 24827c20
+    supports_studies:
+    - s08-architecture
+    note: No license; audited not redistributed.
+  - name: Coexistence code+data (Ratcliff-Lab/coexistence-paper, no license) — reference only
+    path: https://github.com/Ratcliff-Lab/coexistence-paper
+    license: none declared
+    supports_studies:
+    - s14-diversification
   expert_docs:
   - name: From Cells to Organisms — Multicellularity Investigation Seed
     path: workspace/references/expert/multicellularity-investigation-seed.pdf
+  datasets_provenance: workspace/investigations/multicellularity/inputs/datasets/PROVENANCE.yaml
 expert_docs:
 - From Cells to Organisms — Multicellularity Investigation Seed
 scientific_argument:
@@ -627,3 +808,28 @@ cycle_02:
     and launch S07 and S08 around a shared autonomous life-cycle model. Retain S01-S06 as feasibility
     benchmarks, but do not treat their provisional acceptance as empirical validation.
   architecture_ref: workspace/investigations/multicellularity/CYCLE02_BUILD_PLAN.md
+  evidence_to_observable:
+  - source: herron2019denovo + Dryad 53k345s
+    observable: propagule cell number / parent-progeny size / predation survival
+    study: s07-life-cycle, s02
+  - source: pentz2023evolutionary + SRA PRJNA907014
+    observable: clonal vs aggregative life-cycle reproduction
+    study: s07-life-cycle
+  - source: bozdag2023denovo (MuLTEE) + day2024morphological + tong2025genome + SRA PRJNA943273
+    observable: cluster size, branch entanglement, ploidy-shape link, mechanical robustness
+    study: s08-architecture
+  - source: bozdag2021oxygen (MOESM5) + zhang2024yeast9
+    observable: oxygen-dependent growth/size; dFBA uptake/secretion fluxes
+    study: s09-metabolic-scales
+  - source: koschwanez2011sucrose + koschwanez2013improved
+    observable: producer/cheater invasion fitness, public-good retention, assortment
+    study: s10-cooperation
+  - source: matt2018celltype (GSE104835) + hanschen2014early + jimenezmarin2024functional + klein2017whole
+    observable: germ/soma cell-type programs (comparative)
+    study: s11-developmental-regulation
+  - source: narayanasamy2025metabolically + wong2025oxygen
+    observable: metabolic flows / O2-binding facilitation; nutrient penetration, velocity fields
+    study: s12-physiological-transport
+  - source: pineau2024emergence (coexistence) + SRA PRJNA1064559
+    observable: lineage frequencies, frequency-dependent fitness, reciprocal invasion
+    study: s14-diversification

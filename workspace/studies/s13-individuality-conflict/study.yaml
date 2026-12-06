@@ -38,6 +38,9 @@ behavior_tests:
   pass_if:
     op: '>'
     value: 0.0
+  cites:
+  - grosberg2007evolution
+  - staps2019emergence
 preregistered:
   declared_before_runs: true
   date: '2026-12-06'

@@ -1,0 +1,156 @@
+_note: 'Cycle-02 data-acquisition provenance. Fetched + audited 2026-12-06. ''redistributed_in_repo: true''
+  files are committed here (open license, small). ''false'' entries were downloaded and checksummed but
+  NOT committed (large, or no explicit license) — fetch from source by the recorded version/sha256. No
+  claim of data calibration is made at ingestion; normalization + evidence-to-observable mapping happen
+  per-study. Partition held-out splits by treatment/lineage, not by observations from the same replicate.'
+datasets:
+- id: herron2019_chlamy_predation
+  title: De novo origins of multicellularity in response to predation (data)
+  paper: herron2019denovo
+  source: https://datadryad.org/dataset/doi:10.5061/dryad.53k345s
+  accession: Dryad doi:10.5061/dryad.53k345s (version 23569)
+  license: CC0-1.0
+  acquired: '2026-12-06'
+  file: herron2019_chlamy_predation/dryad_53k345s.zip
+  sha256: 09282ac405f999a4d4866602af7dd25924abe4ba016697a9196ba0b3ac615272
+  size_bytes: 359075
+  format: zip (R scripts + plain-text CSV, Figs 3-5)
+  redistributed_in_repo: true
+  supports_studies:
+  - s02-ecological-selection
+  - s07-life-cycle
+  - s14-diversification
+  target_measurements: propagule cell number, parent/progeny size, reproduction timing (Fig4); predation
+    survival absorbance (Fig5)
+- id: volvox_gse104835
+  title: Cell-type transcriptomes of Volvox carteri (gonidial vs somatic)
+  paper: matt2018celltype
+  source: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104835
+  accession: GEO GSE104835; BioProject PRJNA413955; SRA SRP119772
+  license: NCBI public
+  acquired: '2026-12-06'
+  files:
+  - path: volvox_gse104835/GSE104835_RawReadCounts.txt.gz
+    sha256: d76033be869ea93ee0d5ccf6387b17b8447cae47403ff136f8b93596e7e5a646
+    size_bytes: 131701
+  - path: volvox_gse104835/GSE104835_series_matrix.txt.gz
+    sha256: d60f3ddf91537f37443d7576862e01838c3d77be89a56aeea8a304bd2e2aec25
+    size_bytes: 3353
+  redistributed_in_repo: true
+  supports_studies:
+  - s11-developmental-regulation
+  target_measurements: cell-type (germ/soma) expression programs — COMPARATIVE constraint for fate regulation,
+    NOT yeast calibration
+  correction: The Cycle-02 report attributed GSE104835 to a 2017 transcriptome study; it is in fact Matt
+    & Umen 2018 (G3). Klein et al. 2017 (BMC Biology, klein2017whole) is a separate paper whose own accession
+    was not confirmed.
+- id: bozdag2021_oxygen
+  title: Oxygen suppression of macroscopic multicellularity (source data)
+  paper: bozdag2021oxygen
+  source: https://doi.org/10.1038/s41467-021-23104-0
+  accession: Nat Commun 12:2838 supplementary MOESM5_ESM.xlsx
+  license: CC-BY-4.0
+  acquired: '2026-12-06'
+  file: bozdag2021_oxygen/41467_2021_23104_MOESM5_ESM.xlsx
+  sha256: 89f71907e332707bd769b4ffb78c58e05d8c6f6ed42a974150ce7004414772b4
+  size_bytes: 72809
+  format: xlsx source data
+  redistributed_in_repo: true
+  supports_studies:
+  - s09-metabolic-scales
+  target_measurements: oxygen treatment, growth and cluster size (respiration/fermentation trade-off)
+- id: sra_multee_tong_wgd
+  title: MuLTEE / genome-duplication run metadata
+  paper: tong2025genome
+  source: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA943273
+  accession: SRA BioProject PRJNA943273 (35 runs) — runinfo metadata only (raw reads large)
+  license: NCBI public
+  acquired: '2026-12-06'
+  file: sra_metadata/PRJNA943273_runinfo.csv
+  sha256: e63c7aa9796f7af7871b8c78f59eae81aea5c56c1cc59b5d3cd9b4df2b7666c2
+  size_bytes: 18430
+  redistributed_in_repo: true
+  supports_studies:
+  - s08-architecture
+  target_measurements: accession metadata; links ploidy/genome state to cell shape (metadata only, confirm
+    before use)
+- id: sra_pentz_lifecycles
+  title: Nascent multicellular life cycles run metadata
+  paper: pentz2023evolutionary
+  source: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA907014
+  accession: SRA BioProject PRJNA907014 (2 runs) — runinfo metadata only
+  license: NCBI public
+  acquired: '2026-12-06'
+  file: sra_metadata/PRJNA907014_runinfo.csv
+  sha256: d198d0e0612d8ac4e9ae0bd5abf5df65e10b32688ce08a115c8f3f0523e59cbc
+  size_bytes: 1547
+  redistributed_in_repo: true
+  supports_studies:
+  - s07-life-cycle
+  target_measurements: accession metadata (clonal vs aggregative life cycles)
+- id: sra_pineau_coexistence
+  title: Stable coexistence experiment run metadata
+  paper: pineau2024emergence
+  source: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1064559
+  accession: SRA BioProject PRJNA1064559 (14 runs) — runinfo metadata only
+  license: NCBI public
+  acquired: '2026-12-06'
+  file: sra_metadata/PRJNA1064559_runinfo.csv
+  sha256: c9826f259db705af53e14d9f270253eeaa2e4b6814bfb6a80374e7f2fa2484e8
+  size_bytes: 7660
+  redistributed_in_repo: true
+  supports_studies:
+  - s14-diversification
+  target_measurements: accession metadata (lineage frequencies, ecology)
+- id: yeast9_gem
+  title: Yeast9 consensus genome-scale metabolic model of S. cerevisiae
+  paper: zhang2024yeast9
+  source: https://github.com/SysBioChalmers/yeast-GEM
+  model_file_url: https://raw.githubusercontent.com/SysBioChalmers/yeast-GEM/main/model/yeast-GEM.xml
+  version: 9.1.1
+  license: CC-BY-4.0
+  acquired: '2026-12-06'
+  sha256: 30842b15eefb0ef7e36cbdea86a9efddfacf69a871c8b054165faa9af9f6c8eb
+  size_bytes: 11568534
+  format: SBML
+  redistributed_in_repo: false
+  fetch_note: Not vendored (11.57 MB); fetch at build time by version 9.1.1 + sha256 above.
+  supports_studies:
+  - s09-metabolic-scales
+  - s10-cooperation
+  target_measurements: 'executable metabolism: uptake/secretion fluxes, growth rate, maintenance (dFBA
+    backend for S09/S10)'
+- id: multee_bozdag2023_sourcecode
+  title: MuLTEE 2023 source data + code (de novo macroscopic multicellularity)
+  paper: bozdag2023denovo
+  source: https://github.com/ozanbozdag/De_novo_evolution_of_macroscopic_multicellularity
+  version: branch main (no release tags)
+  license: NONE DECLARED
+  acquired: '2026-12-06'
+  audited_file:
+    path: 01_Source_data.xlsx
+    sha256: 24827c20073969a7b6a0eaefb8540dbb874b3f8637d49ebd38ed75b5b92cfe80
+    size_bytes: 689172
+  other_files:
+  - Raw_data.xlsx
+  - PA1-5_VCF_files.zip
+  - Source_code_calculateweightedmeanclustersize.py
+  redistributed_in_repo: false
+  fetch_note: Repo declares NO license; downloaded + checksummed but NOT redistributed in-repo. Fetch
+    from source; confirm reuse terms before publishing derived data.
+  supports_studies:
+  - s08-architecture
+  target_measurements: cluster morphology, weighted-mean cluster size, mechanical innovation (S08 anchor)
+- id: coexistence_repo
+  title: Coexistence experiment code + data
+  paper: pineau2024emergence
+  source: https://github.com/Ratcliff-Lab/coexistence-paper
+  version: branch main (no release tags)
+  license: NONE DECLARED
+  acquired: 2026-12-06 (reference only)
+  redistributed_in_repo: false
+  fetch_note: Public repo, no license declared; reference only (not downloaded in bulk). Confirm reuse
+    terms.
+  supports_studies:
+  - s14-diversification
+  target_measurements: lineage frequencies, ecology, model code (S14 anchor)
