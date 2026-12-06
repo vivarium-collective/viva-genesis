@@ -1,0 +1,67 @@
+schema_version: 4
+name: s09-metabolic-scales
+investigation: multicellularity
+simulator:
+  package: viva-genesis-sim
+  ref: 0.1.5
+  registry: git
+created: '2026-12-06'
+title: Metabolic transitions across scales
+topic: multicellularity
+concept: emergence of multicellularity
+tags:
+- cycle-02
+- planned
+status: planned
+design_status: drafted
+simulation_status: not_run
+evaluation_status: not_evaluated
+gate_status: not_started
+question: How does respiration versus fermentation change the accessibility of large multicellular bodies?
+description: Couple a Yeast9 dynamic-FBA model to oxygen, glucose and ethanol fields, cell growth and
+  geometry. Simulate anaerobic, intermediate and high-oxygen treatments; compare against a diffusion-only
+  phenomenological model. Anchor to Bozdag 2021 and Yeast9.
+claim: ''
+parent_studies:
+- study: s03-transport-limits
+  relation: builds-on
+behavior_tests:
+- name: s09-oxygen-size-trend
+  classification: primary
+  gate_class: acceptance_criterion
+  description: Reproduce oxygen-dependent size trends and predict a held-out treatment with measured units;
+    reject models that violate mass balance or fail growth benchmarks.
+  measure: oxygen_dependent_size_trend_reproduced
+  pass_if:
+    op: '>='
+    value: 0.5
+  cites:
+  - bozdag2021oxygen
+  - zhang2024yeast9
+preregistered:
+  declared_before_runs: true
+  date: '2026-12-06'
+  criteria:
+  - test: s09-oxygen-size-trend
+    prior: Reproduce oxygen-dependent size trends and predict a held-out treatment with measured units;
+      reject models that violate mass balance or fail growth benchmarks.
+observables:
+- uptake_flux
+- secretion_flux
+- local_growth_rate
+- viable_volume
+- size_distribution
+- fitness
+baseline:
+- name: baseline
+  composite: viva_genesis.composites.multicellularity_metabolism.yeast9_spatial_dfba
+  note: 'PLANNED (Cycle-02): composite to be built in viva-genesis-sim; see the Cycle-02 build plan. Not
+    yet implemented or run.'
+variants: []
+visualizations:
+- name: oxygen-size-accessibility
+  status: stub
+  config:
+    title: Metabolic scales — viable size vs oxygen (anaerobic/intermediate/high), dFBA vs diffusion-only
+  note: Planned figure (Design stage) — to be wired to a renderer once the model runs.
+confidence: Planned

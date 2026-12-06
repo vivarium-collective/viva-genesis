@@ -1,0 +1,70 @@
+schema_version: 4
+name: s10-cooperation
+investigation: multicellularity
+simulator:
+  package: viva-genesis-sim
+  ref: 0.1.5
+  registry: git
+created: '2026-12-06'
+title: Metabolic cooperation and cellular conflict
+topic: multicellularity
+concept: emergence of multicellularity
+tags:
+- cycle-02
+- planned
+status: planned
+design_status: drafted
+simulation_status: not_run
+evaluation_status: not_evaluated
+gate_status: not_started
+question: Can local resource sharing drive multicellularity without external size selection?
+description: Implement extracellular invertase, sucrose hydrolysis, glucose/fructose transport, secretion
+  cost and nonproducing mutants. Independently vary ecological selection and public-good availability.
+  Anchor to Koschwanez 2011 and 2013.
+claim: ''
+parent_studies:
+- study: s02-ecological-selection
+  relation: builds-on
+- study: s09-metabolic-scales
+  relation: builds-on
+behavior_tests:
+- name: s10-cooperation-without-predation
+  classification: primary
+  gate_class: acceptance_criterion
+  description: Identify the regimes in which clustering benefits cooperators over unicells WITHOUT predation
+    or settling, and predict held-out nutrient or mixing conditions.
+  measure: cooperator_advantage_without_predation
+  pass_if:
+    op: '>'
+    value: 0.0
+  cites:
+  - koschwanez2011sucrose
+  - koschwanez2013improved
+preregistered:
+  declared_before_runs: true
+  date: '2026-12-06'
+  criteria:
+  - test: s10-cooperation-without-predation
+    prior: Identify the regimes in which clustering benefits cooperators over unicells WITHOUT predation
+      or settling, and predict held-out nutrient or mixing conditions.
+observables:
+- cooperator_invasion_fitness
+- cheater_invasion_fitness
+- collective_growth
+- local_product_retention
+- assortment
+- multilevel_selection
+baseline:
+- name: baseline
+  composite: viva_genesis.composites.multicellularity_cooperation.invertase_public_good
+  note: 'PLANNED (Cycle-02): composite to be built in viva-genesis-sim; see the Cycle-02 build plan. Not
+    yet implemented or run.'
+variants: []
+visualizations:
+- name: public-good-assortment
+  status: stub
+  config:
+    title: Public-good cooperation — cooperator vs cheater invasion fitness across assortment / nutrient
+      regimes
+  note: Planned figure (Design stage) — to be wired to a renderer once the model runs.
+confidence: Planned

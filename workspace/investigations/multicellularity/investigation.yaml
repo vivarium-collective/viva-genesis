@@ -3,25 +3,69 @@ name: multicellularity
 title: From Cells to Organisms
 created: '2026-11-01'
 status: running
-question: Under what physical, metabolic, ecological, developmental, and evolutionary conditions can independent cells become a persistent, integrated, self-reproducing multicellular evolutionary individual? The existence of adherent cells is not sufficient to establish a major transition; a defensible investigation must identify a SEQUENCE of separately measurable properties — collective formation, physiological coordination, reproducible group reproduction, heritable group-level traits, and adaptation at the collective level — which may evolve in different orders and need not all appear in every lineage.
-hypothesis: 'The transition is persuasive only when each property is demonstrated on plausible mechanistic terms and the combination is shown sufficient for persistence and further complexity. Discriminating objective: determine WHEN size-dependent ecological selection and elementary adhesion explain observed group formation, and WHEN metabolism, development, heritable life cycles, or conflict suppression are NECESSARY for persistence and further complexity. No single mechanism is assumed universally sufficient.'
-lead: This investigation is a falsifiable simulation-and-evidence program for the emergence of multicellularity, synthesizing Morowitz's emergence framework with experimental evolution (snowflake yeast, predator-selected Chlamydomonas; volvocine algae and filamentous cyanobacteria as comparative systems) and biophysical modeling. It distinguishes well-supported observations from hypotheses, proposes interoperable mechanistic models compiled into process-bigraph composites, and specifies a first discovery cycle capable of REJECTING explanations. The first deliverable is a validated minimal cell-collective simulator and a claim-evidence graph.
+question: Under what physical, metabolic, ecological, developmental, and evolutionary conditions can independent
+  cells become a persistent, integrated, self-reproducing multicellular evolutionary individual? The existence
+  of adherent cells is not sufficient to establish a major transition; a defensible investigation must
+  identify a SEQUENCE of separately measurable properties — collective formation, physiological coordination,
+  reproducible group reproduction, heritable group-level traits, and adaptation at the collective level
+  — which may evolve in different orders and need not all appear in every lineage.
+hypothesis: 'The transition is persuasive only when each property is demonstrated on plausible mechanistic
+  terms and the combination is shown sufficient for persistence and further complexity. Discriminating
+  objective: determine WHEN size-dependent ecological selection and elementary adhesion explain observed
+  group formation, and WHEN metabolism, development, heritable life cycles, or conflict suppression are
+  NECESSARY for persistence and further complexity. No single mechanism is assumed universally sufficient.'
+lead: This investigation is a falsifiable simulation-and-evidence program for the emergence of multicellularity,
+  synthesizing Morowitz's emergence framework with experimental evolution (snowflake yeast, predator-selected
+  Chlamydomonas; volvocine algae and filamentous cyanobacteria as comparative systems) and biophysical
+  modeling. It distinguishes well-supported observations from hypotheses, proposes interoperable mechanistic
+  models compiled into process-bigraph composites, and specifies a first discovery cycle capable of REJECTING
+  explanations. The first deliverable is a validated minimal cell-collective simulator and a claim-evidence
+  graph.
 executive:
-  what_is_this: Seed for a falsifiable program testing which conditions turn independent cells into an integrated, self-reproducing multicellular individual.
-  verdict: 'First cycle: clonal adhesion produces persistent groups, but adhesion alone confers no fitness advantage; size-dependent ecological selection (predation/settling) is what makes groups fitter than unicells; oxygen/transport then bounds that advantage to an optimal intermediate group size.'
+  what_is_this: Seed for a falsifiable program testing which conditions turn independent cells into an
+    integrated, self-reproducing multicellular individual.
+  verdict: 'First cycle: clonal adhesion produces persistent groups, but adhesion alone confers no fitness
+    advantage; size-dependent ecological selection (predation/settling) is what makes groups fitter than
+    unicells; oxygen/transport then bounds that advantage to an optimal intermediate group size.'
   verdict_status: in-progress
-  verdict_detail: Proposed seed — tool names and the import manifest are design targets, not a verified importer schema. No studies have run; every claim is provisional until mapped to source-specific evidence.
-  objective: Reproduce group formation, fragmentation, and group-level fitness from first principles, and bound which constraint combinations are sufficient versus necessary for persistence and further complexity.
-  central_gap: Separately measurable properties (formation, coordination, group reproduction, heritable group traits, collective adaptation) have not been demonstrated together on one mechanistically consistent system; it is unknown which combinations are sufficient, which necessary, and which merely possible.
-  mandate: Test whether ecological selection plus simple clonal adhesion suffices to reproduce group formation and group-level fitness; compare competing mechanistic models; report non-identifiability and select a discriminating intervention rather than announcing discovery. Preserve the distinction among possibility, sufficiency, necessity, and historical inference.
+  verdict_detail: 'Cycle 1 (S01-S06) RAN as feasibility demonstrations on the cell_collective CPM arc,
+    each conditional on its assumptions (S04 measures cohesion over a 40-update window, not calibrated
+    toughness; S05 uses an engineered oxygen-sensitive fate rule, not evolved differentiation; S06 selects
+    on cohesion with the within-group selection term effectively zero). Their provisional acceptance is
+    a feasibility result, NOT empirical validation. Cycle 2 moves from isolated mechanism demonstrations
+    to experimentally grounded, compositional models (S07-S14): execution status, aggregate statistical
+    verdict, empirical validation and investigation completeness are tracked separately.'
+  objective: Reproduce group formation, fragmentation, and group-level fitness from first principles,
+    and bound which constraint combinations are sufficient versus necessary for persistence and further
+    complexity.
+  central_gap: Separately measurable properties (formation, coordination, group reproduction, heritable
+    group traits, collective adaptation) have not been demonstrated together on one mechanistically consistent
+    system; it is unknown which combinations are sufficient, which necessary, and which merely possible.
+  mandate: Test whether ecological selection plus simple clonal adhesion suffices to reproduce group formation
+    and group-level fitness; compare competing mechanistic models; report non-identifiability and select
+    a discriminating intervention rather than announcing discovery. Preserve the distinction among possibility,
+    sufficiency, necessity, and historical inference.
   decisions_needed:
-  - question: Which test system anchors the first cycle — snowflake yeast (settling) or predator-selected Chlamydomonas?
-    context: S01/S02 benchmark against Ratcliff 2012 and Herron 2019; the anchor choice sets the ecological-selection treatment.
-  - question: Ingest the Bozdag 2023 source data/code (R8) and SRA PRJNA943273 (R9), or treat them as comparison-only?
-    context: S03/S04 benchmark against Bozdag 2023 (oxygen, elongation, macroscopic size, mechanical robustness); direct ingestion enables held-out prediction.
+  - question: Anchor the primary reconstruction in snowflake yeast (MuLTEE) and build S07/S08 around one
+      shared autonomous life-cycle model?
+    context: 'The report''s immediate next action: ingest the quantitative yeast datasets, build the evidence-to-observable
+      inventory, and launch S07-S08 on a shared 3D mechanics + dynamic-lineage model.'
+  - question: Which model backend anchors S08's 3D architecture — extend the imported viva-cpm (CPM) arm,
+      or build a 3D branching particle/mechanics backend?
+    context: S08 needs 3D geometry (elongation, budding angle, packing, entanglement); Day 2024 / Tong
+      2025 / Bozdag 2023 are the anchors; CPM observables are the cross-check.
+  - question: Set quantitative error tolerances and replicate counts after the empirical inventory and
+      pilot variance estimates — before held-out testing?
+    context: The report specifies no compute budget; priorities are qualitative. Bands on the S07-S14
+      acceptance criteria are pre-registered as directional priors and must be made quantitative after
+      pilots.
   decisions_resolved:
-  - question: Does ecological selection + simple clonal adhesion suffice for group formation and a group-level fitness advantage? (first-cycle A/B/C)
-    resolution: 'Discriminated on cell_collective: A (adhesion only) forms persistent groups (0.67) but adv~0; B (+predation/settling) gives adv>0 (+0.15); C (+O2-limited growth) bounds the advantage to small/intermediate size. Ecology is sufficient for the advantage; adhesion alone is not; transport sets a size optimum.'
+  - question: Does ecological selection + simple clonal adhesion suffice for group formation and a group-level
+      fitness advantage? (first-cycle A/B/C)
+    resolution: 'Discriminated on cell_collective: A (adhesion only) forms persistent groups (0.67) but
+      adv~0; B (+predation/settling) gives adv>0 (+0.15); C (+O2-limited growth) bounds the advantage
+      to small/intermediate size. Ecology is sufficient for the advantage; adhesion alone is not; transport
+      sets a size optimum.'
   computed_verdict_status: in-progress
   computed_acceptance:
     criteria:
@@ -45,6 +89,7 @@ executive:
       result: passing
     unmet: []
     diverges_from_authored: false
+  cycle: 2
 studies:
 - s01-formation
 - s02-ecological-selection
@@ -52,6 +97,14 @@ studies:
 - s04-morphomechanics
 - s05-differentiation
 - s06-individuality
+- s07-life-cycle
+- s08-architecture
+- s09-metabolic-scales
+- s10-cooperation
+- s11-developmental-regulation
+- s12-physiological-transport
+- s13-individuality-conflict
+- s14-diversification
 acceptance_criteria:
 - study: s01-formation
   behavior: group-life-cycle-persists
@@ -65,10 +118,27 @@ acceptance_criteria:
   behavior: specialization-improves-group-performance
 - study: s06-individuality
   behavior: between-group-heritable-fitness-stable
+- study: s07-life-cycle
+  behavior: s07-emergent-reproduction
+- study: s08-architecture
+  behavior: s08-geometry-beats-adhesion
+- study: s09-metabolic-scales
+  behavior: s09-oxygen-size-trend
+- study: s10-cooperation
+  behavior: s10-cooperation-without-predation
+- study: s11-developmental-regulation
+  behavior: s11-evolved-fate-beats-controls
+- study: s12-physiological-transport
+  behavior: s12-transport-overcomes-constraint
+- study: s13-individuality-conflict
+  behavior: s13-group-selection-overcomes-conflict
+- study: s14-diversification
+  behavior: s14-stable-coexistence
 hypotheses:
 - id: H1
   statement: 'Ecology-first: size-dependent survival or settling favors initial groups.'
-  prediction: Under selected ecological regimes, simple adhesive collectives outperform unicells without metabolic exchange.
+  prediction: Under selected ecological regimes, simple adhesive collectives outperform unicells without
+    metabolic exchange.
   study: s02-ecological-selection
   predictions:
   - observable: group_fitness_advantage
@@ -83,7 +153,8 @@ hypotheses:
   - H4
   - H5
   status: supported
-  support_note: s02 (passing) measures a positive group_fitness_advantage under selection; bears on the ecological axis.
+  support_note: s02 (passing) measures a positive group_fitness_advantage under selection; bears on the
+    ecological axis.
 - id: H2
   statement: 'Metabolism-first: cooperation and resource partitioning promote integration.'
   prediction: Metabolically complementary groups gain fitness even when size protection is controlled.
@@ -98,10 +169,12 @@ hypotheses:
   - H4
   - H5
   status: open
-  support_note: Untested on this CPM arc — no study S01–S06 models reciprocal metabolic exchange; the observable is not yet measured (honest gap, not a refutation).
+  support_note: Untested on this CPM arc — no study S01–S06 models reciprocal metabolic exchange; the
+    observable is not yet measured (honest gap, not a refutation).
 - id: H3
   statement: 'Plasticity-first: local gradients induce divergent cell states.'
-  prediction: Spatial fate patterns arise before evolved cell-fate circuitry; regulatory fixation increases stability.
+  prediction: Spatial fate patterns arise before evolved cell-fate circuitry; regulatory fixation increases
+    stability.
   study: s05-differentiation
   predictions:
   - observable: specialization_out_of_sample_gain
@@ -114,10 +187,12 @@ hypotheses:
   - H4
   - H5
   status: supported
-  support_note: s05 (supported) shows an O2 gradient drives germ->soma fate and a positive out-of-sample specialization gain; bears on the plasticity axis.
+  support_note: s05 (supported) shows an O2 gradient drives germ->soma fate and a positive out-of-sample
+    specialization gain; bears on the plasticity axis.
 - id: H4
   statement: 'Alignment-first: clonality and group reproduction enable stable collectives.'
-  prediction: Clonal bottlenecked populations maintain group adaptations more effectively than genetically mixed groups.
+  prediction: Clonal bottlenecked populations maintain group adaptations more effectively than genetically
+    mixed groups.
   study: s06-individuality
   predictions:
   - observable: mean_adhesion
@@ -133,17 +208,23 @@ hypotheses:
   - H3
   - H5
   status: supported
-  support_note: s06 (qualified) shows a clonal group-selection response in mean_adhesion that the mixed (non-clonal) arm halves (heritability 1.0 vs 0.5); directly bears on the alignment/clonality axis.
+  support_note: s06 (qualified) shows a clonal group-selection response in mean_adhesion that the mixed
+    (non-clonal) arm halves (heritability 1.0 vs 0.5); directly bears on the alignment/clonality axis.
 - id: H5
   statement: 'Coupled constraints: no single mechanism is generally sufficient.'
-  prediction: Different combinations create distinct viable regimes, with interactions exceeding additive effects.
+  prediction: Different combinations create distinct viable regimes, with interactions exceeding additive
+    effects.
   competing_with:
   - H1
   - H2
   - H3
   - H4
   status: supported
-  support_note: 'Synthesis: S04 (adhesion->toughness), S05 (O2->specialization) and S06 (clonality->heritable selection) are each regime-dependent — the benefit appears only in a window of its driver and vanishes outside it, so no single mechanism is generally sufficient. H1/H3/H4 are complementary (each bears on a different observable/study), not mutually exclusive, which is why the contest shows support rather than head-to-head discrimination.'
+  support_note: 'Synthesis: S04 (adhesion->toughness), S05 (O2->specialization) and S06 (clonality->heritable
+    selection) are each regime-dependent — the benefit appears only in a window of its driver and vanishes
+    outside it, so no single mechanism is generally sufficient. H1/H3/H4 are complementary (each bears
+    on a different observable/study), not mutually exclusive, which is why the contest shows support rather
+    than head-to-head discrimination.'
 references:
 - key: morowitz2002emergence_multicellularity
   url: https://academic.oup.com/book/52761
@@ -204,34 +285,155 @@ references:
   - C4
 - key: graner1992simulation
   doi: 10.1103/PhysRevLett.69.2013
-  note: 'R10. Method. Foundational Cellular Potts (Glazier-Graner-Hogeweg) model — lattice cells with differential adhesion; the method implemented by viva-cpm, the ecosystem-native CPM backend used for all CPM simulations here (S04 morphomechanics + spatial S05/S06).'
+  note: R10. Method. Foundational Cellular Potts (Glazier-Graner-Hogeweg) model — lattice cells with differential
+    adhesion; the method implemented by viva-cpm, the ecosystem-native CPM backend used for all CPM simulations
+    here (S04 morphomechanics + spatial S05/S06).
   evidence_tier: method
   claims: []
 - key: staps2019emergence
   doi: 10.1038/s41559-019-0940-0
-  note: 'R13. Model. Mechanistic agent model (Boolean gene-regulatory network per cell → lifespan, group fertility, cell fate) reproducing diverse primitive life cycles. Informs S05 differentiation / S06 individuality.'
+  note: R13. Model. Mechanistic agent model (Boolean gene-regulatory network per cell → lifespan, group
+    fertility, cell fate) reproducing diverse primitive life cycles. Informs S05 differentiation / S06
+    individuality.
   evidence_tier: theory
   claims: []
 - key: black2020ecological
   doi: 10.1038/s41559-019-1086-9
-  note: 'R14. Theory. Ecological scaffolding — patchy resources + dispersal give cell collectives Darwinian properties without pre-existing individuality. Core theory for S06 and the cycle-1 ecological-selection result.'
+  note: R14. Theory. Ecological scaffolding — patchy resources + dispersal give cell collectives Darwinian
+    properties without pre-existing individuality. Core theory for S06 and the cycle-1 ecological-selection
+    result.
   evidence_tier: theory
   claims: []
 - key: jacobeen2018cellular
   doi: 10.1038/s41567-017-0002-y
-  note: 'R15. Experiment/biophysics. Snowflake-yeast cluster size limited by internal packing stress; elongated cells delay fracture (~13x more effective than bond strength). Mechanical mechanism for S04 morphomechanics.'
+  note: R15. Experiment/biophysics. Snowflake-yeast cluster size limited by internal packing stress; elongated
+    cells delay fracture (~13x more effective than bond strength). Mechanical mechanism for S04 morphomechanics.
   evidence_tier: experiment
   claims: []
 - key: brunet2017origin
   doi: 10.1016/j.devcel.2017.09.016
-  note: 'R16. Review. Origin of animal multicellularity and cell differentiation (choanoflagellates); two routes to cell types. Informs S05 differentiation.'
+  note: R16. Review. Origin of animal multicellularity and cell differentiation (choanoflagellates); two
+    routes to cell types. Informs S05 differentiation.
   evidence_tier: review
   claims: []
 - key: fairclough2013premetazoan
   doi: 10.1186/gb-2013-14-2-r15
-  note: 'R17. Data paper. S. rosetta genome + transcriptomes (single vs colonial cells; septins upregulated in colonies). Backs dataset NCBI BioProject PRJNA62005 for S05 differentiation.'
+  note: R17. Data paper. S. rosetta genome + transcriptomes (single vs colonial cells; septins upregulated
+    in colonies). Backs dataset NCBI BioProject PRJNA62005 for S05 differentiation.
   evidence_tier: data
   claims: []
+- key: bozdag2021oxygen
+  doi: 10.1038/s41467-021-23104-0
+  note: Oxygen suppression of macroscopic multicellularity; nonmonotonic O2 and respiration/fermentation
+    trade-off.
+  evidence_tier: experimental
+  supports_studies:
+  - s09-metabolic-scales
+- key: ratcliff2015origins
+  doi: 10.1038/ncomms7102
+  note: Origins of multicellular evolvability in snowflake yeast; developmental topology -> realized group
+    heritability.
+  evidence_tier: experimental
+  supports_studies:
+  - s07-life-cycle
+- key: pentz2023evolutionary
+  doi: 10.7554/eLife.84336
+  note: Evolutionary consequences of nascent multicellular life cycles; clonal vs aggregative.
+  evidence_tier: experimental
+  supports_studies:
+  - s07-life-cycle
+- key: pineau2024emergence
+  doi: 10.1038/s41559-024-02367-y
+  note: Emergence and maintenance of stable coexistence in a long-term multicellular evolution experiment.
+  evidence_tier: experimental
+  supports_studies:
+  - s14-diversification
+- key: hanschen2014early
+  doi: 10.1111/evo.12416
+  note: Early evolution of the genetic basis for soma in the Volvocaceae (regA-mediated specialization).
+  evidence_tier: comparative
+  supports_studies:
+  - s11-developmental-regulation
+- key: klein2017whole
+  doi: 10.1186/s12915-017-0450-y
+  note: Volvox carteri whole-transcriptome cell-type compartmentalization.
+  evidence_tier: comparative
+  supports_studies:
+  - s11-developmental-regulation
+- key: matt2018celltype
+  doi: 10.1534/g3.117.300253
+  note: Volvox carteri cell-type (germ/soma) transcriptomes; owner of GEO GSE104835.
+  evidence_tier: comparative
+  supports_studies:
+  - s11-developmental-regulation
+- key: jimenezmarin2024functional
+  doi: 10.1111/tpj.17081
+  note: Functional analysis of Volvox regA paralog rlsD; environmental growth regulation vs specialization.
+  evidence_tier: comparative
+  supports_studies:
+  - s11-developmental-regulation
+- key: koschwanez2011sucrose
+  doi: 10.1371/journal.pbio.1001122
+  note: Sucrose utilization as a model for the origin of undifferentiated multicellularity (public good).
+  evidence_tier: experimental
+  supports_studies:
+  - s10-cooperation
+- key: koschwanez2013improved
+  doi: 10.7554/eLife.00367
+  note: Improved use of a public good selects for undifferentiated multicellularity.
+  evidence_tier: experimental
+  supports_studies:
+  - s10-cooperation
+- key: maree2001how
+  doi: 10.1073/pnas.061535198
+  note: Dictyostelium CPM fruiting-body self-organization; signaling/migration/differentiation benchmark.
+  evidence_tier: model
+  supports_studies:
+  - s08-architecture
+  - s11-developmental-regulation
+- key: larson2020biophysical
+  doi: 10.1073/pnas.1909447117
+  note: Biophysical principles of choanoflagellate self-organization; geometry + ECM mechanics.
+  evidence_tier: experimental
+  supports_studies:
+  - s08-architecture
+- key: day2024morphological
+  doi: 10.1103/PhysRevX.14.011008
+  note: Morphological entanglement; topological mechanism for mechanical robustness beyond adhesion.
+  evidence_tier: theory
+  supports_studies:
+  - s08-architecture
+- key: narayanasamy2025metabolically
+  doi: 10.1126/sciadv.adr6399
+  note: Metabolically driven flows enable exponential growth; advection vs diffusion transport.
+  evidence_tier: experimental
+  supports_studies:
+  - s12-physiological-transport
+- key: tong2025genome
+  doi: 10.1038/s41586-025-08689-6
+  note: Genome duplication in a long-term multicellularity experiment; ploidy linked to cell shape.
+  evidence_tier: experimental
+  supports_studies:
+  - s08-architecture
+- key: wong2025oxygen
+  doi: 10.1371/journal.pbio.3002975
+  note: O2-binding proteins aid O2 diffusion; molecular transport innovation for collective life.
+  evidence_tier: experimental
+  supports_studies:
+  - s12-physiological-transport
+- key: cedenoperez2025cell
+  doi: 10.1101/2025.04.23.650085
+  note: Cell division timing shapes nascent organism morphology and size (bioRxiv preprint).
+  evidence_tier: preprint
+  supports_studies:
+  - s08-architecture
+- key: zhang2024yeast9
+  doi: 10.1038/s44320-024-00060-7
+  note: Yeast9 consensus genome-scale metabolic model for S. cerevisiae; executable metabolism.
+  evidence_tier: resource
+  supports_studies:
+  - s09-metabolic-scales
+  - s10-cooperation
 inputs:
   references:
   - morowitz2002emergence_multicellularity
@@ -247,6 +449,24 @@ inputs:
   - jacobeen2018cellular
   - brunet2017origin
   - fairclough2013premetazoan
+  - bozdag2021oxygen
+  - ratcliff2015origins
+  - pentz2023evolutionary
+  - pineau2024emergence
+  - hanschen2014early
+  - klein2017whole
+  - matt2018celltype
+  - jimenezmarin2024functional
+  - koschwanez2011sucrose
+  - koschwanez2013improved
+  - maree2001how
+  - larson2020biophysical
+  - day2024morphological
+  - narayanasamy2025metabolically
+  - tong2025genome
+  - wong2025oxygen
+  - cedenoperez2025cell
+  - zhang2024yeast9
   datasets:
   - name: Bozdag 2023 source data + code
     path: https://github.com/ozanbozdag/de_novo_evolution_of_macroscopic_multicellularity
@@ -260,34 +480,100 @@ inputs:
   - name: S. rosetta transcriptomes (single vs colonial cell types) — NCBI BioProject PRJNA62005
     path: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA62005
     supports_claims: []
+  - name: Herron 2019 Chlamydomonas predation (Dryad, CC0)
+    path: workspace/investigations/multicellularity/inputs/datasets/herron2019_chlamy_predation/dryad_53k345s.zip
+    license: CC0-1.0
+    sha256: 09282ac4
+    supports_studies:
+    - s02-ecological-selection
+    - s07-life-cycle
+    - s14-diversification
+  - name: Volvox carteri cell-type transcriptomes (GEO GSE104835, Matt & Umen 2018)
+    path: workspace/investigations/multicellularity/inputs/datasets/volvox_gse104835/
+    license: NCBI public
+    sha256: d76033be
+    supports_studies:
+    - s11-developmental-regulation
+    note: Comparative constraint (germ/soma), not yeast calibration.
+  - name: Bozdag 2021 oxygen source data (Nat Commun MOESM5, CC-BY)
+    path: workspace/investigations/multicellularity/inputs/datasets/bozdag2021_oxygen/41467_2021_23104_MOESM5_ESM.xlsx
+    license: CC-BY-4.0
+    sha256: 89f71907
+    supports_studies:
+    - s09-metabolic-scales
+  - name: SRA runinfo (PRJNA943273 WGD/MuLTEE, PRJNA907014 life cycles, PRJNA1064559 coexistence) — metadata
+      only
+    path: workspace/investigations/multicellularity/inputs/datasets/sra_metadata/
+    license: NCBI public
+    supports_studies:
+    - s08-architecture
+    - s07-life-cycle
+    - s14-diversification
+    note: Accession runinfo only; raw reads not downloaded.
+  - name: Yeast9 GEM v9.1.1 (SysBioChalmers, CC-BY) — reference only (not vendored)
+    path: https://github.com/SysBioChalmers/yeast-GEM
+    license: CC-BY-4.0
+    sha256: 30842b15
+    supports_studies:
+    - s09-metabolic-scales
+    - s10-cooperation
+    note: 11.57 MB SBML; fetch at build by version 9.1.1 + sha256 (see inputs/datasets/PROVENANCE.yaml).
+  - name: MuLTEE 2023 source data + code (GitHub, no license) — reference only
+    path: https://github.com/ozanbozdag/De_novo_evolution_of_macroscopic_multicellularity
+    license: none declared
+    sha256: 24827c20
+    supports_studies:
+    - s08-architecture
+    note: No license; audited not redistributed.
+  - name: Coexistence code+data (Ratcliff-Lab/coexistence-paper, no license) — reference only
+    path: https://github.com/Ratcliff-Lab/coexistence-paper
+    license: none declared
+    supports_studies:
+    - s14-diversification
   expert_docs:
   - name: From Cells to Organisms — Multicellularity Investigation Seed
     path: workspace/references/expert/multicellularity-investigation-seed.pdf
+  datasets_provenance: workspace/investigations/multicellularity/inputs/datasets/PROVENANCE.yaml
 expert_docs:
 - From Cells to Organisms — Multicellularity Investigation Seed
 scientific_argument:
-  main_claim: A major transition to multicellularity requires a sequence of separately measurable properties (formation, coordination, group reproduction, heritable group traits, collective adaptation) that can evolve in different orders; simulation under shared canonical states can bound which constraint combinations are sufficient versus necessary.
+  main_claim: A major transition to multicellularity is a SEQUENCE of separately measurable properties
+    (formation, coordination, group reproduction, heritable group traits, collective adaptation) that
+    can evolve in different orders; and the emergence of a collective level RECURSIVELY reshapes selection
+    on constituent cells, opening new evolutionary opportunities (cell shape -> larger bodies -> physiological
+    constraints -> transport / metabolic / developmental innovation). A shared, compositional multiscale
+    model can bound which mechanism combinations are sufficient, which are necessary under stated conditions,
+    and which are merely possible.
   evidence_for:
   - C1 Predation can favor groups (R4, experimental).
   - C3 Diffusion limits size (R3, R5 — physical premise + evidence).
   - C4 Mechanics permits macroscopic clusters (R5, direct yeast evidence).
   - C6 Life cycles sustain group selection (R2, R6 — theory + yeast data).
   evidence_against:
-  - C5 Gradients-initiate-specialization is a mechanistic hypothesis without a demonstrated non-regulated null.
-  - C7 Complexity-requires-integration rests on broad comparative inference and must avoid asserting a universal necessary pathway.
+  - C5 Gradients-initiate-specialization is a mechanistic hypothesis without a demonstrated non-regulated
+    null.
+  - C7 Complexity-requires-integration rests on broad comparative inference and must avoid asserting a
+    universal necessary pathway.
   key_figures:
   - workspace/studies/s01-formation/viz/formation-persistence.html
   - workspace/studies/s02-ecological-selection/viz/ecological-selection.html
   - workspace/studies/s03-transport-limits/viz/transport-size-optimum.html
   caveats:
-  - Reproducing multicellular phenotypes does not by itself establish the actual prehistoric sequence of evolutionary events. The program explicitly preserves the distinctions among possibility, sufficiency, necessity, and historical inference. S05 uses volvocine/cyanobacterial differentiation as qualitative comparison unless directly usable datasets are ingested; S06 does not imply historical reconstruction from present-day experiments.
+  - Reproducing multicellular phenotypes does not by itself establish the actual prehistoric sequence
+    of evolutionary events. The program explicitly preserves the distinctions among possibility, sufficiency,
+    necessity, and historical inference. S05 uses volvocine/cyanobacterial differentiation as qualitative
+    comparison unless directly usable datasets are ingested; S06 does not imply historical reconstruction
+    from present-day experiments.
+  - Cycle 1 (S01-S06) establishes computational feasibility only; its provisional passes are not empirical
+    validation. Cycle 2 claims require experimentally grounded calibration and held-out prediction.
   competing_frameworks:
   - name: Morowitz emergence framework
     relation: interpretive lens — emergence as successive constraint-crossings toward a new individual
   - name: De novo experimental evolution
     relation: empirical anchor — Ratcliff/Herron/Bozdag selection experiments as reproducible targets
   - name: Comparative phylogenetic origins
-    relation: comparative baseline — Knoll/Grosberg multiple-independent-origins framing; guards against a single necessary pathway
+    relation: comparative baseline — Knoll/Grosberg multiple-independent-origins framing; guards against
+      a single necessary pathway
   claims:
   - id: C1
     statement: Predation can favor groups.
@@ -372,3 +658,178 @@ narrative:
     - s04-morphomechanics
     - s05-differentiation
     - s06-individuality
+at_a_glance:
+- study: s01-formation
+  role: 'Null baseline: does clonal adhesion alone yield persistent groups? (feasibility: group fraction
+    0.67 vs 0.01 null)'
+- study: s02-ecological-selection
+  role: 'Does size-dependent ecological selection make groups fitter than unicells? (feasibility: advantage
+    +0.15 with selection, ~0 without)'
+- study: s03-transport-limits
+  role: 'Does diffusion/oxygen bound an optimal group size? (feasibility: advantage +0.12 at size 3.7,
+    -0.21 at 17)'
+- study: s04-morphomechanics
+  role: 'Does adhesion strength set cohesion vs fracture? (feasibility: strong adhesion preserves cohesion;
+    weak fractures)'
+- study: s05-differentiation
+  role: 'Does division of labor improve group performance? (feasibility: held-out viable biomass 285 vs
+    270 control)'
+- study: s06-individuality
+  role: 'Is group-level fitness heritable? (feasibility: held-out adhesion response +0.224 vs drift +0.101)'
+- study: s07-life-cycle
+  role: 'Cycle-02 (planned): can reproduction emerge from growth + adhesion + fracture without an imposed
+    schedule?'
+- study: s08-architecture
+  role: 'Cycle-02 (planned): can geometry and branch topology evolve robust bodies beyond adhesion alone?'
+- study: s09-metabolic-scales
+  role: 'Cycle-02 (planned): how does respiration vs fermentation (Yeast9 dFBA + O2) bound accessible
+    body size?'
+- study: s10-cooperation
+  role: 'Cycle-02 (planned): can local resource sharing (invertase public good) drive multicellularity
+    without external size selection?'
+- study: s11-developmental-regulation
+  role: 'Cycle-02 (planned): can environmental plasticity evolve into reliable developmental programs?'
+- study: s12-physiological-transport
+  role: 'Cycle-02 (planned): can geometry, O2-binding molecules or metabolic flows overcome transport
+    constraints?'
+- study: s13-individuality-conflict
+  role: 'Cycle-02 (planned): when does collective selection overcome selfish cellular selection? (Price
+    decomposition)'
+- study: s14-diversification
+  role: 'Cycle-02 (planned): does multicellularity create niches that support divergent evolutionary strategies?'
+cycle_02:
+  title: From Collectives to Organisms — the coevolution of form, function and individuality
+  proposed: '2026-12-06'
+  basis: From Cells to Organisms (viva-genesis claims investigation report, 1 Nov 2026) + a resource-and-plan
+    review (6 Dec 2026). Proposed studies and acceptance criteria are recommendations, not completed experiments.
+  central_question: Under what conditions do persistent cell collectives become integrated, self-reproducing
+    evolutionary individuals, and how does the emergence of a collective level of organization reshape
+    selection on its constituent cells?
+  strategy: Anchor the primary reconstruction in snowflake yeast, using volvocine algae, Chlamydomonas,
+    Dictyostelium and choanoflagellates as comparative systems. Build reusable processes and adapters,
+    calibrate to measurements, and challenge the integrated model with held-out interventions.
+  workstreams:
+  - name: Empirical grounding
+    deliverable: Linked papers, datasets and measurable benchmarks
+  - name: Model composition
+    deliverable: Autonomous growth, fracture, inheritance and spatial metabolism
+  - name: Discovery
+    deliverable: Competing hypotheses, discriminating experiments and quantified uncertainty
+  - name: Evolution
+    deliverable: Emergent reproduction, conflict and new levels of selection
+  baseline_corrections:
+  - Resolve the stale statement that no studies have run (S01-S06 ran as feasibility demonstrations).
+  - Stop failed runs from carrying passing study grades; separate execution status from the aggregate
+    statistical verdict.
+  - Resolve the S06 code-blocked / authored-passed gate divergence.
+  - Keep execution status, aggregate statistical verdict, empirical validation and investigation completeness
+    as separate axes.
+  recursive_principle: 'The emergence of a new level of biological organization creates new opportunities
+    and pressures for innovation at underlying levels: multicellularity selects for new cell shapes; those
+    shapes permit larger bodies; larger bodies create physiological constraints; those constraints create
+    opportunities for transport, metabolic and developmental innovation, and consequently change the dynamics
+    of evolution itself.'
+  emergent_opportunities:
+  - level: Independent cells
+    opportunity: Autonomous growth and reproduction
+  - level: Persistent collectives
+    opportunity: Ecological protection and shared resources
+  - level: Multicellular bodies
+    opportunity: Geometry, architecture and mechanical reproduction
+  - level: Integrated organisms
+    opportunity: Physiological transport and developmental specialization
+  - level: Evolutionary individuals
+    opportunity: Heritability, reproductive fitness and conflict mediation
+  - level: Evolutionary radiations
+    opportunity: New ecological niches and divergent strategies
+  competing_hypotheses:
+  - transition: Formation
+    alternatives: Protection vs cooperation
+    discriminating_test: Predation x public-good availability
+    studies:
+    - s02-ecological-selection
+    - s10-cooperation
+  - transition: Size
+    alternatives: Adhesion vs geometry vs metabolism
+    discriminating_test: Independent mutable-trait ablations
+    studies:
+    - s08-architecture
+    - s09-metabolic-scales
+  - transition: Differentiation
+    alternatives: Plasticity vs inherited regulation
+    discriminating_test: Perturbation across generations
+    studies:
+    - s11-developmental-regulation
+  - transition: Transport
+    alternatives: Diffusion vs facilitation vs advection
+    discriminating_test: Penetration and growth scaling
+    studies:
+    - s12-physiological-transport
+  - transition: Individuality
+    alternatives: Assortment vs bottleneck vs conflict suppression
+    discriminating_test: Selfish mutant invasion
+    studies:
+    - s13-individuality-conflict
+  - transition: Diversification
+    alternatives: Single optimum vs distinct niches
+    discriminating_test: Reciprocal invasion and resource shifts
+    studies:
+    - s14-diversification
+  execution_priority:
+  - order: 1
+    name: Empirical inventory
+    detail: MuLTEE, oxygen, clonal/aggregative and predation data; audit access and create held-out partitions.
+  - order: 2
+    name: Autonomous reproduction
+    detail: S07-S08 on a shared 3D mechanics + dynamic-lineage tracker.
+  - order: 3
+    name: Spatial metabolism
+    detail: S09 with Yeast9 and transport adapters.
+  - order: 4
+    name: Conflict
+    detail: S10 and S13 with actual cellular competition.
+  - order: 5
+    name: Development and transport
+    detail: S11-S12.
+  - order: 6
+    name: Diversification
+    detail: S14, after the reproductive and metabolic foundations are validated.
+  discovery_engine_requirements: Generate typed competing hypotheses and quantitative predictions BEFORE
+    execution. Store parameter provenance, model versions, seeds, uncertainty and calibration/validation
+    splits. Report effect sizes and intervals, failed runs separately from expected negative controls,
+    and explicit refutation or qualification. Require a discriminating prediction and an empirical mapping
+    before promoting a claim beyond feasibility.
+  compelling_result: A single composed model reproduces multiple independent experimental observations,
+    predicts held-out perturbations, and generates a new, testable explanation of how collective architecture
+    changes the evolutionary accessibility of physiological or developmental innovations — showing which
+    mechanisms are sufficient, which are necessary under specified conditions, and which are not identifiable
+    from available evidence.
+  immediate_next_action: Ingest the quantitative yeast datasets, build the evidence-to-observable inventory,
+    and launch S07 and S08 around a shared autonomous life-cycle model. Retain S01-S06 as feasibility
+    benchmarks, but do not treat their provisional acceptance as empirical validation.
+  architecture_ref: workspace/investigations/multicellularity/CYCLE02_BUILD_PLAN.md
+  evidence_to_observable:
+  - source: herron2019denovo + Dryad 53k345s
+    observable: propagule cell number / parent-progeny size / predation survival
+    study: s07-life-cycle, s02
+  - source: pentz2023evolutionary + SRA PRJNA907014
+    observable: clonal vs aggregative life-cycle reproduction
+    study: s07-life-cycle
+  - source: bozdag2023denovo (MuLTEE) + day2024morphological + tong2025genome + SRA PRJNA943273
+    observable: cluster size, branch entanglement, ploidy-shape link, mechanical robustness
+    study: s08-architecture
+  - source: bozdag2021oxygen (MOESM5) + zhang2024yeast9
+    observable: oxygen-dependent growth/size; dFBA uptake/secretion fluxes
+    study: s09-metabolic-scales
+  - source: koschwanez2011sucrose + koschwanez2013improved
+    observable: producer/cheater invasion fitness, public-good retention, assortment
+    study: s10-cooperation
+  - source: matt2018celltype (GSE104835) + hanschen2014early + jimenezmarin2024functional + klein2017whole
+    observable: germ/soma cell-type programs (comparative)
+    study: s11-developmental-regulation
+  - source: narayanasamy2025metabolically + wong2025oxygen
+    observable: metabolic flows / O2-binding facilitation; nutrient penetration, velocity fields
+    study: s12-physiological-transport
+  - source: pineau2024emergence (coexistence) + SRA PRJNA1064559
+    observable: lineage frequencies, frequency-dependent fitness, reciprocal invasion
+    study: s14-diversification

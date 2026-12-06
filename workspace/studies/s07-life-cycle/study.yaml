@@ -1,0 +1,68 @@
+schema_version: 4
+name: s07-life-cycle
+investigation: multicellularity
+simulator:
+  package: viva-genesis-sim
+  ref: 0.1.5
+  registry: git
+created: '2026-12-06'
+title: Emergence of a multicellular life cycle
+topic: multicellularity
+concept: emergence of multicellularity
+tags:
+- cycle-02
+- planned
+status: planned
+design_status: drafted
+simulation_status: not_run
+evaluation_status: not_evaluated
+gate_status: not_started
+question: Can reproduction arise from growth, adhesion and fracture without an imposed reproductive schedule?
+description: Compare clonal incomplete separation, aggregation, mechanical fragmentation and single-cell
+  bottlenecks. Track connected components with persistent lineage IDs; prevent numerical remerging from
+  being counted as reproduction. Run multiple complete life cycles. Anchor to Ratcliff 2015 and Pentz
+  2023.
+claim: ''
+parent_studies:
+- study: s01-formation
+  relation: builds-on
+behavior_tests:
+- name: s07-emergent-reproduction
+  classification: primary
+  gate_class: acceptance_criterion
+  description: Independent offspring grow and reproduce repeatedly; held-out size distributions and reproductive
+    timings agree with empirical uncertainty better than an imposed-fragmentation baseline.
+  measure: realized_group_heritability
+  pass_if:
+    op: '>'
+    value: 0.0
+  cites:
+  - ratcliff2015origins
+  - pentz2023evolutionary
+preregistered:
+  declared_before_runs: true
+  date: '2026-12-06'
+  criteria:
+  - test: s07-emergent-reproduction
+    prior: Independent offspring grow and reproduce repeatedly; held-out size distributions and reproductive
+      timings agree with empirical uncertainty better than an imposed-fragmentation baseline.
+observables:
+- parent_offspring_links
+- propagule_size
+- time_to_reproduction
+- independent_offspring_viability
+- realized_group_heritability
+baseline:
+- name: baseline
+  composite: viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle
+  note: 'PLANNED (Cycle-02): composite to be built in viva-genesis-sim; see the Cycle-02 build plan. Not
+    yet implemented or run.'
+variants: []
+visualizations:
+- name: life-cycle-propagule-distribution
+  status: stub
+  config:
+    title: Emergent life cycle — propagule-size and reproductive-timing distributions vs an imposed-fragmentation
+      baseline
+  note: Planned figure (Design stage) — to be wired to a renderer once the model runs.
+confidence: Planned

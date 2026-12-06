@@ -1,0 +1,67 @@
+schema_version: 4
+name: s14-diversification
+investigation: multicellularity
+simulator:
+  package: viva-genesis-sim
+  ref: 0.1.5
+  registry: git
+created: '2026-12-06'
+title: Ecological diversification after multicellularity
+topic: multicellularity
+concept: emergence of multicellularity
+tags:
+- cycle-02
+- planned
+status: planned
+design_status: drafted
+simulation_status: not_run
+evaluation_status: not_evaluated
+gate_status: not_started
+question: Does multicellularity create niches that support divergent evolutionary strategies?
+description: Simulate multiple competing, evolving cluster populations with growth-survival trade-offs,
+  shared resource fields and alternative architectures. Use the Bozdag 2024 coexistence experiment. Test
+  reciprocal invasion when rare and perturbations to resources and selection.
+claim: ''
+parent_studies:
+- study: s13-individuality-conflict
+  relation: builds-on
+- study: s02-ecological-selection
+  relation: builds-on
+behavior_tests:
+- name: s14-stable-coexistence
+  classification: primary
+  gate_class: acceptance_criterion
+  description: Predict coexistence or exclusion under held-out conditions; distinguish stable coexistence
+    from transient persistence using reciprocal invasion and long-run dynamics.
+  measure: reciprocal_invasion_when_rare
+  pass_if:
+    op: '>'
+    value: 0.0
+  cites:
+  - pineau2024emergence
+preregistered:
+  declared_before_runs: true
+  date: '2026-12-06'
+  criteria:
+  - test: s14-stable-coexistence
+    prior: Predict coexistence or exclusion under held-out conditions; distinguish stable coexistence
+      from transient persistence using reciprocal invasion and long-run dynamics.
+observables:
+- lineage_frequencies
+- frequency_dependent_fitness
+- niche_partitioning
+- morphology
+- persistence
+baseline:
+- name: baseline
+  composite: viva_genesis.composites.multicellularity_diversification.cluster_diversification
+  note: 'PLANNED (Cycle-02): composite to be built in viva-genesis-sim; see the Cycle-02 build plan. Not
+    yet implemented or run.'
+variants: []
+visualizations:
+- name: coexistence-reciprocal-invasion
+  status: stub
+  config:
+    title: Diversification — reciprocal-invasion-when-rare and lineage frequencies across competing architectures
+  note: Planned figure (Design stage) — to be wired to a renderer once the model runs.
+confidence: Planned
