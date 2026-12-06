@@ -74,8 +74,8 @@ if _env and Path(_env).is_dir():
     REPO = Path(_env)
 if REPO is None:
     REPO = _find_repo_root(Path.cwd().resolve())
-if REPO is None and Path('/Users/eranagmon/code/viva-genesis--claims').is_dir():
-    REPO = Path('/Users/eranagmon/code/viva-genesis--claims')
+if REPO is None and Path('/home/runner/work/viva-genesis/viva-genesis').is_dir():
+    REPO = Path('/home/runner/work/viva-genesis/viva-genesis')
 if REPO is None:
     REPO = Path.cwd()
 sys.path.insert(0, str(REPO))
@@ -1410,6 +1410,15 @@ if RERUN:
 else:
     print("RERUN=False — not re-simulating.")
 
+# ### Visualizations
+#
+# _Results are shown by the figures below, produced by the run above._
+
+# **enclosure-vs-lysis**
+
+# enclosure-vs-lysis
+_save_viz('mw-s1-wall-rupture-deformability-tradeoff', 'enclosure-vs-lysis', _render_one('html:workspace/studies/mw-s1-wall-rupture-deformability-tradeoff/viz/enclosure-vs-lysis.html', {'title': 'Enclosure is achievable but not low-lysis-safe — two separable hurdles'}, RUNS_DB, STUDY_YAML))
+
 # ### Acceptance criteria
 #
 # _Pre-registered checks (criteria/thresholds only — run the cells above to evaluate them)._
@@ -1482,6 +1491,15 @@ if RERUN:
 else:
     print("RERUN=False — not re-simulating.")
 
+# ### Visualizations
+#
+# _Results are shown by the figures below, produced by the run above._
+
+# **emergent-exchange-benefit**
+
+# emergent-exchange-benefit
+_save_viz('mw-s3-emergent-capability-vs-additive-benefit', 'emergent-exchange-benefit', _render_one('html:workspace/studies/mw-s3-emergent-capability-vs-additive-benefit/viz/emergent-exchange-benefit.html', {'title': 'A realized bidirectional exchange benefit — Liebig-limited mutual benefit over time'}, RUNS_DB, STUDY_YAML))
+
 # ### Acceptance criteria
 #
 # _Pre-registered checks (criteria/thresholds only — run the cells above to evaluate them)._
@@ -1553,6 +1571,15 @@ if RERUN:
         print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
 else:
     print("RERUN=False — not re-simulating.")
+
+# ### Visualizations
+#
+# _Results are shown by the figures below, produced by the run above._
+
+# **retention-under-conflict**
+
+# retention-under-conflict
+_save_viz('mw-s5-division-sync-and-conflict-suppression', 'retention-under-conflict', _render_one('html:workspace/studies/mw-s5-division-sync-and-conflict-suppression/viz/retention-under-conflict.html', {'title': 'Faithful co-inheritance retained — symbiont-bearing fraction vs the majority bound'}, RUNS_DB, STUDY_YAML))
 
 # ### Acceptance criteria
 #
