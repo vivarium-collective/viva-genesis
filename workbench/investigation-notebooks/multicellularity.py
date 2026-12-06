@@ -72,8 +72,8 @@ if _env and Path(_env).is_dir():
     REPO = Path(_env)
 if REPO is None:
     REPO = _find_repo_root(Path.cwd().resolve())
-if REPO is None and Path('/Users/eranagmon/code/viva-genesis--claims').is_dir():
-    REPO = Path('/Users/eranagmon/code/viva-genesis--claims')
+if REPO is None and Path('/home/runner/work/viva-genesis/viva-genesis').is_dir():
+    REPO = Path('/home/runner/work/viva-genesis/viva-genesis')
 if REPO is None:
     REPO = Path.cwd()
 sys.path.insert(0, str(REPO))
@@ -879,6 +879,591 @@ _save_viz('s06-individuality', 'individuality', _render_one('local:Individuality
 # | --- | --- | --- |
 # | between-group-heritable-fitness-stable _(primary)_ |  |  |
 
+# ## Study: Emergence of a multicellular life cycle (`s07-life-cycle`)
+#
+# **Question.** Can reproduction arise from growth, adhesion and fracture without an imposed reproductive schedule?
+
+# ### Parameters
+#
+# | simulation | composite | steps | params |
+# | --- | --- | --- | --- |
+# | `baseline` | `viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle` | 0 | — |
+
+# ### The model & its parameters
+#
+# Each composite is a process-bigraph *document* — named processes wired by `inputs`/`outputs` ports over shared stores. Below, each composite shows what it does, then a **parameter cell** with its tunable knobs (the current default and what each one means). Edit any value, then re-run the **Run** section to rebuild and re-simulate with your changes.
+
+# **Composite `viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle`** — `spec_viva_genesis_composites_multicellularity_life_cycle_multicellularity_life_cycle` (materialized from its `@composite_generator`)
+
+spec_viva_genesis_composites_multicellularity_life_cycle_multicellularity_life_cycle = materialize_composite('viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle')
+describe_spec(spec_viva_genesis_composites_multicellularity_life_cycle_multicellularity_life_cycle)
+
+# === Edit parameters for this composite, then run the Run cell ===
+# ov_viva_genesis_composites_multicellularity_life_cycle_multicellularity_life_cycle maps each tunable parameter to its current value (the generator's
+# defaults). Edit any entry; the Run cell rebuilds the composite with it.
+ov_viva_genesis_composites_multicellularity_life_cycle_multicellularity_life_cycle = dict(spec_viva_genesis_composites_multicellularity_life_cycle_multicellularity_life_cycle['_overrides'])
+import json as _json; print(_json.dumps(ov_viva_genesis_composites_multicellularity_life_cycle_multicellularity_life_cycle, indent=2, default=str))
+# e.g.:  ov_viva_genesis_composites_multicellularity_life_cycle_multicellularity_life_cycle['<parameter>'] = <value>
+
+# ### Run
+#
+# _Set `STEPS`, then run. Each composite is built live from its (edited) spec above and run; a composite whose module processes aren't implemented yet reports the error instead of crashing. Set `RERUN = False` to skip re-simulating._
+
+# === Study: s07-life-cycle ===
+STUDY = 's07-life-cycle'
+STUDY_DIR = REPO / 'workspace/studies' / STUDY
+STUDY_YAML = str(STUDY_DIR / "study.yaml")
+RUNS_DB = str(STUDY_DIR / "runs.db")
+
+# This study has no *recorded* runs yet. RERUN builds its declared
+# composite(s) live and runs them; a composite whose module processes
+# are not implemented yet reports the error instead of crashing.
+STEPS_baseline = 100
+INTERVAL_baseline = 1.0
+
+if RERUN:
+    from process_bigraph import Composite
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_multicellularity_life_cycle_multicellularity_life_cycle if 'ov_viva_genesis_composites_multicellularity_life_cycle_multicellularity_life_cycle' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_multicellularity_life_cycle_multicellularity_life_cycle = materialize_composite('viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_multicellularity_life_cycle_multicellularity_life_cycle['state']}, core=core)
+            _comp.run(STEPS_baseline)
+        print('ran', 'baseline', f'(viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle) for', STEPS_baseline, 'steps')
+    except Exception as _e:
+        print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+else:
+    print("RERUN=False — not re-simulating.")
+
+# ### Visualizations
+#
+# _Results are shown by the figures below, produced by the run above._
+
+# **life-cycle-propagule-distribution**
+
+# life-cycle-propagule-distribution
+_save_viz('s07-life-cycle', 'life-cycle-propagule-distribution', _render_one('', {'title': 'Emergent life cycle — propagule-size and reproductive-timing distributions vs an imposed-fragmentation baseline'}, RUNS_DB, STUDY_YAML))
+
+# ### Acceptance criteria
+#
+# _Pre-registered checks (criteria/thresholds only — run the cells above to evaluate them)._
+#
+# | test | measures | passes if |
+# | --- | --- | --- |
+# | s07-emergent-reproduction _(primary)_ | realized_group_heritability | op > value 0.0 |
+
+# ## Study: Evolution of multicellular architecture (`s08-architecture`)
+#
+# **Question.** Can selection evolve robust bodies through cell shape and branch topology rather than adhesion alone?
+
+# ### Parameters
+#
+# | simulation | composite | steps | params |
+# | --- | --- | --- | --- |
+# | `baseline` | `viva_genesis.composites.multicellularity_architecture.multicellularity_architecture_3d` | 0 | — |
+
+# ### The model & its parameters
+#
+# Each composite is a process-bigraph *document* — named processes wired by `inputs`/`outputs` ports over shared stores. Below, each composite shows what it does, then a **parameter cell** with its tunable knobs (the current default and what each one means). Edit any value, then re-run the **Run** section to rebuild and re-simulate with your changes.
+
+# **Composite `viva_genesis.composites.multicellularity_architecture.multicellularity_architecture_3d`** — `spec_viva_genesis_composites_multicellularity_architecture_multicellularity_architecture_3d` (materialized from its `@composite_generator`)
+
+spec_viva_genesis_composites_multicellularity_architecture_multicellularity_architecture_3d = materialize_composite('viva_genesis.composites.multicellularity_architecture.multicellularity_architecture_3d')
+describe_spec(spec_viva_genesis_composites_multicellularity_architecture_multicellularity_architecture_3d)
+
+# === Edit parameters for this composite, then run the Run cell ===
+# ov_viva_genesis_composites_multicellularity_architecture_multicellularity_architecture_3d maps each tunable parameter to its current value (the generator's
+# defaults). Edit any entry; the Run cell rebuilds the composite with it.
+ov_viva_genesis_composites_multicellularity_architecture_multicellularity_architecture_3d = dict(spec_viva_genesis_composites_multicellularity_architecture_multicellularity_architecture_3d['_overrides'])
+import json as _json; print(_json.dumps(ov_viva_genesis_composites_multicellularity_architecture_multicellularity_architecture_3d, indent=2, default=str))
+# e.g.:  ov_viva_genesis_composites_multicellularity_architecture_multicellularity_architecture_3d['<parameter>'] = <value>
+
+# ### Run
+#
+# _Set `STEPS`, then run. Each composite is built live from its (edited) spec above and run; a composite whose module processes aren't implemented yet reports the error instead of crashing. Set `RERUN = False` to skip re-simulating._
+
+# === Study: s08-architecture ===
+STUDY = 's08-architecture'
+STUDY_DIR = REPO / 'workspace/studies' / STUDY
+STUDY_YAML = str(STUDY_DIR / "study.yaml")
+RUNS_DB = str(STUDY_DIR / "runs.db")
+
+# This study has no *recorded* runs yet. RERUN builds its declared
+# composite(s) live and runs them; a composite whose module processes
+# are not implemented yet reports the error instead of crashing.
+STEPS_baseline = 100
+INTERVAL_baseline = 1.0
+
+if RERUN:
+    from process_bigraph import Composite
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_multicellularity_architecture_multicellularity_architecture_3d if 'ov_viva_genesis_composites_multicellularity_architecture_multicellularity_architecture_3d' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_multicellularity_architecture_multicellularity_architecture_3d = materialize_composite('viva_genesis.composites.multicellularity_architecture.multicellularity_architecture_3d', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_multicellularity_architecture_multicellularity_architecture_3d['state']}, core=core)
+            _comp.run(STEPS_baseline)
+        print('ran', 'baseline', f'(viva_genesis.composites.multicellularity_architecture.multicellularity_architecture_3d) for', STEPS_baseline, 'steps')
+    except Exception as _e:
+        print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+else:
+    print("RERUN=False — not re-simulating.")
+
+# ### Visualizations
+#
+# _Results are shown by the figures below, produced by the run above._
+
+# **architecture-size-mechanics**
+
+# architecture-size-mechanics
+_save_viz('s08-architecture', 'architecture-size-mechanics', _render_one('', {'title': '3D architecture — held-out cluster size and force-displacement, geometry-enabled vs adhesion-only'}, RUNS_DB, STUDY_YAML))
+
+# ### Acceptance criteria
+#
+# _Pre-registered checks (criteria/thresholds only — run the cells above to evaluate them)._
+#
+# | test | measures | passes if |
+# | --- | --- | --- |
+# | s08-geometry-beats-adhesion _(primary)_ | geometry_vs_adhesion_size_gain | op > value 0.0 |
+
+# ## Study: Metabolic transitions across scales (`s09-metabolic-scales`)
+#
+# **Question.** How does respiration versus fermentation change the accessibility of large multicellular bodies?
+
+# ### Parameters
+#
+# | simulation | composite | steps | params |
+# | --- | --- | --- | --- |
+# | `baseline` | `viva_genesis.composites.multicellularity_metabolism.yeast9_spatial_dfba` | 0 | — |
+
+# ### The model & its parameters
+#
+# Each composite is a process-bigraph *document* — named processes wired by `inputs`/`outputs` ports over shared stores. Below, each composite shows what it does, then a **parameter cell** with its tunable knobs (the current default and what each one means). Edit any value, then re-run the **Run** section to rebuild and re-simulate with your changes.
+
+# **Composite `viva_genesis.composites.multicellularity_metabolism.yeast9_spatial_dfba`** — `spec_viva_genesis_composites_multicellularity_metabolism_yeast9_spatial_dfba` (materialized from its `@composite_generator`)
+
+spec_viva_genesis_composites_multicellularity_metabolism_yeast9_spatial_dfba = materialize_composite('viva_genesis.composites.multicellularity_metabolism.yeast9_spatial_dfba')
+describe_spec(spec_viva_genesis_composites_multicellularity_metabolism_yeast9_spatial_dfba)
+
+# === Edit parameters for this composite, then run the Run cell ===
+# ov_viva_genesis_composites_multicellularity_metabolism_yeast9_spatial_dfba maps each tunable parameter to its current value (the generator's
+# defaults). Edit any entry; the Run cell rebuilds the composite with it.
+ov_viva_genesis_composites_multicellularity_metabolism_yeast9_spatial_dfba = dict(spec_viva_genesis_composites_multicellularity_metabolism_yeast9_spatial_dfba['_overrides'])
+import json as _json; print(_json.dumps(ov_viva_genesis_composites_multicellularity_metabolism_yeast9_spatial_dfba, indent=2, default=str))
+# e.g.:  ov_viva_genesis_composites_multicellularity_metabolism_yeast9_spatial_dfba['<parameter>'] = <value>
+
+# ### Run
+#
+# _Set `STEPS`, then run. Each composite is built live from its (edited) spec above and run; a composite whose module processes aren't implemented yet reports the error instead of crashing. Set `RERUN = False` to skip re-simulating._
+
+# === Study: s09-metabolic-scales ===
+STUDY = 's09-metabolic-scales'
+STUDY_DIR = REPO / 'workspace/studies' / STUDY
+STUDY_YAML = str(STUDY_DIR / "study.yaml")
+RUNS_DB = str(STUDY_DIR / "runs.db")
+
+# This study has no *recorded* runs yet. RERUN builds its declared
+# composite(s) live and runs them; a composite whose module processes
+# are not implemented yet reports the error instead of crashing.
+STEPS_baseline = 100
+INTERVAL_baseline = 1.0
+
+if RERUN:
+    from process_bigraph import Composite
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_multicellularity_metabolism_yeast9_spatial_dfba if 'ov_viva_genesis_composites_multicellularity_metabolism_yeast9_spatial_dfba' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_multicellularity_metabolism_yeast9_spatial_dfba = materialize_composite('viva_genesis.composites.multicellularity_metabolism.yeast9_spatial_dfba', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_multicellularity_metabolism_yeast9_spatial_dfba['state']}, core=core)
+            _comp.run(STEPS_baseline)
+        print('ran', 'baseline', f'(viva_genesis.composites.multicellularity_metabolism.yeast9_spatial_dfba) for', STEPS_baseline, 'steps')
+    except Exception as _e:
+        print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+else:
+    print("RERUN=False — not re-simulating.")
+
+# ### Visualizations
+#
+# _Results are shown by the figures below, produced by the run above._
+
+# **oxygen-size-accessibility**
+
+# oxygen-size-accessibility
+_save_viz('s09-metabolic-scales', 'oxygen-size-accessibility', _render_one('', {'title': 'Metabolic scales — viable size vs oxygen (anaerobic/intermediate/high), dFBA vs diffusion-only'}, RUNS_DB, STUDY_YAML))
+
+# ### Acceptance criteria
+#
+# _Pre-registered checks (criteria/thresholds only — run the cells above to evaluate them)._
+#
+# | test | measures | passes if |
+# | --- | --- | --- |
+# | s09-oxygen-size-trend _(primary)_ | oxygen_dependent_size_trend_reproduced | op >= value 0.5 |
+
+# ## Study: Metabolic cooperation and cellular conflict (`s10-cooperation`)
+#
+# **Question.** Can local resource sharing drive multicellularity without external size selection?
+
+# ### Parameters
+#
+# | simulation | composite | steps | params |
+# | --- | --- | --- | --- |
+# | `baseline` | `viva_genesis.composites.multicellularity_cooperation.invertase_public_good` | 0 | — |
+
+# ### The model & its parameters
+#
+# Each composite is a process-bigraph *document* — named processes wired by `inputs`/`outputs` ports over shared stores. Below, each composite shows what it does, then a **parameter cell** with its tunable knobs (the current default and what each one means). Edit any value, then re-run the **Run** section to rebuild and re-simulate with your changes.
+
+# **Composite `viva_genesis.composites.multicellularity_cooperation.invertase_public_good`** — `spec_viva_genesis_composites_multicellularity_cooperation_invertase_public_good` (materialized from its `@composite_generator`)
+
+spec_viva_genesis_composites_multicellularity_cooperation_invertase_public_good = materialize_composite('viva_genesis.composites.multicellularity_cooperation.invertase_public_good')
+describe_spec(spec_viva_genesis_composites_multicellularity_cooperation_invertase_public_good)
+
+# === Edit parameters for this composite, then run the Run cell ===
+# ov_viva_genesis_composites_multicellularity_cooperation_invertase_public_good maps each tunable parameter to its current value (the generator's
+# defaults). Edit any entry; the Run cell rebuilds the composite with it.
+ov_viva_genesis_composites_multicellularity_cooperation_invertase_public_good = dict(spec_viva_genesis_composites_multicellularity_cooperation_invertase_public_good['_overrides'])
+import json as _json; print(_json.dumps(ov_viva_genesis_composites_multicellularity_cooperation_invertase_public_good, indent=2, default=str))
+# e.g.:  ov_viva_genesis_composites_multicellularity_cooperation_invertase_public_good['<parameter>'] = <value>
+
+# ### Run
+#
+# _Set `STEPS`, then run. Each composite is built live from its (edited) spec above and run; a composite whose module processes aren't implemented yet reports the error instead of crashing. Set `RERUN = False` to skip re-simulating._
+
+# === Study: s10-cooperation ===
+STUDY = 's10-cooperation'
+STUDY_DIR = REPO / 'workspace/studies' / STUDY
+STUDY_YAML = str(STUDY_DIR / "study.yaml")
+RUNS_DB = str(STUDY_DIR / "runs.db")
+
+# This study has no *recorded* runs yet. RERUN builds its declared
+# composite(s) live and runs them; a composite whose module processes
+# are not implemented yet reports the error instead of crashing.
+STEPS_baseline = 100
+INTERVAL_baseline = 1.0
+
+if RERUN:
+    from process_bigraph import Composite
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_multicellularity_cooperation_invertase_public_good if 'ov_viva_genesis_composites_multicellularity_cooperation_invertase_public_good' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_multicellularity_cooperation_invertase_public_good = materialize_composite('viva_genesis.composites.multicellularity_cooperation.invertase_public_good', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_multicellularity_cooperation_invertase_public_good['state']}, core=core)
+            _comp.run(STEPS_baseline)
+        print('ran', 'baseline', f'(viva_genesis.composites.multicellularity_cooperation.invertase_public_good) for', STEPS_baseline, 'steps')
+    except Exception as _e:
+        print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+else:
+    print("RERUN=False — not re-simulating.")
+
+# ### Visualizations
+#
+# _Results are shown by the figures below, produced by the run above._
+
+# **public-good-assortment**
+
+# public-good-assortment
+_save_viz('s10-cooperation', 'public-good-assortment', _render_one('', {'title': 'Public-good cooperation — cooperator vs cheater invasion fitness across assortment / nutrient regimes'}, RUNS_DB, STUDY_YAML))
+
+# ### Acceptance criteria
+#
+# _Pre-registered checks (criteria/thresholds only — run the cells above to evaluate them)._
+#
+# | test | measures | passes if |
+# | --- | --- | --- |
+# | s10-cooperation-without-predation _(primary)_ | cooperator_advantage_without_predation | op > value 0.0 |
+
+# ## Study: Emergence of developmental regulation (`s11-developmental-regulation`)
+#
+# **Question.** Can environmental plasticity evolve into reliable developmental programs?
+
+# ### Parameters
+#
+# | simulation | composite | steps | params |
+# | --- | --- | --- | --- |
+# | `baseline` | `viva_genesis.composites.multicellularity_development.fate_regulation` | 0 | — |
+
+# ### The model & its parameters
+#
+# Each composite is a process-bigraph *document* — named processes wired by `inputs`/`outputs` ports over shared stores. Below, each composite shows what it does, then a **parameter cell** with its tunable knobs (the current default and what each one means). Edit any value, then re-run the **Run** section to rebuild and re-simulate with your changes.
+
+# **Composite `viva_genesis.composites.multicellularity_development.fate_regulation`** — `spec_viva_genesis_composites_multicellularity_development_fate_regulation` (materialized from its `@composite_generator`)
+
+spec_viva_genesis_composites_multicellularity_development_fate_regulation = materialize_composite('viva_genesis.composites.multicellularity_development.fate_regulation')
+describe_spec(spec_viva_genesis_composites_multicellularity_development_fate_regulation)
+
+# === Edit parameters for this composite, then run the Run cell ===
+# ov_viva_genesis_composites_multicellularity_development_fate_regulation maps each tunable parameter to its current value (the generator's
+# defaults). Edit any entry; the Run cell rebuilds the composite with it.
+ov_viva_genesis_composites_multicellularity_development_fate_regulation = dict(spec_viva_genesis_composites_multicellularity_development_fate_regulation['_overrides'])
+import json as _json; print(_json.dumps(ov_viva_genesis_composites_multicellularity_development_fate_regulation, indent=2, default=str))
+# e.g.:  ov_viva_genesis_composites_multicellularity_development_fate_regulation['<parameter>'] = <value>
+
+# ### Run
+#
+# _Set `STEPS`, then run. Each composite is built live from its (edited) spec above and run; a composite whose module processes aren't implemented yet reports the error instead of crashing. Set `RERUN = False` to skip re-simulating._
+
+# === Study: s11-developmental-regulation ===
+STUDY = 's11-developmental-regulation'
+STUDY_DIR = REPO / 'workspace/studies' / STUDY
+STUDY_YAML = str(STUDY_DIR / "study.yaml")
+RUNS_DB = str(STUDY_DIR / "runs.db")
+
+# This study has no *recorded* runs yet. RERUN builds its declared
+# composite(s) live and runs them; a composite whose module processes
+# are not implemented yet reports the error instead of crashing.
+STEPS_baseline = 100
+INTERVAL_baseline = 1.0
+
+if RERUN:
+    from process_bigraph import Composite
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_multicellularity_development_fate_regulation if 'ov_viva_genesis_composites_multicellularity_development_fate_regulation' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_multicellularity_development_fate_regulation = materialize_composite('viva_genesis.composites.multicellularity_development.fate_regulation', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_multicellularity_development_fate_regulation['state']}, core=core)
+            _comp.run(STEPS_baseline)
+        print('ran', 'baseline', f'(viva_genesis.composites.multicellularity_development.fate_regulation) for', STEPS_baseline, 'steps')
+    except Exception as _e:
+        print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+else:
+    print("RERUN=False — not re-simulating.")
+
+# ### Visualizations
+#
+# _Results are shown by the figures below, produced by the run above._
+
+# **fate-regulation-vs-controls**
+
+# fate-regulation-vs-controls
+_save_viz('s11-developmental-regulation', 'fate-regulation-vs-controls', _render_one('', {'title': 'Developmental regulation — reproductive fitness of evolved fate vs no-fate / random-fate controls across environments'}, RUNS_DB, STUDY_YAML))
+
+# ### Acceptance criteria
+#
+# _Pre-registered checks (criteria/thresholds only — run the cells above to evaluate them)._
+#
+# | test | measures | passes if |
+# | --- | --- | --- |
+# | s11-evolved-fate-beats-controls _(primary)_ | evolved_fate_fitness_gain | op > value 0.0 |
+
+# ## Study: Emergence of physiological transport (`s12-physiological-transport`)
+#
+# **Question.** Can geometry, oxygen-binding molecules or metabolically generated flows overcome transport constraints?
+
+# ### Parameters
+#
+# | simulation | composite | steps | params |
+# | --- | --- | --- | --- |
+# | `baseline` | `viva_genesis.composites.multicellularity_transport.physiological_transport` | 0 | — |
+
+# ### The model & its parameters
+#
+# Each composite is a process-bigraph *document* — named processes wired by `inputs`/`outputs` ports over shared stores. Below, each composite shows what it does, then a **parameter cell** with its tunable knobs (the current default and what each one means). Edit any value, then re-run the **Run** section to rebuild and re-simulate with your changes.
+
+# **Composite `viva_genesis.composites.multicellularity_transport.physiological_transport`** — `spec_viva_genesis_composites_multicellularity_transport_physiological_transport` (materialized from its `@composite_generator`)
+
+spec_viva_genesis_composites_multicellularity_transport_physiological_transport = materialize_composite('viva_genesis.composites.multicellularity_transport.physiological_transport')
+describe_spec(spec_viva_genesis_composites_multicellularity_transport_physiological_transport)
+
+# === Edit parameters for this composite, then run the Run cell ===
+# ov_viva_genesis_composites_multicellularity_transport_physiological_transport maps each tunable parameter to its current value (the generator's
+# defaults). Edit any entry; the Run cell rebuilds the composite with it.
+ov_viva_genesis_composites_multicellularity_transport_physiological_transport = dict(spec_viva_genesis_composites_multicellularity_transport_physiological_transport['_overrides'])
+import json as _json; print(_json.dumps(ov_viva_genesis_composites_multicellularity_transport_physiological_transport, indent=2, default=str))
+# e.g.:  ov_viva_genesis_composites_multicellularity_transport_physiological_transport['<parameter>'] = <value>
+
+# ### Run
+#
+# _Set `STEPS`, then run. Each composite is built live from its (edited) spec above and run; a composite whose module processes aren't implemented yet reports the error instead of crashing. Set `RERUN = False` to skip re-simulating._
+
+# === Study: s12-physiological-transport ===
+STUDY = 's12-physiological-transport'
+STUDY_DIR = REPO / 'workspace/studies' / STUDY
+STUDY_YAML = str(STUDY_DIR / "study.yaml")
+RUNS_DB = str(STUDY_DIR / "runs.db")
+
+# This study has no *recorded* runs yet. RERUN builds its declared
+# composite(s) live and runs them; a composite whose module processes
+# are not implemented yet reports the error instead of crashing.
+STEPS_baseline = 100
+INTERVAL_baseline = 1.0
+
+if RERUN:
+    from process_bigraph import Composite
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_multicellularity_transport_physiological_transport if 'ov_viva_genesis_composites_multicellularity_transport_physiological_transport' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_multicellularity_transport_physiological_transport = materialize_composite('viva_genesis.composites.multicellularity_transport.physiological_transport', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_multicellularity_transport_physiological_transport['state']}, core=core)
+            _comp.run(STEPS_baseline)
+        print('ran', 'baseline', f'(viva_genesis.composites.multicellularity_transport.physiological_transport) for', STEPS_baseline, 'steps')
+    except Exception as _e:
+        print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+else:
+    print("RERUN=False — not re-simulating.")
+
+# ### Visualizations
+#
+# _Results are shown by the figures below, produced by the run above._
+
+# **transport-mechanisms**
+
+# transport-mechanisms
+_save_viz('s12-physiological-transport', 'transport-mechanisms', _render_one('', {'title': 'Physiological transport — nutrient penetration and growth scaling for diffusion vs facilitation vs advection'}, RUNS_DB, STUDY_YAML))
+
+# ### Acceptance criteria
+#
+# _Pre-registered checks (criteria/thresholds only — run the cells above to evaluate them)._
+#
+# | test | measures | passes if |
+# | --- | --- | --- |
+# | s12-transport-overcomes-constraint _(primary)_ | transport_mechanism_growth_gain | op > value 0.0 |
+
+# ## Study: Evolutionary individuality under conflict (`s13-individuality-conflict`)
+#
+# **Question.** When does collective selection overcome selfish cellular selection?
+
+# ### Parameters
+#
+# | simulation | composite | steps | params |
+# | --- | --- | --- | --- |
+# | `baseline` | `viva_genesis.composites.multicellularity_individuality.individuality_conflict` | 0 | — |
+
+# ### The model & its parameters
+#
+# Each composite is a process-bigraph *document* — named processes wired by `inputs`/`outputs` ports over shared stores. Below, each composite shows what it does, then a **parameter cell** with its tunable knobs (the current default and what each one means). Edit any value, then re-run the **Run** section to rebuild and re-simulate with your changes.
+
+# **Composite `viva_genesis.composites.multicellularity_individuality.individuality_conflict`** — `spec_viva_genesis_composites_multicellularity_individuality_individuality_conflict` (materialized from its `@composite_generator`)
+
+spec_viva_genesis_composites_multicellularity_individuality_individuality_conflict = materialize_composite('viva_genesis.composites.multicellularity_individuality.individuality_conflict')
+describe_spec(spec_viva_genesis_composites_multicellularity_individuality_individuality_conflict)
+
+# === Edit parameters for this composite, then run the Run cell ===
+# ov_viva_genesis_composites_multicellularity_individuality_individuality_conflict maps each tunable parameter to its current value (the generator's
+# defaults). Edit any entry; the Run cell rebuilds the composite with it.
+ov_viva_genesis_composites_multicellularity_individuality_individuality_conflict = dict(spec_viva_genesis_composites_multicellularity_individuality_individuality_conflict['_overrides'])
+import json as _json; print(_json.dumps(ov_viva_genesis_composites_multicellularity_individuality_individuality_conflict, indent=2, default=str))
+# e.g.:  ov_viva_genesis_composites_multicellularity_individuality_individuality_conflict['<parameter>'] = <value>
+
+# ### Run
+#
+# _Set `STEPS`, then run. Each composite is built live from its (edited) spec above and run; a composite whose module processes aren't implemented yet reports the error instead of crashing. Set `RERUN = False` to skip re-simulating._
+
+# === Study: s13-individuality-conflict ===
+STUDY = 's13-individuality-conflict'
+STUDY_DIR = REPO / 'workspace/studies' / STUDY
+STUDY_YAML = str(STUDY_DIR / "study.yaml")
+RUNS_DB = str(STUDY_DIR / "runs.db")
+
+# This study has no *recorded* runs yet. RERUN builds its declared
+# composite(s) live and runs them; a composite whose module processes
+# are not implemented yet reports the error instead of crashing.
+STEPS_baseline = 100
+INTERVAL_baseline = 1.0
+
+if RERUN:
+    from process_bigraph import Composite
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_multicellularity_individuality_individuality_conflict if 'ov_viva_genesis_composites_multicellularity_individuality_individuality_conflict' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_multicellularity_individuality_individuality_conflict = materialize_composite('viva_genesis.composites.multicellularity_individuality.individuality_conflict', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_multicellularity_individuality_individuality_conflict['state']}, core=core)
+            _comp.run(STEPS_baseline)
+        print('ran', 'baseline', f'(viva_genesis.composites.multicellularity_individuality.individuality_conflict) for', STEPS_baseline, 'steps')
+    except Exception as _e:
+        print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+else:
+    print("RERUN=False — not re-simulating.")
+
+# ### Visualizations
+#
+# _Results are shown by the figures below, produced by the run above._
+
+# **price-decomposition**
+
+# price-decomposition
+_save_viz('s13-individuality-conflict', 'price-decomposition', _render_one('', {'title': 'Individuality under conflict — within- vs between-group Price terms and net trait change across relatedness / bottleneck'}, RUNS_DB, STUDY_YAML))
+
+# ### Acceptance criteria
+#
+# _Pre-registered checks (criteria/thresholds only — run the cells above to evaluate them)._
+#
+# | test | measures | passes if |
+# | --- | --- | --- |
+# | s13-group-selection-overcomes-conflict _(primary)_ | between_group_price_term | op > value 0.0 |
+
+# ## Study: Ecological diversification after multicellularity (`s14-diversification`)
+#
+# **Question.** Does multicellularity create niches that support divergent evolutionary strategies?
+
+# ### Parameters
+#
+# | simulation | composite | steps | params |
+# | --- | --- | --- | --- |
+# | `baseline` | `viva_genesis.composites.multicellularity_diversification.cluster_diversification` | 0 | — |
+
+# ### The model & its parameters
+#
+# Each composite is a process-bigraph *document* — named processes wired by `inputs`/`outputs` ports over shared stores. Below, each composite shows what it does, then a **parameter cell** with its tunable knobs (the current default and what each one means). Edit any value, then re-run the **Run** section to rebuild and re-simulate with your changes.
+
+# **Composite `viva_genesis.composites.multicellularity_diversification.cluster_diversification`** — `spec_viva_genesis_composites_multicellularity_diversification_cluster_diversification` (materialized from its `@composite_generator`)
+
+spec_viva_genesis_composites_multicellularity_diversification_cluster_diversification = materialize_composite('viva_genesis.composites.multicellularity_diversification.cluster_diversification')
+describe_spec(spec_viva_genesis_composites_multicellularity_diversification_cluster_diversification)
+
+# === Edit parameters for this composite, then run the Run cell ===
+# ov_viva_genesis_composites_multicellularity_diversification_cluster_diversification maps each tunable parameter to its current value (the generator's
+# defaults). Edit any entry; the Run cell rebuilds the composite with it.
+ov_viva_genesis_composites_multicellularity_diversification_cluster_diversification = dict(spec_viva_genesis_composites_multicellularity_diversification_cluster_diversification['_overrides'])
+import json as _json; print(_json.dumps(ov_viva_genesis_composites_multicellularity_diversification_cluster_diversification, indent=2, default=str))
+# e.g.:  ov_viva_genesis_composites_multicellularity_diversification_cluster_diversification['<parameter>'] = <value>
+
+# ### Run
+#
+# _Set `STEPS`, then run. Each composite is built live from its (edited) spec above and run; a composite whose module processes aren't implemented yet reports the error instead of crashing. Set `RERUN = False` to skip re-simulating._
+
+# === Study: s14-diversification ===
+STUDY = 's14-diversification'
+STUDY_DIR = REPO / 'workspace/studies' / STUDY
+STUDY_YAML = str(STUDY_DIR / "study.yaml")
+RUNS_DB = str(STUDY_DIR / "runs.db")
+
+# This study has no *recorded* runs yet. RERUN builds its declared
+# composite(s) live and runs them; a composite whose module processes
+# are not implemented yet reports the error instead of crashing.
+STEPS_baseline = 100
+INTERVAL_baseline = 1.0
+
+if RERUN:
+    from process_bigraph import Composite
+    try:
+        with quiet():  # keep per-step stdout out of the notebook
+            _ov = ov_viva_genesis_composites_multicellularity_diversification_cluster_diversification if 'ov_viva_genesis_composites_multicellularity_diversification_cluster_diversification' in dir() else None  # edits from the panel cell, if any
+            spec_viva_genesis_composites_multicellularity_diversification_cluster_diversification = materialize_composite('viva_genesis.composites.multicellularity_diversification.cluster_diversification', _ov)
+            _comp = Composite({'state': spec_viva_genesis_composites_multicellularity_diversification_cluster_diversification['state']}, core=core)
+            _comp.run(STEPS_baseline)
+        print('ran', 'baseline', f'(viva_genesis.composites.multicellularity_diversification.cluster_diversification) for', STEPS_baseline, 'steps')
+    except Exception as _e:
+        print(f"baseline not runnable yet: {type(_e).__name__}: {_e}")
+else:
+    print("RERUN=False — not re-simulating.")
+
+# ### Visualizations
+#
+# _Results are shown by the figures below, produced by the run above._
+
+# **coexistence-reciprocal-invasion**
+
+# coexistence-reciprocal-invasion
+_save_viz('s14-diversification', 'coexistence-reciprocal-invasion', _render_one('', {'title': 'Diversification — reciprocal-invasion-when-rare and lineage frequencies across competing architectures'}, RUNS_DB, STUDY_YAML))
+
+# ### Acceptance criteria
+#
+# _Pre-registered checks (criteria/thresholds only — run the cells above to evaluate them)._
+#
+# | test | measures | passes if |
+# | --- | --- | --- |
+# | s14-stable-coexistence _(primary)_ | reciprocal_invasion_when_rare | op > value 0.0 |
+
 # ## Open decisions
-# - Which test system anchors the first cycle — snowflake yeast (settling) or predator-selected Chlamydomonas?
-# - Ingest the Bozdag 2023 source data/code (R8) and SRA PRJNA943273 (R9), or treat them as comparison-only?
+# - Anchor the primary reconstruction in snowflake yeast (MuLTEE) and build S07/S08 around one shared autonomous life-cycle model?
+# - Which model backend anchors S08's 3D architecture — extend the imported viva-cpm (CPM) arm, or build a 3D branching particle/mechanics backend?
+# - Set quantitative error tolerances and replicate counts after the empirical inventory and pilot variance estimates — before held-out testing?
