@@ -76,18 +76,12 @@ runs:
   env_id: 1f4f884e800a972a
   params: '{}'
   computed_outcomes:
-    mw-s3-emergent-capability-vs-additive-benefit-discriminates-emergent-capability-gain:
-      result: PASS
-      measured_value: 1.44552
-      evaluated_by: code
-      operator: mutualistic_exchange_benefit
-      detail: 1.446 > 0.0
-      reconcile: divergent
+    _status: store_unresolved
     _grader:
       version: 3-freshness
       graded_at: '2026-11-28T20:38:07.361311+00:00'
       inputs_hash: 21655811dc3282f8
-      store: resolved
+      store: unresolved
   provenance:
     params: {}
     params_captured_at: '2026-11-28'
@@ -121,18 +115,12 @@ runs:
   env_id: 0b0656288e91f807
   params: '{}'
   computed_outcomes:
-    mw-s3-emergent-capability-vs-additive-benefit-discriminates-emergent-capability-gain:
-      result: PASS
-      measured_value: 1.44552
-      evaluated_by: code
-      operator: mutualistic_exchange_benefit
-      detail: 1.446 > 0.0
-      reconcile: no_authored
+    _status: store_unresolved
     _grader:
       version: 3-freshness
       graded_at: '2026-11-28T20:38:07.373104+00:00'
       inputs_hash: fda96975b3f3cece
-      store: resolved
+      store: unresolved
 - name: viva_genesis.composites.proto_endosymbiosis_multimetab.proto_endosymbiosis_multimetab__1795897910__6f5fdf
   status: completed
   timestamp: 1795897912.609117
@@ -141,18 +129,12 @@ runs:
   env_id: 1f4f884e800a972a
   params: '{}'
   computed_outcomes:
-    mw-s3-emergent-capability-vs-additive-benefit-discriminates-emergent-capability-gain:
-      result: PASS
-      measured_value: 1.44552
-      evaluated_by: code
-      operator: mutualistic_exchange_benefit
-      detail: 1.446 > 0.0
-      reconcile: divergent
+    _status: store_unresolved
     _grader:
       version: 3-freshness
       graded_at: '2026-11-28T20:38:07.383658+00:00'
       inputs_hash: 2e9a1ba8e26c4e45
-      store: resolved
+      store: unresolved
   provenance:
     params: {}
     params_captured_at: '2026-11-28'
@@ -186,18 +168,12 @@ runs:
   env_id: 1f4f884e800a972a
   params: '{}'
   computed_outcomes:
-    mw-s3-emergent-capability-vs-additive-benefit-discriminates-emergent-capability-gain:
-      result: PASS
-      measured_value: 1.44552
-      evaluated_by: code
-      operator: mutualistic_exchange_benefit
-      detail: 1.446 > 0.0
-      reconcile: divergent
+    _status: store_unresolved
     _grader:
       version: 3-freshness
       graded_at: '2026-11-28T20:38:07.394187+00:00'
       inputs_hash: d9f18ab1604a218e
-      store: resolved
+      store: unresolved
   provenance:
     params: {}
     params_captured_at: '2026-11-28'
@@ -231,18 +207,12 @@ runs:
   env_id: 1f4f884e800a972a
   params: '{}'
   computed_outcomes:
-    mw-s3-emergent-capability-vs-additive-benefit-discriminates-emergent-capability-gain:
-      result: PASS
-      measured_value: 1.44552
-      evaluated_by: code
-      operator: mutualistic_exchange_benefit
-      detail: 1.446 > 0.0
-      reconcile: agree
+    _status: store_unresolved
     _grader:
       version: 3-freshness
       graded_at: '2026-11-28T20:38:07.404550+00:00'
       inputs_hash: 9b1710609b96607e
-      store: resolved
+      store: unresolved
   provenance:
     params: {}
     params_captured_at: '2026-11-28'
@@ -263,18 +233,12 @@ runs:
   env_id: 1f4f884e800a972a
   params: '{}'
   computed_outcomes:
-    mw-s3-emergent-capability-vs-additive-benefit-discriminates-emergent-capability-gain:
-      result: PASS
-      measured_value: 1.44552
-      evaluated_by: code
-      operator: mutualistic_exchange_benefit
-      detail: 1.446 > 0.0
-      reconcile: agree
+    _status: store_unresolved
     _grader:
       version: 3-freshness
       graded_at: '2026-11-28T20:42:13.861781+00:00'
       inputs_hash: 202b6b56a1206925
-      store: resolved
+      store: unresolved
   provenance:
     params: {}
     params_captured_at: '2026-11-28'
@@ -284,6 +248,41 @@ runs:
       result: PASS
       measured_value: 1.44552
       detail: 1.446 > 0.0
+      operator: mutualistic_exchange_benefit
+      evaluated_by: code
+      auto_evaluated: true
+- name: viva_genesis.composites.proto_endosymbiosis_multimetab.proto_endosymbiosis_multimetab__1796526065__d6b203
+  status: completed
+  timestamp: 1796526066.787714
+  emitter:
+    kind: unknown
+  env_id: 7dbd468b6daecd72
+  params: '{}'
+  computed_outcomes:
+    mw-s3-emergent-capability-vs-additive-benefit-discriminates-emergent-capability-gain:
+      result: PASS
+      measured_value: 1.51604
+      evaluated_by: code
+      operator: mutualistic_exchange_benefit
+      detail: 1.516 > 0.0
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:01:06.955153+00:00'
+      inputs_hash: c686147113c59bca
+      store: resolved
+  provenance:
+    params:
+      n_steps:
+        value: 250
+        source: resolved
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+  outcomes:
+    mw-s3-emergent-capability-vs-additive-benefit-discriminates-emergent-capability-gain:
+      result: PASS
+      measured_value: 1.51604
+      detail: 1.516 > 0.0
       operator: mutualistic_exchange_benefit
       evaluated_by: code
       auto_evaluated: true

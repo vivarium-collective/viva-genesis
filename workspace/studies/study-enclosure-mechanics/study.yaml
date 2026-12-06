@@ -7,9 +7,8 @@ simulator:
   ref: 0.1.5
   registry: git
 question: Can selected contact transition to stable enclosure under physical constraints?
-claim: null
-hypothesis: Physically constrained remodelling reaches stable enclosure in a majority
-  of the feasible regime.
+claim:
+hypothesis: Physically constrained remodelling reaches stable enclosure in a majority of the feasible regime.
 concept: endosymbiosis transition bridge
 topic: eukaryogenesis
 status: planned
@@ -38,8 +37,7 @@ baseline:
     adhesion_energy: 0.9
     bending_modulus: 0.2
     perturbation: 0.1
-  note: 'H2 geometry-first regime: strong adhesion overcomes the bending neck-closure
-    barrier.'
+  note: 'H2 geometry-first regime: strong adhesion overcomes the bending neck-closure barrier.'
 variants:
 - name: enclosure-conflict
   composite: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure
@@ -53,8 +51,7 @@ observables:
 behavior_tests:
 - name: study-enclosure-mechanics-discriminates
   classification: primary
-  description: Stable enclosure is the majority outcome only if mechanically valid
-    + persistent (not imposed).
+  description: Stable enclosure is the majority outcome only if mechanically valid + persistent (not imposed).
   measure: probability_of_stable_enclosure
   pass_if:
     op: '>='
@@ -67,22 +64,18 @@ visualizations:
   rendered: workspace/studies/study-enclosure-mechanics/viz/enclosure-phase-map.html
 findings:
 - id: s-encl-stable-enclosure-regime-dependent
-  statement: Stable, persistent enclosure is the MAJORITY outcome (P=0.95) only in
-    the geometry-first regime where adhesion overcomes the bending neck-closure barrier
-    AND survives perturbation; under conflict (high perturbation) P=0.14 — enclosure
-    seals but unwraps. Supports H2-geometry-first in the favorable regime; H3-parasitism/conflict
-    where perturbation dominates.
+  statement: Stable, persistent enclosure is the MAJORITY outcome (P=0.95) only in the geometry-first regime where adhesion overcomes the bending neck-closure barrier AND survives perturbation; under conflict (high perturbation) P=0.14 — enclosure seals but unwraps. Supports H2-geometry-first in the favorable regime; H3-parasitism/conflict where perturbation dominates.
   status: confirms
   evidence:
     observed: 0.946
     from_test: study-enclosure-mechanics-discriminates
-    from_run: proto_endosymbiosis_enclosure baseline (H2) vs enclosure-conflict variant
-      (H3), seed 1
-  inferential_scope: Reduced three-compartment enclosure ensemble (attempting->sealed<->stalled)
-    with sealing driven by adhesion vs bending barrier and unwrapping by perturbation
-    vs adhesion. Establishes that stable enclosure is reachable+persistent given a
-    favorable mechanical balance; does NOT resolve the full membrane PDE / CPM geometry
-    (next fidelity). Outcome is regime-dependent.
+    from_run: proto_endosymbiosis_enclosure baseline (H2) vs enclosure-conflict variant (H3), seed 1
+  inferential_scope: Reduced three-compartment enclosure ensemble (attempting->sealed<->stalled) with sealing driven by adhesion vs bending barrier and unwrapping by perturbation vs adhesion. Establishes that stable enclosure is reachable+persistent given a favorable mechanical balance; does NOT resolve the full membrane PDE / CPM geometry (next fidelity). Outcome is regime-dependent.
+  expected: {}
+  provenance:
+    run_ids:
+    - viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1796526041__59e140
+    model_version: mv:367232ca215666b0
 runs:
 - name: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1793504999__cab6e8
   status: completed
@@ -90,8 +83,7 @@ runs:
   emitter:
     kind: unknown
   env_id: 325f11d519ae0ae8
-  params: '{"adhesion_energy": 0.9, "bending_modulus": 0.2, "perturbation": 0.1, "seed":
-    1}'
+  params: '{"adhesion_energy": 0.9, "bending_modulus": 0.2, "perturbation": 0.1, "seed": 1}'
   provenance:
     params:
       adhesion_energy:
@@ -111,6 +103,13 @@ runs:
         source: override
     params_captured_at: '2026-10-31'
     params_source: dashboard-runner
+  computed_outcomes:
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:43.111562+00:00'
+      inputs_hash: 5af5797e23cb42d4
+      store: unresolved
 - name: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1793505002__c0988c
   status: completed
   timestamp: 1793505004.190368
@@ -132,6 +131,91 @@ runs:
         source: override
     params_captured_at: '2026-10-31'
     params_source: dashboard-runner
+  computed_outcomes:
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:43.112140+00:00'
+      inputs_hash: 48fa7ee3fb5a6111
+      store: unresolved
+- name: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1796526041__59e140
+  status: completed
+  timestamp: 1796526042.813596
+  emitter:
+    kind: unknown
+  env_id: 7dbd468b6daecd72
+  params: '{"adhesion_energy": 0.9, "bending_modulus": 0.2, "perturbation": 0.1}'
+  computed_outcomes:
+    study-enclosure-mechanics-discriminates:
+      result: FAIL
+      measured_value: 0.139882
+      evaluated_by: code
+      operator: probability_of_stable_enclosure
+      detail: 0.1399 >= 0.5
+      reconcile: divergent
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:43.123602+00:00'
+      inputs_hash: 979a27c07761cc3c
+      store: resolved
+  provenance:
+    params:
+      adhesion_energy:
+        value: 0.9
+        source: override
+      bending_modulus:
+        value: 0.2
+        source: override
+      n_steps:
+        value: 120
+        source: resolved
+      perturbation:
+        value: 0.1
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+  outcomes:
+    study-enclosure-mechanics-discriminates:
+      result: PASS
+      measured_value: 0.946085
+      detail: 0.9461 >= 0.5
+      operator: probability_of_stable_enclosure
+      evaluated_by: code
+      auto_evaluated: true
+- name: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure__1796526043__c8d56b
+  status: completed
+  timestamp: 1796526044.981164
+  emitter:
+    kind: unknown
+  env_id: 7dbd468b6daecd72
+  variant: enclosure-conflict
+  params: '{"adhesion_energy": 0.6, "bending_modulus": 0.3, "perturbation": 0.9}'
+  computed_outcomes:
+    study-enclosure-mechanics-discriminates:
+      result: FAIL
+      measured_value: 0.139882
+      evaluated_by: code
+      operator: probability_of_stable_enclosure
+      detail: 0.1399 >= 0.5
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T03:00:45.411332+00:00'
+      inputs_hash: c62c52313beac40f
+      store: resolved
+  provenance:
+    params:
+      adhesion_energy:
+        value: 0.6
+        source: override
+      bending_modulus:
+        value: 0.3
+        source: override
+      perturbation:
+        value: 0.9
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
 tags:
 - bridge
 - discriminating
@@ -146,6 +230,8 @@ simulation_set:
     adhesion_energy: 0.9
     bending_modulus: 0.2
     perturbation: 0.1
+  pass_fail_tests: &id001
+  - study-enclosure-mechanics-discriminates
 - name: enclosure-conflict
   kind: single
   base_model: viva_genesis.composites.proto_endosymbiosis_enclosure.proto_endosymbiosis_enclosure
@@ -154,16 +240,15 @@ simulation_set:
     bending_modulus: 0.3
     perturbation: 0.9
   status: ran
+  pass_fail_tests: *id001
 pipeline_gate:
   gate_evaluator:
-    result: blocked
+    result: failed
     blocked_by:
     - study-enclosure-mechanics-discriminates
     evaluated_by: code
     diverges_from_authored: false
 verdict: supported
-confidence: provisional
-verdict_rationale: 'Discriminating campaign on proto_endosymbiosis_enclosure: P(stable_enclosure)>=0.5
-  in the geometry-first regime, <0.5 under the conflict regime. H2 supported conditionally;
-  stability requires adhesion to both overcome the bending barrier and survive perturbation.'
+confidence: Investigating
+verdict_rationale: 'Discriminating campaign on proto_endosymbiosis_enclosure: P(stable_enclosure)>=0.5 in the geometry-first regime, <0.5 under the conflict regime. H2 supported conditionally; stability requires adhesion to both overcome the bending barrier and survive perturbation.'
 evidence_tier: mechanistic_prediction

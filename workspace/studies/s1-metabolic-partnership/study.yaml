@@ -157,6 +157,11 @@ runs:
   params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01}'
   computed_outcomes:
     _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:54:16.030305+00:00'
+      inputs_hash: b7b94f894004d60d
+      store: unresolved
   provenance:
     params:
       coupling:
@@ -198,39 +203,12 @@ runs:
   env_id: f5cfabae9de14681
   params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01}'
   computed_outcomes:
-    community-redundancy-develops:
-      result: PASS
-      measured_value: 0.535714
-      evaluated_by: code
-      operator: derived_scalar/>
-      detail: 0.5357 > 0.5
-      axis:
-        id: community-redundancy-develops
-        label: 'The connected community develops functional redundancy — a majority of protometabolic capabilities held by >= 2 compartments (robust to a single-compartment loss). This only rises above the ~0.46 seeded floor when cross-feeding fills in capabilities, so the >0.5 threshold discriminates the connected community from the isolated (no-exchange) control: the partner dependence IS the gap between the two arms.'
-        verdict: within_tol
-        value: 0.535714
-        meter: 0.535714
-        detail:
-        expected:
-          kind: value
-          value: 0.5
-          low:
-          high:
-          op: '>'
-          tol: 0.05
-          statement:
-          units:
-        margin: 0.035714000000000024
-        severity: hard
-        units:
-        knob:
-        citation: imachi-nature-2020; santana-molina-nee-2025
-    exchange-mass-balanced:
-      result: PASS
-      measured_value: 1.57985e-11
-      evaluated_by: code
-      operator: derived_scalar/<
-      detail: 1.58e-11 < 1e-06
+    _status: store_unresolved
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:54:16.030747+00:00'
+      inputs_hash: 07c56dc4da54b728
+      store: unresolved
   provenance:
     params:
       coupling:
@@ -292,6 +270,417 @@ runs:
       operator: derived_scalar/<
       evaluated_by: code
       auto_evaluated: true
+- name: viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1796525630__4ea88e
+  status: completed
+  timestamp: 1796525642.183748
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s1-metabolic-partnership/runs.viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1796525630__4ea88e.zarr
+  env_id: 7dbd468b6daecd72
+  generations: 1
+  sim_minutes: 2
+  n_readouts: 2
+  params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01}'
+  computed_outcomes:
+    community-redundancy-develops:
+      result: FAIL
+      measured_value: 0.5
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 0.5 > 0.5
+      axis:
+        id: community-redundancy-develops
+        label: 'The connected community develops functional redundancy — a majority of protometabolic capabilities held by >= 2 compartments (robust to a single-compartment loss). This only rises above the ~0.46 seeded floor when cross-feeding fills in capabilities, so the >0.5 threshold discriminates the connected community from the isolated (no-exchange) control: the partner dependence IS the gap between the two arms.'
+        verdict: mismatch
+        value: 0.5
+        meter: 0.5
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.0
+        severity: hard
+        units:
+        knob:
+        citation: imachi-nature-2020; santana-molina-nee-2025
+      reconcile: agree
+    exchange-mass-balanced:
+      result: PASS
+      measured_value: 1.89362e-10
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 1.894e-10 < 1e-06
+      reconcile: agree
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:54:16.114523+00:00'
+      inputs_hash: 19723bb0f97e2a94
+      store: resolved
+  provenance:
+    params:
+      coupling:
+        value: shared
+        source: override
+      k_wash:
+        value: 0.01
+        source: override
+      lineages:
+        value: fixer:4,reducer:4
+        source: override
+      model_proto_ecology:
+        value: reaction_universe
+        source: override
+      p_diacid:
+        value: 1e-08
+        source: override
+      p_monoacid:
+        value: 1e-07
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+  outcomes:
+    community-redundancy-develops:
+      result: FAIL
+      measured_value: 0.5
+      detail: 0.5 > 0.5
+      operator: derived_scalar/>
+      evaluated_by: code
+      axis:
+        id: community-redundancy-develops
+        label: 'The connected community develops functional redundancy — a majority of protometabolic capabilities held by >= 2 compartments (robust to a single-compartment loss). This only rises above the ~0.46 seeded floor when cross-feeding fills in capabilities, so the >0.5 threshold discriminates the connected community from the isolated (no-exchange) control: the partner dependence IS the gap between the two arms.'
+        verdict: mismatch
+        value: 0.5
+        meter: 0.5
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.0
+        severity: hard
+        units:
+        knob:
+        citation: imachi-nature-2020; santana-molina-nee-2025
+      auto_evaluated: true
+    exchange-mass-balanced:
+      result: PASS
+      measured_value: 1.89362e-10
+      detail: 1.894e-10 < 1e-06
+      operator: derived_scalar/<
+      evaluated_by: code
+      auto_evaluated: true
+- name: viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1796525751__420b22
+  status: completed
+  timestamp: 1796525762.809128
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s1-metabolic-partnership/runs.viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1796525751__420b22.zarr
+  env_id: 7dbd468b6daecd72
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 2
+  params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01}'
+  computed_outcomes:
+    community-redundancy-develops:
+      result: PASS
+      measured_value: 0.535714
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 0.5357 > 0.5
+      axis:
+        id: community-redundancy-develops
+        label: 'The connected community develops functional redundancy — a majority of protometabolic capabilities held by >= 2 compartments (robust to a single-compartment loss). This only rises above the ~0.46 seeded floor when cross-feeding fills in capabilities, so the >0.5 threshold discriminates the connected community from the isolated (no-exchange) control: the partner dependence IS the gap between the two arms.'
+        verdict: within_tol
+        value: 0.535714
+        meter: 0.535714
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.035714000000000024
+        severity: hard
+        units:
+        knob:
+        citation: imachi-nature-2020; santana-molina-nee-2025
+      reconcile: agree
+    exchange-mass-balanced:
+      result: PASS
+      measured_value: 1.89362e-10
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 1.894e-10 < 1e-06
+      reconcile: agree
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:56:13.909127+00:00'
+      inputs_hash: f70b3961f436a995
+      store: resolved
+  provenance:
+    params:
+      coupling:
+        value: shared
+        source: override
+      k_wash:
+        value: 0.01
+        source: override
+      lineages:
+        value: fixer:4,reducer:4
+        source: override
+      model_proto_ecology:
+        value: reaction_universe
+        source: override
+      n_steps:
+        value: 250
+        source: resolved
+      p_diacid:
+        value: 1e-08
+        source: override
+      p_monoacid:
+        value: 1e-07
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+  outcomes:
+    community-redundancy-develops:
+      result: PASS
+      measured_value: 0.535714
+      detail: 0.5357 > 0.5
+      operator: derived_scalar/>
+      evaluated_by: code
+      axis:
+        id: community-redundancy-develops
+        label: 'The connected community develops functional redundancy — a majority of protometabolic capabilities held by >= 2 compartments (robust to a single-compartment loss). This only rises above the ~0.46 seeded floor when cross-feeding fills in capabilities, so the >0.5 threshold discriminates the connected community from the isolated (no-exchange) control: the partner dependence IS the gap between the two arms.'
+        verdict: within_tol
+        value: 0.535714
+        meter: 0.535714
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.035714000000000024
+        severity: hard
+        units:
+        knob:
+        citation: imachi-nature-2020; santana-molina-nee-2025
+      auto_evaluated: true
+    exchange-mass-balanced:
+      result: PASS
+      measured_value: 1.89362e-10
+      detail: 1.894e-10 < 1e-06
+      operator: derived_scalar/<
+      evaluated_by: code
+      auto_evaluated: true
+- name: viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1796525877__e4140b
+  status: completed
+  timestamp: 1796525888.8948889
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s1-metabolic-partnership/runs.viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1796525877__e4140b.zarr
+  env_id: 7dbd468b6daecd72
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 2
+  params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01}'
+  computed_outcomes:
+    community-redundancy-develops:
+      result: PASS
+      measured_value: 0.535714
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 0.5357 > 0.5
+      axis:
+        id: community-redundancy-develops
+        label: 'The connected community develops functional redundancy — a majority of protometabolic capabilities held by >= 2 compartments (robust to a single-compartment loss). This only rises above the ~0.46 seeded floor when cross-feeding fills in capabilities, so the >0.5 threshold discriminates the connected community from the isolated (no-exchange) control: the partner dependence IS the gap between the two arms.'
+        verdict: within_tol
+        value: 0.535714
+        meter: 0.535714
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.035714000000000024
+        severity: hard
+        units:
+        knob:
+        citation: imachi-nature-2020; santana-molina-nee-2025
+      reconcile: agree
+    exchange-mass-balanced:
+      result: PASS
+      measured_value: 1.89362e-10
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 1.894e-10 < 1e-06
+      reconcile: agree
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:58:20.480678+00:00'
+      inputs_hash: b2bac61119bcea4c
+      store: resolved
+  provenance:
+    params:
+      coupling:
+        value: shared
+        source: override
+      k_wash:
+        value: 0.01
+        source: override
+      lineages:
+        value: fixer:4,reducer:4
+        source: override
+      model_proto_ecology:
+        value: reaction_universe
+        source: override
+      n_steps:
+        value: 250
+        source: resolved
+      p_diacid:
+        value: 1e-08
+        source: override
+      p_monoacid:
+        value: 1e-07
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
+  outcomes:
+    community-redundancy-develops:
+      result: PASS
+      measured_value: 0.535714
+      detail: 0.5357 > 0.5
+      operator: derived_scalar/>
+      evaluated_by: code
+      axis:
+        id: community-redundancy-develops
+        label: 'The connected community develops functional redundancy — a majority of protometabolic capabilities held by >= 2 compartments (robust to a single-compartment loss). This only rises above the ~0.46 seeded floor when cross-feeding fills in capabilities, so the >0.5 threshold discriminates the connected community from the isolated (no-exchange) control: the partner dependence IS the gap between the two arms.'
+        verdict: within_tol
+        value: 0.535714
+        meter: 0.535714
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.035714000000000024
+        severity: hard
+        units:
+        knob:
+        citation: imachi-nature-2020; santana-molina-nee-2025
+      auto_evaluated: true
+    exchange-mass-balanced:
+      result: PASS
+      measured_value: 1.89362e-10
+      detail: 1.894e-10 < 1e-06
+      operator: derived_scalar/<
+      evaluated_by: code
+      auto_evaluated: true
+- name: viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1796525901__86960e
+  status: completed
+  timestamp: 1796525912.430903
+  emitter:
+    kind: xarray
+    store: /Users/eranagmon/code/viva-genesis--discover-eukaryo/workspace/studies/s1-metabolic-partnership/runs.viva_genesis.composites.metabolite_exchange_community.metabolite_exchange_community__1796525901__86960e.zarr
+  env_id: 7dbd468b6daecd72
+  variant: isolated-control
+  generations: 1
+  sim_minutes: 4
+  n_readouts: 2
+  params: '{"lineages": "fixer:4,reducer:4", "coupling": "shared", "model_proto_ecology": "reaction_universe", "p_diacid": 1e-08, "p_monoacid": 1e-07, "k_wash": 0.01}'
+  computed_outcomes:
+    community-redundancy-develops:
+      result: PASS
+      measured_value: 0.535714
+      evaluated_by: code
+      operator: derived_scalar/>
+      detail: 0.5357 > 0.5
+      axis:
+        id: community-redundancy-develops
+        label: 'The connected community develops functional redundancy — a majority of protometabolic capabilities held by >= 2 compartments (robust to a single-compartment loss). This only rises above the ~0.46 seeded floor when cross-feeding fills in capabilities, so the >0.5 threshold discriminates the connected community from the isolated (no-exchange) control: the partner dependence IS the gap between the two arms.'
+        verdict: within_tol
+        value: 0.535714
+        meter: 0.535714
+        detail:
+        expected:
+          kind: value
+          value: 0.5
+          low:
+          high:
+          op: '>'
+          tol: 0.05
+          statement:
+          units:
+        margin: 0.035714000000000024
+        severity: hard
+        units:
+        knob:
+        citation: imachi-nature-2020; santana-molina-nee-2025
+      reconcile: no_authored
+    exchange-mass-balanced:
+      result: PASS
+      measured_value: 1.89362e-10
+      evaluated_by: code
+      operator: derived_scalar/<
+      detail: 1.894e-10 < 1e-06
+      reconcile: no_authored
+    _grader:
+      version: 3-freshness
+      graded_at: '2026-12-06T02:58:44.607219+00:00'
+      inputs_hash: 015ecc1d639ec950
+      store: resolved
+  provenance:
+    params:
+      coupling:
+        value: shared
+        source: override
+      k_wash:
+        value: 0.01
+        source: override
+      lineages:
+        value: fixer:4,reducer:4
+        source: override
+      model_proto_ecology:
+        value: reaction_universe
+        source: override
+      p_diacid:
+        value: 1e-08
+        source: override
+      p_monoacid:
+        value: 1e-07
+        source: override
+    params_captured_at: '2026-12-05'
+    params_source: dashboard-runner
 simulation_set:
 - name: baseline-baseline
   kind: single
