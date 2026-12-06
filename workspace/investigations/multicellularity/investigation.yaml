@@ -916,3 +916,119 @@ cycle_02:
   - source: pineau2024emergence (coexistence) + SRA PRJNA1064559
     observable: lineage frequencies, frequency-dependent fitness, reciprocal invasion
     study: s14-diversification
+critique_reports:
+- id: cr:e08cb2484b06
+  target: s06-individuality
+  status: open
+  unsupported_claims:
+  - claim: Mean adhesion rises +0.22 on held-out seeds, beating the selection-off drift null.
+    why: On held-out seeds 4-6 the drift null itself rises +0.101, a boundary reflection of the [0,0.6]
+      founder init clipped to [0,1], so roughly half of the +0.224 selection-arm response is drift. The
+      honest selection-over-drift margin is +0.12 (recorded measured_value 0.122451), not +0.22; leading
+      the claim with +0.22 overstates the effect relative to its own null.
+  - claim: Clonality is needed for full trait transmission (heritability 1.0 clonal vs 0.5 mixed).
+    why: The study's own limitations state heritability is structural, fixed by the clonal/mixed encoding,
+      not an emergent measurement. The 1.0/0.5 split is an input to the run, so citing it as evidence
+      that clonality is 'required' is circular rather than demonstrated.
+  - claim: Clonal group-level selection evolves individuality (evolutionary individuality emerges).
+    why: 'The within_group Price term is 0.0000 in every arm because adhesion carries no intrinsic within-group
+      growth advantage under uniform growth, so no within-group conflict is modelled. Evolutionary individuality
+      classically requires suppression of within-group conflict, which this design cannot exhibit (R-S06-DILUTION:
+      the mixed arm weakens the response by trait dilution, not conflict). The runs show a between-group
+      selection response under clonal transmission, not demonstrated conflict suppression.'
+  - claim: Reaching the highest cohesion (toughness ~0.93).
+    why: Group fitness is defined as largest-cluster toughness and selection acts directly on it, so higher
+      toughness in the selection-on arm (test clonal-sel 0.929) is close to tautological rather than independent
+      corroborating evidence.
+  - claim: Verdict 'qualified' with confidence 'provisional' alongside the +0.22 headline.
+    why: The surviving held-out margin is +0.12 on just 3 held-out seeds, 6 generations, one CPM backend
+      (viva-cpm), 2D, with an acknowledged drift-boundary bias. A 'provisional' badge paired with a +0.22
+      headline reads as more settled than the net-of-null, single-backend evidence supports — the authored
+      confidence outruns the derived margin.
+  alternative_diagnoses:
+  - 'The held-out adhesion gain is partly the clip-boundary reflection of the [0,0.6] founder init rather
+    than selection: with the clonal drift null at +0.101, a symmetric init around 0.5 could shrink or
+    remove the apparent selection margin.'
+  - The clonal/mixed contrast is an encoding artifact (structural heritability 1.0 vs 0.5), so the mixed
+    arm's weaker response (+0.138 vs +0.224 held-out) may reflect trait dilution under uniform growth
+    rather than any causal role for clonal structure in sustaining a response.
+  - At n=3 seeds per split the +0.12 held-out margin may sit within seed-to-seed variability; the effect
+    could be seed luck not fully excluded by three held-out seeds.
+  suggested_discriminations:
+  - observable: adhesion_response
+    test: Re-run with founder adhesion initialised symmetrically around 0.5 (or over a longer horizon)
+      so the selection-off random walk is unbiased; a held-out clonal-sel-minus-drift margin that survives
+      is the clean individuality signal, a margin that collapses toward 0 falsifies the selection interpretation.
+      (Matches the study's own 'centred/symmetric adhesion init' follow-up.)
+  - observable: within_group
+    test: Add an adhesion-linked growth cost so cheaters gain a within-group advantage; a nonzero within_group
+      Price term with the clonal arm still responding would demonstrate conflict suppression (genuine
+      individuality), while loss of the response would show the current result depends on within-group
+      conflict being absent by construction. (Matches the study's 'adhesion-linked fitness cost' follow-up
+      — the named higher fidelity.)
+  - observable: adhesion_response
+    test: Increase seeds per split and add a second CPM backend; a stable +0.12-scale held-out margin
+      across seeds and backends discriminates a real selection response from seed luck or viva-cpm-specific
+      dynamics.
+  provenance:
+    trigger: authored confidence badge disagrees with the derived confidence - reads as spin
+    source: opportunities
+    by: viva:reason/critique
+  at: '2026-12-06'
+decision_log:
+- policy_version: '1'
+  actor: orchestrator
+  input_hashes: []
+  target: gr-e08cb2484b
+  consequence: generation:critique
+  rationale: critique -> applied
+  result: applied
+  at: '2026-12-06T20:25:28+00:00'
+- policy_version: '1'
+  actor: orchestrator
+  input_hashes: []
+  target: gr-ba01bea2e3
+  consequence: generation:interpret_finding
+  rationale: interpret_finding -> applied
+  result: applied
+  at: '2026-12-06T20:25:28+00:00'
+- policy_version: '1'
+  actor: orchestrator
+  input_hashes: []
+  target: gr-ba8c909233
+  consequence: generation:interpret_finding
+  rationale: interpret_finding -> applied
+  result: applied
+  at: '2026-12-06T20:25:28+00:00'
+- policy_version: '1'
+  actor: orchestrator
+  input_hashes: []
+  target: gr-f2e90ab642
+  consequence: generation:interpret_finding
+  rationale: interpret_finding -> applied
+  result: applied
+  at: '2026-12-06T20:25:28+00:00'
+- policy_version: '1'
+  actor: orchestrator
+  input_hashes: []
+  target: gr-1dc37c3df3
+  consequence: generation:interpret_finding
+  rationale: interpret_finding -> applied
+  result: applied
+  at: '2026-12-06T20:25:28+00:00'
+- policy_version: '1'
+  actor: orchestrator
+  input_hashes: []
+  target: gr-3c3635f58f
+  consequence: generation:interpret_finding
+  rationale: interpret_finding -> applied
+  result: applied
+  at: '2026-12-06T20:25:28+00:00'
+- policy_version: '1'
+  actor: orchestrator
+  input_hashes: []
+  target: gr-bb4844cc5a
+  consequence: generation:critique
+  rationale: 'critique -> stop: budget_exhausted'
+  result: stop
+  at: '2026-12-06T20:25:28+00:00'
