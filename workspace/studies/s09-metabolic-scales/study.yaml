@@ -190,6 +190,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   canonical: true
+  outcomes:
+    s09-oxygen-responsive-growth:
+      result: PASS
+      measured_value: 0.9083
+      operator: s09-oxygen-responsive-growth
+      detail: 0.9083 >= 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s09-mass-balance:
+      result: PASS
+      measured_value: 0.0
+      operator: s09-mass-balance
+      detail: 0.0 <= 1e-06
+      evaluated_by: code
+      auto_evaluated: true
+    s09-fermentation-frees-size:
+      result: PASS
+      measured_value: 20.6891
+      operator: s09-fermentation-frees-size
+      detail: 20.6891 > 1.0
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580715__37c979
   status: completed
   timestamp: 1796580719.658336
@@ -236,6 +258,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   control_role: discriminating_control
+  outcomes:
+    s09-oxygen-responsive-growth:
+      result: PASS
+      measured_value: 0.9258
+      operator: s09-oxygen-responsive-growth
+      detail: 0.9258 >= 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s09-mass-balance:
+      result: PASS
+      measured_value: 0.0
+      operator: s09-mass-balance
+      detail: 0.0 <= 1e-06
+      evaluated_by: code
+      auto_evaluated: true
+    s09-fermentation-frees-size:
+      result: PASS
+      measured_value: 22.5606
+      operator: s09-fermentation-frees-size
+      detail: 22.5606 > 1.0
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580724__902b78
   status: completed
   timestamp: 1796580728.655761
@@ -282,6 +326,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   control_role: discriminating_control
+  outcomes:
+    s09-oxygen-responsive-growth:
+      result: PASS
+      measured_value: 0.929
+      operator: s09-oxygen-responsive-growth
+      detail: 0.929 >= 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s09-mass-balance:
+      result: PASS
+      measured_value: 0.0
+      operator: s09-mass-balance
+      detail: 0.0 <= 1e-06
+      evaluated_by: code
+      auto_evaluated: true
+    s09-fermentation-frees-size:
+      result: PASS
+      measured_value: 15.9372
+      operator: s09-fermentation-frees-size
+      detail: 15.9372 > 1.0
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580733__c7c210
   status: completed
   timestamp: 1796580737.716202
@@ -328,6 +394,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   control_role: discriminating_control
+  outcomes:
+    s09-oxygen-responsive-growth:
+      result: FAIL
+      measured_value: 0.0
+      operator: s09-oxygen-responsive-growth
+      detail: 0.0 >= 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s09-mass-balance:
+      result: PASS
+      measured_value: 0.0
+      operator: s09-mass-balance
+      detail: 0.0 <= 1e-06
+      evaluated_by: code
+      auto_evaluated: true
+    s09-fermentation-frees-size:
+      result: PASS
+      measured_value: 30.0
+      operator: s09-fermentation-frees-size
+      detail: 30.0 > 1.0
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580742__cac418
   status: completed
   timestamp: 1796580746.911666
@@ -374,6 +462,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   control_role: discriminating_control
+  outcomes:
+    s09-oxygen-responsive-growth:
+      result: FAIL
+      measured_value: 0.0
+      operator: s09-oxygen-responsive-growth
+      detail: 0.0 >= 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s09-mass-balance:
+      result: PASS
+      measured_value: 0.0
+      operator: s09-mass-balance
+      detail: 0.0 <= 1e-06
+      evaluated_by: code
+      auto_evaluated: true
+    s09-fermentation-frees-size:
+      result: PASS
+      measured_value: 30.0
+      operator: s09-fermentation-frees-size
+      detail: 30.0 > 1.0
+      evaluated_by: code
+      auto_evaluated: true
 simulation_set:
 - name: baseline-baseline
   kind: single

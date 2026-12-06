@@ -178,6 +178,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   canonical: true
+  outcomes:
+    s11-evolved-fate-beats-controls:
+      result: PASS
+      measured_value: 0.7282
+      operator: s11-evolved-fate-beats-controls
+      detail: 0.7282 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s11-pattern-reproducibility:
+      result: PASS
+      measured_value: 0.9394
+      operator: s11-pattern-reproducibility
+      detail: 0.9394 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s11-generalizes-not-imposed:
+      result: PASS
+      measured_value: 0.8925
+      operator: s11-generalizes-not-imposed
+      detail: 0.8925 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_development.multicellularity_development__1796582897__2d7a2f
   status: completed
   timestamp: 1796582901.482965
@@ -222,6 +244,28 @@ runs:
     params_source: dashboard-runner
   canonical: false
   control_role: discriminating_control
+  outcomes:
+    s11-evolved-fate-beats-controls:
+      result: FAIL
+      measured_value: 0.0
+      operator: s11-evolved-fate-beats-controls
+      detail: 0.0 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s11-pattern-reproducibility:
+      result: PASS
+      measured_value: 1.0
+      operator: s11-pattern-reproducibility
+      detail: 1.0 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s11-generalizes-not-imposed:
+      result: FAIL
+      measured_value: 0.0
+      operator: s11-generalizes-not-imposed
+      detail: 0.0 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_development.multicellularity_development__1796582906__a4e05c
   status: completed
   timestamp: 1796582910.723409
@@ -266,6 +310,28 @@ runs:
     params_source: dashboard-runner
   canonical: false
   control_role: discriminating_control
+  outcomes:
+    s11-evolved-fate-beats-controls:
+      result: PASS
+      measured_value: 0.1643
+      operator: s11-evolved-fate-beats-controls
+      detail: 0.1643 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s11-pattern-reproducibility:
+      result: FAIL
+      measured_value: 0.405
+      operator: s11-pattern-reproducibility
+      detail: 0.405 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s11-generalizes-not-imposed:
+      result: PASS
+      measured_value: 1.176
+      operator: s11-generalizes-not-imposed
+      detail: 1.176 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_development.multicellularity_development__1796582915__5f3683
   status: completed
   timestamp: 1796582920.1083589
@@ -310,6 +376,28 @@ runs:
     params_source: dashboard-runner
   canonical: false
   control_role: discriminating_control
+  outcomes:
+    s11-evolved-fate-beats-controls:
+      result: PASS
+      measured_value: 0.5322
+      operator: s11-evolved-fate-beats-controls
+      detail: 0.5322 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s11-pattern-reproducibility:
+      result: PASS
+      measured_value: 1.0
+      operator: s11-pattern-reproducibility
+      detail: 1.0 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s11-generalizes-not-imposed:
+      result: PASS
+      measured_value: 0.5221
+      operator: s11-generalizes-not-imposed
+      detail: 0.5221 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
 simulation_set:
 - name: baseline-baseline
   kind: single

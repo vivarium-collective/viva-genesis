@@ -165,6 +165,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   canonical: true
+  outcomes:
+    s14-stable-coexistence:
+      result: PASS
+      measured_value: 0.48
+      operator: s14-stable-coexistence
+      detail: 0.48 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s14-frequency-dependent:
+      result: PASS
+      measured_value: -1.0
+      operator: s14-frequency-dependent
+      detail: -1.0 < 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s14-stable-not-transient:
+      result: PASS
+      measured_value: 0.5
+      operator: s14-stable-not-transient
+      detail: 0.5 > 0.05
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_diversification.multicellularity_diversification__1796583822__ce73c1
   status: completed
   timestamp: 1796583827.2716002
@@ -212,6 +234,28 @@ runs:
     params_source: dashboard-runner
   canonical: false
   control_role: discriminating_control
+  outcomes:
+    s14-stable-coexistence:
+      result: FAIL
+      measured_value: -0.096
+      operator: s14-stable-coexistence
+      detail: -0.096 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s14-frequency-dependent:
+      result: FAIL
+      measured_value: 0.2
+      operator: s14-frequency-dependent
+      detail: 0.2 < 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s14-stable-not-transient:
+      result: FAIL
+      measured_value: 0.0
+      operator: s14-stable-not-transient
+      detail: 0.0 > 0.05
+      evaluated_by: code
+      auto_evaluated: true
 simulation_set:
 - name: baseline-baseline
   kind: single

@@ -228,6 +228,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   canonical: true
+  outcomes:
+    s07-autonomous-reproduction:
+      result: PASS
+      measured_value: 8937.0
+      operator: s07-autonomous-reproduction
+      detail: 8937.0 >= 3
+      evaluated_by: code
+      auto_evaluated: true
+    s07-offspring-autonomy:
+      result: PASS
+      measured_value: 1.0
+      operator: s07-offspring-autonomy
+      detail: 1.0 >= 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s07-group-heritability:
+      result: PASS
+      measured_value: 0.850245
+      operator: s07-group-heritability
+      detail: 0.8502 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576484__ab5884
   status: completed
   timestamp: 1796576488.23278
@@ -286,6 +308,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   control_role: discriminating_control
+  outcomes:
+    s07-autonomous-reproduction:
+      result: PASS
+      measured_value: 8937.0
+      operator: s07-autonomous-reproduction
+      detail: 8937.0 >= 3
+      evaluated_by: code
+      auto_evaluated: true
+    s07-offspring-autonomy:
+      result: PASS
+      measured_value: 1.0
+      operator: s07-offspring-autonomy
+      detail: 1.0 >= 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s07-group-heritability:
+      result: FAIL
+      measured_value: 0.0
+      operator: s07-group-heritability
+      detail: 0.0 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576492__a41a6a
   status: completed
   timestamp: 1796576496.9875882
@@ -344,6 +388,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   control_role: discriminating_control
+  outcomes:
+    s07-autonomous-reproduction:
+      result: FAIL
+      measured_value: 0.0
+      operator: s07-autonomous-reproduction
+      detail: 0.0 >= 3
+      evaluated_by: code
+      auto_evaluated: true
+    s07-offspring-autonomy:
+      result: PASS
+      measured_value: 0.871871
+      operator: s07-offspring-autonomy
+      detail: 0.8719 >= 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s07-group-heritability:
+      result: PASS
+      measured_value: 0.877988
+      operator: s07-group-heritability
+      detail: 0.878 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_life_cycle.multicellularity_life_cycle__1796576501__6bbabe
   status: completed
   timestamp: 1796576505.904095
@@ -402,6 +468,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   control_role: discriminating_control
+  outcomes:
+    s07-autonomous-reproduction:
+      result: PASS
+      measured_value: 7754.0
+      operator: s07-autonomous-reproduction
+      detail: 7754.0 >= 3
+      evaluated_by: code
+      auto_evaluated: true
+    s07-offspring-autonomy:
+      result: PASS
+      measured_value: 1.0
+      operator: s07-offspring-autonomy
+      detail: 1.0 >= 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s07-group-heritability:
+      result: FAIL
+      measured_value: 0.0
+      operator: s07-group-heritability
+      detail: 0.0 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
 simulation_set:
 - name: baseline-baseline
   kind: single

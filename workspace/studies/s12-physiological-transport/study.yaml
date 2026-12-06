@@ -173,6 +173,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   canonical: true
+  outcomes:
+    s12-overcomes-diffusion:
+      result: PASS
+      measured_value: 0.89
+      operator: s12-overcomes-diffusion
+      detail: 0.89 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s12-conservation:
+      result: PASS
+      measured_value: 0.0
+      operator: s12-conservation
+      detail: 0.0 <= 1e-06
+      evaluated_by: code
+      auto_evaluated: true
+    s12-mechanisms-beat-passive:
+      result: PASS
+      measured_value: 0.9987
+      operator: s12-mechanisms-beat-passive
+      detail: 0.9987 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_transport.multicellularity_transport__1796583785__f5162c
   status: completed
   timestamp: 1796583790.135535
@@ -217,6 +239,28 @@ runs:
     params_source: dashboard-runner
   canonical: false
   control_role: discriminating_control
+  outcomes:
+    s12-overcomes-diffusion:
+      result: FAIL
+      measured_value: 0.1514
+      operator: s12-overcomes-diffusion
+      detail: 0.1514 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s12-conservation:
+      result: PASS
+      measured_value: 0.0
+      operator: s12-conservation
+      detail: 0.0 <= 1e-06
+      evaluated_by: code
+      auto_evaluated: true
+    s12-mechanisms-beat-passive:
+      result: FAIL
+      measured_value: 0.389
+      operator: s12-mechanisms-beat-passive
+      detail: 0.389 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_transport.multicellularity_transport__1796583795__4b55cc
   status: completed
   timestamp: 1796583799.3707361
@@ -261,6 +305,28 @@ runs:
     params_source: dashboard-runner
   canonical: false
   control_role: discriminating_control
+  outcomes:
+    s12-overcomes-diffusion:
+      result: FAIL
+      measured_value: 0.45
+      operator: s12-overcomes-diffusion
+      detail: 0.45 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s12-conservation:
+      result: PASS
+      measured_value: 0.0
+      operator: s12-conservation
+      detail: 0.0 <= 1e-06
+      evaluated_by: code
+      auto_evaluated: true
+    s12-mechanisms-beat-passive:
+      result: PASS
+      measured_value: 0.8337
+      operator: s12-mechanisms-beat-passive
+      detail: 0.8337 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_transport.multicellularity_transport__1796583804__feff2b
   status: completed
   timestamp: 1796583808.6084821
@@ -305,6 +371,28 @@ runs:
     params_source: dashboard-runner
   canonical: false
   control_role: discriminating_control
+  outcomes:
+    s12-overcomes-diffusion:
+      result: PASS
+      measured_value: 0.83
+      operator: s12-overcomes-diffusion
+      detail: 0.83 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s12-conservation:
+      result: PASS
+      measured_value: 0.0
+      operator: s12-conservation
+      detail: 0.0 <= 1e-06
+      evaluated_by: code
+      auto_evaluated: true
+    s12-mechanisms-beat-passive:
+      result: PASS
+      measured_value: 0.9951
+      operator: s12-mechanisms-beat-passive
+      detail: 0.9951 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
 simulation_set:
 - name: baseline-baseline
   kind: single

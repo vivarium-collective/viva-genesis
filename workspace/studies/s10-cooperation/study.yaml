@@ -177,6 +177,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   canonical: true
+  outcomes:
+    s10-clustering-favors-cooperators:
+      result: PASS
+      measured_value: 0.55
+      operator: s10-clustering-favors-cooperators
+      detail: 0.55 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s10-cooperation-spreads:
+      result: PASS
+      measured_value: 0.5
+      operator: s10-cooperation-spreads
+      detail: 0.5 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s10-local-retention-is-the-mechanism:
+      result: PASS
+      measured_value: 0.8
+      operator: s10-local-retention-is-the-mechanism
+      detail: 0.8 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation__1796581562__8a98bb
   status: completed
   timestamp: 1796581566.23488
@@ -224,6 +246,28 @@ runs:
     params_source: dashboard-runner
   canonical: false
   control_role: discriminating_control
+  outcomes:
+    s10-clustering-favors-cooperators:
+      result: FAIL
+      measured_value: -0.15
+      operator: s10-clustering-favors-cooperators
+      detail: -0.15 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s10-cooperation-spreads:
+      result: FAIL
+      measured_value: -0.4856
+      operator: s10-cooperation-spreads
+      detail: -0.4856 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s10-local-retention-is-the-mechanism:
+      result: FAIL
+      measured_value: 0.1
+      operator: s10-local-retention-is-the-mechanism
+      detail: 0.1 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_cooperation.multicellularity_cooperation__1796581571__36f9eb
   status: completed
   timestamp: 1796581575.061064
@@ -271,6 +315,28 @@ runs:
     params_source: dashboard-runner
   canonical: false
   control_role: discriminating_control
+  outcomes:
+    s10-clustering-favors-cooperators:
+      result: PASS
+      measured_value: 0.05
+      operator: s10-clustering-favors-cooperators
+      detail: 0.05 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s10-cooperation-spreads:
+      result: PASS
+      measured_value: 0.2456
+      operator: s10-cooperation-spreads
+      detail: 0.2456 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s10-local-retention-is-the-mechanism:
+      result: FAIL
+      measured_value: 0.3
+      operator: s10-local-retention-is-the-mechanism
+      detail: 0.3 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
 simulation_set:
 - name: baseline-baseline
   kind: single

@@ -179,6 +179,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   canonical: true
+  outcomes:
+    s08-evolves-robust-bodies:
+      result: PASS
+      measured_value: 1.0
+      operator: s08-evolves-robust-bodies
+      detail: 1.0 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s08-geometry-trait-responds:
+      result: PASS
+      measured_value: 1.6
+      operator: s08-geometry-trait-responds
+      detail: 1.6 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s08-entanglement-contributes:
+      result: PASS
+      measured_value: 0.5
+      operator: s08-entanglement-contributes
+      detail: 0.5 > 0.2
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_architecture.multicellularity_architecture__1796579790__47cba0
   status: completed
   timestamp: 1796579794.113346
@@ -222,6 +244,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   control_role: discriminating_control
+  outcomes:
+    s08-evolves-robust-bodies:
+      result: PASS
+      measured_value: 0.52
+      operator: s08-evolves-robust-bodies
+      detail: 0.52 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s08-geometry-trait-responds:
+      result: FAIL
+      measured_value: 0.0
+      operator: s08-geometry-trait-responds
+      detail: 0.0 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s08-entanglement-contributes:
+      result: FAIL
+      measured_value: 0.0385
+      operator: s08-entanglement-contributes
+      detail: 0.0385 > 0.2
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_architecture.multicellularity_architecture__1796579798__fe7197
   status: completed
   timestamp: 1796579802.345104
@@ -265,6 +309,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   control_role: discriminating_control
+  outcomes:
+    s08-evolves-robust-bodies:
+      result: FAIL
+      measured_value: 0.5
+      operator: s08-evolves-robust-bodies
+      detail: 0.5 > 0.5
+      evaluated_by: code
+      auto_evaluated: true
+    s08-geometry-trait-responds:
+      result: PASS
+      measured_value: 0.3716
+      operator: s08-geometry-trait-responds
+      detail: 0.3716 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s08-entanglement-contributes:
+      result: FAIL
+      measured_value: 0.0
+      operator: s08-entanglement-contributes
+      detail: 0.0 > 0.2
+      evaluated_by: code
+      auto_evaluated: true
 simulation_set:
 - name: baseline-baseline
   kind: single

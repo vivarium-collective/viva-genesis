@@ -181,6 +181,28 @@ runs:
     params_captured_at: '2026-12-06'
     params_source: dashboard-runner
   canonical: true
+  outcomes:
+    s13-group-selection-overcomes-conflict:
+      result: PASS
+      measured_value: 0.69077
+      operator: s13-group-selection-overcomes-conflict
+      detail: 0.6908 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s13-between-group-selection-positive:
+      result: PASS
+      measured_value: 0.0035
+      operator: s13-between-group-selection-positive
+      detail: 0.0035 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s13-opposing-cell-selection-present:
+      result: PASS
+      measured_value: -0.00076
+      operator: s13-opposing-cell-selection-present
+      detail: -0.0008 < 0.0
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_individuality.multicellularity_individuality__1796582046__8b95b9
   status: completed
   timestamp: 1796582050.143004
@@ -228,6 +250,28 @@ runs:
     params_source: dashboard-runner
   canonical: false
   control_role: discriminating_control
+  outcomes:
+    s13-group-selection-overcomes-conflict:
+      result: FAIL
+      measured_value: -0.28027
+      operator: s13-group-selection-overcomes-conflict
+      detail: -0.2803 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s13-between-group-selection-positive:
+      result: PASS
+      measured_value: 0.00056
+      operator: s13-between-group-selection-positive
+      detail: 0.0006 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s13-opposing-cell-selection-present:
+      result: PASS
+      measured_value: -0.0014
+      operator: s13-opposing-cell-selection-present
+      detail: -0.0014 < 0.0
+      evaluated_by: code
+      auto_evaluated: true
 - name: viva_genesis.composites.multicellularity_individuality.multicellularity_individuality__1796582054__0327fd
   status: completed
   timestamp: 1796582058.498531
@@ -275,6 +319,28 @@ runs:
     params_source: dashboard-runner
   canonical: false
   control_role: discriminating_control
+  outcomes:
+    s13-group-selection-overcomes-conflict:
+      result: FAIL
+      measured_value: -0.00315
+      operator: s13-group-selection-overcomes-conflict
+      detail: -0.0032 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s13-between-group-selection-positive:
+      result: FAIL
+      measured_value: 0.0
+      operator: s13-between-group-selection-positive
+      detail: 0.0 > 0.0
+      evaluated_by: code
+      auto_evaluated: true
+    s13-opposing-cell-selection-present:
+      result: FAIL
+      measured_value: 0.0
+      operator: s13-opposing-cell-selection-present
+      detail: 0.0 < 0.0
+      evaluated_by: code
+      auto_evaluated: true
 simulation_set:
 - name: baseline-baseline
   kind: single
