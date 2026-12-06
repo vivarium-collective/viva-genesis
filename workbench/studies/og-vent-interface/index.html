@@ -610,7 +610,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Claim</h2>
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="The evolving mineral interface delivers reduced-carbon chemistry only inside a narrow DIC window - under full redox equilibrium, DIC is drawn down before free H2 appears, so the usable window is a thin two-regime band. Qualified: this DIC cliff is the realized result; sustained-flux supply decay and the coupled ledger over longer timescales are planned, not yet run." data-edit-multiline data-edit-label="Claim">The evolving mineral interface delivers reduced-carbon chemistry only inside a narrow DIC window - under full redox equilibrium, DIC is drawn down before free H2 appears, so the usable window is a thin two-regime band. Qualified: this DIC cliff is the realized result; sustained-flux supply decay and the coupled ledger over longer timescales are planned, not yet run.</p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="The evolving mineral interface delivers reduced-carbon chemistry only within a bounded two-regime DIC window — under full redox equilibrium, DIC is drawn down before free H2 appears, so the usable window is narrow (og27-dic-crossover-bounded-window; dic-crossover-sweep passes). Qualified: this DIC-cliff is the realized result; sustained-flux, mineral-evolution supply decay and the coupled ledger over timescales are scaffolded (planned), not yet run." data-edit-multiline data-edit-label="Claim">The evolving mineral interface delivers reduced-carbon chemistry only within a bounded two-regime DIC window — under full redox equilibrium, DIC is drawn down before free H2 appears, so the usable window is narrow (og27-dic-crossover-bounded-window; dic-crossover-sweep passes). Qualified: this DIC-cliff is the realized result; sustained-flux, mineral-evolution supply decay and the coupled ledger over timescales are scaffolded (planned), not yet run.</p>
       
     </div>
 
@@ -686,17 +686,17 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         
         <div class="ov-metric ov-metric-pass">
           <div class="ov-metric-v">PASS</div>
-          <div class="ov-metric-k">dic-crossover-sweep</div>
-        </div>
-        
-        <div class="ov-metric ov-metric-pass">
-          <div class="ov-metric-v">PASS</div>
-          <div class="ov-metric-k">mineral-evolution-supply-decay</div>
+          <div class="ov-metric-k">sustained-reactive-flux-over-timescales</div>
         </div>
         
         <div class="ov-metric ov-metric-pass">
           <div class="ov-metric-v">PASS</div>
           <div class="ov-metric-k">coupled-conservation</div>
+        </div>
+        
+        <div class="ov-metric ov-metric-warn">
+          <div class="ov-metric-v">NOT_EXERCISED</div>
+          <div class="ov-metric-k">mineral-evolution-supply-decay</div>
         </div>
         
       </div>
@@ -1277,6 +1277,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   
 </div>
 
+<div id="study-published-rerun" style="display:none;margin:0 0 16px 0"></div>
+
 <div class="overview-section" id="simulations-section">
   <div id="study-sim-table" style="overflow-x:auto"><div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading simulations…</span></div></div>
   <div id="study-run-detail" style="margin-top:14px"></div>
@@ -1347,6 +1349,9 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 <section class="study-tab-panel" data-kind="audit" id="panel-audit" hidden>
 
   
+  <div id="audit-status-strip" data-slug="og-vent-interface" style="margin:0 0 16px 0"></div>
+
+  
   <div id="audit-readiness" data-slug="og-vent-interface" style="margin:0 0 18px 0">
     <div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading readiness…</span></div>
   </div>
@@ -1376,11 +1381,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     <div class="tests-header">
       <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
         <button id="run-tests-btn" class="btn-primary">Run tests</button>
-        <div class="tests-summary muted" id="tests-summary">— no test results yet —</div>
-      </div>
-      <div class="tests-config" style="margin-top: 6px;">
-        <span class="badge">auto_discover: <code id="tests-auto-discover">true</code></span>
-        <span class="badge">data_source: <code id="tests-data-source">latest_run</code></span>
+        <div class="tests-summary muted" id="tests-summary">Not run yet</div>
       </div>
     </div>
 
@@ -1424,6 +1425,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.0002742</code>
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: H2 source flux sustained (0 -&gt; 2.74e-4 mol/s) over the transport timescale; conservation holds.</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: authored</code>
           
         
       </div>
@@ -1473,6 +1476,8 @@ pass_if: {"detail": "delivery at or above the downstream-required level over the
         
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: Undersaturated dissolution regime (saturation_index -15..-17); porosity opens 0.35-&gt;0.98, mineral_precipitation=0, catalytic_accessibility stays 1 - throttling criterion unexercised at this operating point.</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: authored</code>
           
         
       </div>
@@ -1561,6 +1566,8 @@ pass_if: {"detail": "non-trivial driving force, cross-solver agreement to tolera
         
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: ledger_ok=1 throughout; charge_imbalance=0; flux-divergence residual ~3e-5.</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: authored</code>
           
         
       </div>
@@ -1960,9 +1967,10 @@ pass_if: {"detail": "the crossover is characterized with the ledger closing at e
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "e65895e15a3d2e7bf385d1759f6110e258a072e4", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/e65895e15a3d2e7bf385d1759f6110e258a072e4", "branch": "main", "lockfile": "uv.lock@7332dc9d8bfd", "generated_at": "2026-11-29 03:41 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "36356775a62f5feb0a43dc8d8cf7ef1d058aee56", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/36356775a62f5feb0a43dc8d8cf7ef1d058aee56", "branch": "main", "generated_at": "2026-12-06 00:48 UTC"} };</script>
 <script src="/viva-genesis/workbench/assets/data-source.js"></script>
 <script src="/viva-genesis/workbench/assets/backend-features.js"></script>
+<script src="/viva-genesis/workbench/assets/rerun-link.js"></script>
 <script src="/viva-genesis/workbench/assets/toast.js"></script>
 <script>
 window._studyName = "og-vent-interface";
@@ -2138,6 +2146,8 @@ window._seedFollowupProposal = _seedFollowupProposal;
     if (reproduceBtn) reproduceBtn.style.display = "none";
     var runCurrentBtn = document.getElementById("study-run-current-spec");
     if (runCurrentBtn) runCurrentBtn.style.display = "none";
+    // What a reader may re-run goes to compose-api's own run page (static/rerun-link.js).
+    if (window.RerunLink) window.RerunLink.mount(document.getElementById("study-published-rerun"), window._studyName);
   }
 })();
 </script>

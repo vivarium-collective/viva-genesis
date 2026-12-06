@@ -1,6 +1,6 @@
 {
   "mode": "snapshot",
-  "repo": "https://github.com/vivarium-collective/viva-genesis",
-  "commit": "e65895e15a3d2e7bf385d1759f6110e258a072e4",
+  "repo": "https://github.com/vivarium-collective/viva-genesis.git",
+  "commit": "36356775a62f5feb0a43dc8d8cf7ef1d058aee56",
   "generated_from_ref": "main"
 }

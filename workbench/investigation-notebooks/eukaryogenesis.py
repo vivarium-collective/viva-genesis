@@ -37,11 +37,1204 @@ if _os.environ.get("PYTHONUTF8") != "1":
 
 # **Competing frameworks**
 #
-# - **Syntrophy-first**
-# - **Host-complexity-first**
-# - **Respiratory-capable host**
-# - **Community / sequential association**
-# - **Stable ectosymbiosis**
+# - T
+# - h
+# - e
+# - 
+# - c
+# - a
+# - m
+# - p
+# - a
+# - i
+# - g
+# - n
+# - 
+# - t
+# - e
+# - s
+# - t
+# - s
+# - 
+# - f
+# - i
+# - v
+# - e
+# - 
+# - h
+# - y
+# - p
+# - o
+# - t
+# - h
+# - e
+# - s
+# - i
+# - s
+# - 
+# - f
+# - a
+# - m
+# - i
+# - l
+# - i
+# - e
+# - s
+# - 
+# - h
+# - e
+# - a
+# - d
+# - 
+# - t
+# - o
+# - 
+# - h
+# - e
+# - a
+# - d
+# - 
+# - r
+# - a
+# - t
+# - h
+# - e
+# - r
+# - 
+# - t
+# - h
+# - a
+# - n
+# - 
+# - a
+# - s
+# - s
+# - u
+# - m
+# - i
+# - n
+# - g
+# - 
+# - o
+# - n
+# - e
+# - 
+# - h
+# - i
+# - s
+# - t
+# - o
+# - r
+# - y
+# - ,
+# - 
+# - e
+# - a
+# - c
+# - h
+# - 
+# - a
+# - u
+# - t
+# - h
+# - o
+# - r
+# - e
+# - d
+# - 
+# - s
+# - o
+# - 
+# - t
+# - h
+# - e
+# - 
+# - c
+# - y
+# - c
+# - l
+# - e
+# - 
+# - c
+# - a
+# - n
+# - 
+# - h
+# - o
+# - l
+# - d
+# - 
+# - t
+# - h
+# - e
+# - m
+# - 
+# - i
+# - n
+# - 
+# - t
+# - e
+# - n
+# - s
+# - i
+# - o
+# - n
+# - :
+# - 
+# - H
+# - 1
+# - 
+# - S
+# - y
+# - n
+# - t
+# - r
+# - o
+# - p
+# - h
+# - y
+# - -
+# - f
+# - i
+# - r
+# - s
+# - t
+# - 
+# - —
+# - 
+# - m
+# - e
+# - t
+# - a
+# - b
+# - o
+# - l
+# - i
+# - c
+# - 
+# - c
+# - o
+# - m
+# - p
+# - l
+# - e
+# - m
+# - e
+# - n
+# - t
+# - a
+# - r
+# - i
+# - t
+# - y
+# - 
+# - s
+# - e
+# - l
+# - e
+# - c
+# - t
+# - s
+# - 
+# - f
+# - o
+# - r
+# - 
+# - p
+# - r
+# - o
+# - x
+# - i
+# - m
+# - i
+# - t
+# - y
+# - 
+# - b
+# - e
+# - f
+# - o
+# - r
+# - e
+# - 
+# - e
+# - n
+# - c
+# - l
+# - o
+# - s
+# - u
+# - r
+# - e
+# - 
+# - (
+# - d
+# - i
+# - s
+# - c
+# - r
+# - i
+# - m
+# - i
+# - n
+# - a
+# - t
+# - o
+# - r
+# - :
+# - 
+# - s
+# - e
+# - l
+# - e
+# - c
+# - t
+# - i
+# - o
+# - n
+# - 
+# - f
+# - o
+# - r
+# - 
+# - a
+# - d
+# - h
+# - e
+# - s
+# - i
+# - o
+# - n
+# - 
+# - /
+# - 
+# - e
+# - n
+# - c
+# - o
+# - u
+# - n
+# - t
+# - e
+# - r
+# - 
+# - p
+# - e
+# - r
+# - s
+# - i
+# - s
+# - t
+# - e
+# - n
+# - c
+# - e
+# - 
+# - u
+# - n
+# - d
+# - e
+# - r
+# - 
+# - d
+# - i
+# - f
+# - f
+# - u
+# - s
+# - i
+# - o
+# - n
+# - -
+# - l
+# - i
+# - m
+# - i
+# - t
+# - e
+# - d
+# - 
+# - e
+# - x
+# - c
+# - h
+# - a
+# - n
+# - g
+# - e
+# - ;
+# - 
+# - c
+# - f
+# - .
+# - 
+# - I
+# - m
+# - a
+# - c
+# - h
+# - i
+# - 
+# - 2
+# - 0
+# - 2
+# - 0
+# - 
+# - e
+# - n
+# - t
+# - a
+# - n
+# - g
+# - l
+# - e
+# - -
+# - e
+# - n
+# - g
+# - u
+# - l
+# - f
+# - -
+# - e
+# - n
+# - d
+# - o
+# - g
+# - e
+# - n
+# - i
+# - z
+# - e
+# - )
+# - .
+# - 
+# - H
+# - 2
+# - 
+# - H
+# - o
+# - s
+# - t
+# - -
+# - c
+# - o
+# - m
+# - p
+# - l
+# - e
+# - x
+# - i
+# - t
+# - y
+# - -
+# - f
+# - i
+# - r
+# - s
+# - t
+# - 
+# - —
+# - 
+# - p
+# - r
+# - o
+# - t
+# - r
+# - u
+# - s
+# - i
+# - o
+# - n
+# - s
+# - 
+# - a
+# - n
+# - d
+# - 
+# - c
+# - o
+# - m
+# - p
+# - a
+# - r
+# - t
+# - m
+# - e
+# - n
+# - t
+# - a
+# - l
+# - 
+# - m
+# - a
+# - c
+# - h
+# - i
+# - n
+# - e
+# - r
+# - y
+# - 
+# - p
+# - a
+# - r
+# - t
+# - i
+# - a
+# - l
+# - l
+# - y
+# - 
+# - p
+# - r
+# - e
+# - c
+# - e
+# - d
+# - e
+# - 
+# - s
+# - y
+# - m
+# - b
+# - i
+# - o
+# - s
+# - i
+# - s
+# - 
+# - (
+# - d
+# - i
+# - s
+# - c
+# - r
+# - i
+# - m
+# - i
+# - n
+# - a
+# - t
+# - o
+# - r
+# - :
+# - 
+# - e
+# - n
+# - c
+# - l
+# - o
+# - s
+# - u
+# - r
+# - e
+# - 
+# - a
+# - c
+# - c
+# - e
+# - s
+# - s
+# - i
+# - b
+# - i
+# - l
+# - i
+# - t
+# - y
+# - 
+# - a
+# - s
+# - 
+# - a
+# - 
+# - f
+# - u
+# - n
+# - c
+# - t
+# - i
+# - o
+# - n
+# - 
+# - o
+# - f
+# - 
+# - p
+# - r
+# - e
+# - -
+# - e
+# - x
+# - i
+# - s
+# - t
+# - i
+# - n
+# - g
+# - 
+# - h
+# - o
+# - s
+# - t
+# - 
+# - m
+# - o
+# - r
+# - p
+# - h
+# - o
+# - l
+# - o
+# - g
+# - y
+# - ;
+# - 
+# - c
+# - f
+# - .
+# - 
+# - B
+# - a
+# - u
+# - m
+# - 
+# - &
+# - 
+# - B
+# - a
+# - u
+# - m
+# - 
+# - 2
+# - 0
+# - 1
+# - 4
+# - 
+# - i
+# - n
+# - s
+# - i
+# - d
+# - e
+# - -
+# - o
+# - u
+# - t
+# - 
+# - t
+# - o
+# - p
+# - o
+# - l
+# - o
+# - g
+# - y
+# - )
+# - .
+# - 
+# - H
+# - 3
+# - 
+# - R
+# - e
+# - s
+# - p
+# - i
+# - r
+# - a
+# - t
+# - o
+# - r
+# - y
+# - -
+# - c
+# - a
+# - p
+# - a
+# - b
+# - l
+# - e
+# - 
+# - h
+# - o
+# - s
+# - t
+# - 
+# - —
+# - 
+# - t
+# - h
+# - e
+# - 
+# - h
+# - o
+# - s
+# - t
+# - 
+# - a
+# - l
+# - r
+# - e
+# - a
+# - d
+# - y
+# - 
+# - p
+# - o
+# - s
+# - s
+# - e
+# - s
+# - s
+# - e
+# - s
+# - 
+# - s
+# - u
+# - b
+# - s
+# - t
+# - a
+# - n
+# - t
+# - i
+# - a
+# - l
+# - 
+# - e
+# - n
+# - e
+# - r
+# - g
+# - y
+# - 
+# - m
+# - e
+# - t
+# - a
+# - b
+# - o
+# - l
+# - i
+# - s
+# - m
+# - 
+# - (
+# - d
+# - i
+# - s
+# - c
+# - r
+# - i
+# - m
+# - i
+# - n
+# - a
+# - t
+# - o
+# - r
+# - :
+# - 
+# - m
+# - a
+# - r
+# - g
+# - i
+# - n
+# - a
+# - l
+# - 
+# - A
+# - T
+# - P
+# - 
+# - /
+# - 
+# - f
+# - i
+# - t
+# - n
+# - e
+# - s
+# - s
+# - 
+# - a
+# - d
+# - v
+# - a
+# - n
+# - t
+# - a
+# - g
+# - e
+# - 
+# - o
+# - f
+# - 
+# - i
+# - n
+# - t
+# - e
+# - r
+# - n
+# - a
+# - l
+# - i
+# - z
+# - a
+# - t
+# - i
+# - o
+# - n
+# - 
+# - a
+# - c
+# - r
+# - o
+# - s
+# - s
+# - 
+# - O
+# - 2
+# - 
+# - a
+# - n
+# - d
+# - 
+# - r
+# - e
+# - d
+# - o
+# - x
+# - 
+# - r
+# - e
+# - g
+# - i
+# - m
+# - e
+# - s
+# - )
+# - .
+# - 
+# - H
+# - 4
+# - 
+# - C
+# - o
+# - m
+# - m
+# - u
+# - n
+# - i
+# - t
+# - y
+# - 
+# - /
+# - 
+# - s
+# - e
+# - q
+# - u
+# - e
+# - n
+# - t
+# - i
+# - a
+# - l
+# - 
+# - a
+# - s
+# - s
+# - o
+# - c
+# - i
+# - a
+# - t
+# - i
+# - o
+# - n
+# - 
+# - —
+# - 
+# - m
+# - u
+# - l
+# - t
+# - i
+# - p
+# - l
+# - e
+# - 
+# - p
+# - a
+# - r
+# - t
+# - n
+# - e
+# - r
+# - s
+# - 
+# - o
+# - r
+# - 
+# - e
+# - a
+# - r
+# - l
+# - i
+# - e
+# - r
+# - 
+# - e
+# - c
+# - o
+# - l
+# - o
+# - g
+# - i
+# - c
+# - a
+# - l
+# - 
+# - g
+# - u
+# - i
+# - l
+# - d
+# - s
+# - 
+# - p
+# - r
+# - e
+# - c
+# - e
+# - d
+# - e
+# - 
+# - s
+# - t
+# - a
+# - b
+# - l
+# - e
+# - 
+# - i
+# - n
+# - t
+# - e
+# - g
+# - r
+# - a
+# - t
+# - i
+# - o
+# - n
+# - 
+# - (
+# - d
+# - i
+# - s
+# - c
+# - r
+# - i
+# - m
+# - i
+# - n
+# - a
+# - t
+# - o
+# - r
+# - :
+# - 
+# - t
+# - w
+# - o
+# - -
+# - s
+# - p
+# - e
+# - c
+# - i
+# - e
+# - s
+# - 
+# - v
+# - s
+# - 
+# - m
+# - u
+# - l
+# - t
+# - i
+# - s
+# - p
+# - e
+# - c
+# - i
+# - e
+# - s
+# - 
+# - h
+# - i
+# - s
+# - t
+# - o
+# - r
+# - i
+# - e
+# - s
+# - ,
+# - 
+# - i
+# - n
+# - c
+# - l
+# - u
+# - d
+# - i
+# - n
+# - g
+# - 
+# - p
+# - a
+# - r
+# - t
+# - n
+# - e
+# - r
+# - 
+# - r
+# - e
+# - p
+# - l
+# - a
+# - c
+# - e
+# - m
+# - e
+# - n
+# - t
+# - )
+# - .
+# - 
+# - H
+# - 5
+# - 
+# - S
+# - t
+# - a
+# - b
+# - l
+# - e
+# - 
+# - e
+# - c
+# - t
+# - o
+# - s
+# - y
+# - m
+# - b
+# - i
+# - o
+# - s
+# - i
+# - s
+# - 
+# - —
+# - 
+# - i
+# - n
+# - t
+# - i
+# - m
+# - a
+# - t
+# - e
+# - 
+# - c
+# - o
+# - n
+# - t
+# - a
+# - c
+# - t
+# - 
+# - r
+# - e
+# - m
+# - a
+# - i
+# - n
+# - s
+# - 
+# - f
+# - a
+# - v
+# - o
+# - r
+# - e
+# - d
+# - 
+# - w
+# - i
+# - t
+# - h
+# - o
+# - u
+# - t
+# - 
+# - i
+# - n
+# - t
+# - e
+# - r
+# - n
+# - a
+# - l
+# - i
+# - z
+# - a
+# - t
+# - i
+# - o
+# - n
+# - 
+# - (
+# - d
+# - i
+# - s
+# - c
+# - r
+# - i
+# - m
+# - i
+# - n
+# - a
+# - t
+# - o
+# - r
+# - :
+# - 
+# - p
+# - e
+# - r
+# - s
+# - i
+# - s
+# - t
+# - e
+# - n
+# - t
+# - 
+# - s
+# - u
+# - r
+# - f
+# - a
+# - c
+# - e
+# - 
+# - a
+# - s
+# - s
+# - o
+# - c
+# - i
+# - a
+# - t
+# - i
+# - o
+# - n
+# - 
+# - b
+# - e
+# - a
+# - t
+# - s
+# - 
+# - e
+# - n
+# - c
+# - l
+# - o
+# - s
+# - u
+# - r
+# - e
+# - 
+# - o
+# - v
+# - e
+# - r
+# - 
+# - p
+# - a
+# - r
+# - t
+# - 
+# - o
+# - f
+# - 
+# - p
+# - a
+# - r
+# - a
+# - m
+# - e
+# - t
+# - e
+# - r
+# - 
+# - s
+# - p
+# - a
+# - c
+# - e
+# - ,
+# - 
+# - t
+# - h
+# - e
+# - 
+# - e
+# - x
+# - p
+# - l
+# - i
+# - c
+# - i
+# - t
+# - 
+# - n
+# - u
+# - l
+# - l
+# - 
+# - t
+# - o
+# - 
+# - o
+# - r
+# - g
+# - a
+# - n
+# - e
+# - l
+# - l
+# - o
+# - g
+# - e
+# - n
+# - e
+# - s
+# - i
+# - s
+# - )
+# - .
 
 """Setup — environment & helpers (runs automatically; open only to inspect).
 
@@ -74,8 +1267,8 @@ if _env and Path(_env).is_dir():
     REPO = Path(_env)
 if REPO is None:
     REPO = _find_repo_root(Path.cwd().resolve())
-if REPO is None and Path('/home/runner/work/viva-genesis/viva-genesis').is_dir():
-    REPO = Path('/home/runner/work/viva-genesis/viva-genesis')
+if REPO is None and Path('/Users/eranagmon/code/viva-genesis').is_dir():
+    REPO = Path('/Users/eranagmon/code/viva-genesis')
 if REPO is None:
     REPO = Path.cwd()
 sys.path.insert(0, str(REPO))
@@ -258,7 +1451,7 @@ def _render_one(address, config, runs_db, study_yaml, overrides=None):
 #
 # **Hypothesis.** Under at least one field-consistent redox/substrate regime, a reconstructed archaeal-host / bacterial-partner pair achieves partner-dependent growth (each grows better together than alone) on mass-balanced exchange fluxes, while a no-exchange / parasitic control does not.
 #
-# **Claim.** An archaeal-bacterial partnership can become mutually beneficial under restricted redox and substrate conditions: a connected cross-feeding community develops functional redundancy that an isolated (no-exchange) control does not, on mass-balanced exchange. But the benefit is not necessarily stable or obligate, and it disappears outside the feasible regime.
+# **Claim.** An archaeal-bacterial association can become mutually beneficial under restricted redox and substrate regimes — a connected cross-feeding community develops functional redundancy that an isolated (no-exchange) control does not, on mass-balanced exchange — but the benefit is not necessarily stable or obligate and disappears outside the feasible regime.
 
 # ### Parameters
 #
@@ -378,7 +1571,7 @@ _save_viz('s1-metabolic-partnership', 'partner-dependent-advantage', _render_one
 #
 # **Hypothesis.** Below a critical diffusion length the cross-feeding flux is distance-dependent and selects for sustained contact; under well-mixed (high-diffusion) conditions the proximity advantage collapses, so selection for contact is a spatial-structure effect, not a given.
 #
-# **Claim.** Selection can favor sustained contact. In spatially structured (low-diffusion) settings the S1 cross-feeding flux is strongly distance-dependent - close (mixed) partners sustain the exchange, distant (segregated) ones lose it - a precondition for intimate symbiosis. The advantage vanishes when well-mixed, so proximity selection depends on spatial structure.
+# **Claim.** Selection may favor sustained contact: in spatially structured (low-diffusion) environments the S1 cross-feeding flux is strongly distance-dependent — proximate (mixed) partners sustain the exchange while distant (segregated) partners lose it — creating a precondition for intimate symbiosis. The advantage vanishes under high diffusion (well-mixed), so proximity selection is contingent on spatial structure.
 
 # ### Parameters
 #
@@ -484,7 +1677,7 @@ _save_viz('s2-ecology-to-proximity', 'proximity-selects-contact', _render_one('l
 #
 # **Hypothesis.** Under cryo-ET-constrained bending moduli and adhesion, at least one topology (classical engulfment or inside-out wrapping) reaches a stable enclosed state over a realistic partner-size range with conserved membrane area, while a no-enclosure or weak-adhesion control does not.
 #
-# **Claim.** Physical enclosure is a separate hurdle from metabolic benefit. Under favorable area and adhesion budgets, protrusion mechanics can reach stable wrapping across most of the partner-size range - but a beneficial symbiosis does not imply the ability to engulf, and enclosure fails without wrapping or when adhesion cannot pay the bending cost.
+# **Claim.** Physical enclosure is a separate hurdle from metabolic benefit (S1/S2): observed protrusion mechanics can, under favorable area and adhesion budgets, reach stable wrapping over a majority of the partner-size range — but a beneficial symbiosis need not imply ingestive ability, and enclosure fails without wrapping (no-enclosure) or when adhesion cannot pay the bending cost.
 
 # ### Parameters
 #
@@ -640,7 +1833,7 @@ _save_viz('s3-protrusions-to-enclosure', 'wrapping-size-window', _render_one('',
 #
 # **Hypothesis.** Internalization is net-positive only in a restricted regime: where the pump is efficient enough to internalize gradient generation before the external gradient collapses. Outside that regime (a weak pump) the population cannot pay the Sojo membrane cost and collapses.
 #
-# **Claim.** An enclosed partner gains organelle-like function only under restricted conditions: internalizing gradient generation pays off and the population persists only where the pump is efficient. Where the pump is weak, internalization cannot cover the membrane cost and the population collapses.
+# **Claim.** An enclosed partner may develop organelle-like function only under restricted physiological conditions: internalization yields a net energetic benefit (the population internalizes gradient generation and persists) solely where the pump is efficient; there exist regimes (a weak pump) where internalization cannot pay the membrane cost and the population collapses.
 
 # ### Parameters
 #
@@ -724,7 +1917,7 @@ _save_viz('s4-compartmental-energetic-coupling', 'internalization-net-benefit', 
 #
 # **Hypothesis.** Stable heritable integration requires high-fidelity vertical transmission: only above the Eigen error threshold does the inherited phenotype persist with function across generations. Below threshold (low fidelity) the lineage collapses; without an inheritance mechanism (non-heritable) there is no vertical transmission at all.
 #
-# **Claim.** Integration becomes heritable and coordinated - a new evolutionary individual - only once vertical-transmission fidelity crosses the Eigen error threshold; above it, the inherited phenotype persists with function across generations. Below threshold the lineage hits the error catastrophe and collapses; a non-heritable mechanism transmits nothing.
+# **Claim.** Integration becomes heritable and coordinated — a new evolutionary individual emerges — only when vertical-transmission fidelity crosses the Eigen error threshold, after which the inherited phenotype persists with function across generations. Below threshold (low-fidelity template) the lineage hits the error catastrophe and collapses; a non-heritable mechanism transmits nothing.
 
 # ### Parameters
 #
@@ -1402,8 +2595,11 @@ else:
 #
 # | test | measures | passes if |
 # | --- | --- | --- |
-# | mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability _(primary)_ | kind=derived_scalar path=n_stalled / (n_attempting + n_sealed + n_stalled) | op < value 0.1 provenance {'kind': 'calibration', 'note': 'Baseline run of proto_endosymbiosis_enclosure (defaults, seed=1, 120 steps): trajectory-mean ruptured fraction = 0.271 (settled last-quartile stalled fraction = 0.313). The baseline exceeds the 0.1 safe-enclosure bound, so this discriminating test FAILs honestly — roughly 27-31% of enclosure attempts rupture under the default unwrap (wall-rupture) rate.'} |
-# | mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure _(primary)_ | probability_of_stable_enclosure | op >= value 0.5 provenance {'kind': 'calibration', 'note': 'Baseline run of proto_endosymbiosis_enclosure (defaults, seed=1, 120 steps): settled sealed fraction = 0.627, above the 0.5 majority bound => PASS. The complementary ~0.31 ruptured + ~0.06 still-attempting fractions account for the balance.'} |
+# | mw-s1-wall-rupture-deformability-tradeoff-discriminates-lysis-probability _(primary)_ | lysis_probability | op < value 0.1 |
+# | mw-s1-wall-rupture-deformability-tradeoff-membrane-tension _(secondary)_ | membrane_tension |  |
+# | mw-s1-wall-rupture-deformability-tradeoff-osmotic-pressure-difference _(secondary)_ | osmotic_pressure_difference |  |
+# | mw-s1-wall-rupture-deformability-tradeoff-deformation-energy _(secondary)_ | deformation_energy |  |
+# | mw-s1-wall-rupture-deformability-tradeoff-discriminates-probability-of-membrane-intact-enclosure _(primary)_ | probability_of_membrane_intact_enclosure | op >= value 0.5 |
 
 # ## Study: Does the partnership create a capability neither free-living partner sustains alone, or only an additive benefit? (`mw-s3-emergent-capability-vs-additive-benefit`)
 #
@@ -1472,7 +2668,10 @@ else:
 #
 # | test | measures | passes if |
 # | --- | --- | --- |
-# | mw-s3-emergent-capability-vs-additive-benefit-discriminates-emergent-capability-gain _(primary)_ | mutualistic_exchange_benefit | op > value 0.0 provenance {'kind': 'calibration', 'note': 'Baseline run of proto_endosymbiosis_multimetab (defaults, seed=1, 120 steps): settled symbiont_a_conc=1.70, host_b_conc=1.52, Liebig min (mutualistic_exchange_benefit) = 1.516 > 0 => PASS. Threshold is the existence bound (>0), not an emergence/super-additivity bound, which this single-arm study cannot test.'} |
+# | mw-s3-emergent-capability-vs-additive-benefit-discriminates-emergent-capability-gain _(primary)_ | emergent_capability_gain | op > value 0.0 |
+# | mw-s3-emergent-capability-vs-additive-benefit-capability-under-restriction _(secondary)_ | capability_under_restriction |  |
+# | mw-s3-emergent-capability-vs-additive-benefit-atp-yield-vs-best-single-partner _(secondary)_ | atp_yield_vs_best_single_partner |  |
+# | mw-s3-emergent-capability-vs-additive-benefit-discriminates-net-fitness-advantage-of-internalization _(primary)_ | net_fitness_advantage_of_internalization | op <= value 0.0 |
 
 # ## Study: Do division synchronization, copy-number segregation, and conflict suppression make host and partner a single heritable individual? (`mw-s5-division-sync-and-conflict-suppression`)
 #
@@ -1542,7 +2741,10 @@ else:
 #
 # | test | measures | passes if |
 # | --- | --- | --- |
-# | mw-s5-division-sync-and-conflict-suppression-discriminates-transmission-fidelity-under-conflict _(primary)_ | endosymbiont_retention_fraction | op >= value 0.5 provenance {'kind': 'calibration', 'note': 'Baseline run of proto_endosymbiosis_transmission (defaults: fidelity=0.95, loss_rate=0.05, seed=1, 120 steps): settled symbiont-bearing fraction = 0.609 (settled n_sym=121.9, n_free=78.1), above the 0.5 majority-retention bound => PASS.'} |
+# | mw-s5-division-sync-and-conflict-suppression-discriminates-transmission-fidelity-under-conflict _(primary)_ | transmission_fidelity_under_conflict | op >= value 0.5 |
+# | mw-s5-division-sync-and-conflict-suppression-cheater-invasion-resistance _(secondary)_ | cheater_invasion_resistance |  |
+# | mw-s5-division-sync-and-conflict-suppression-division-synchronization-index _(secondary)_ | division_synchronization_index |  |
+# | mw-s5-division-sync-and-conflict-suppression-lineage-heritability _(secondary)_ | lineage_heritability |  |
 
 # ## Open decisions
 # - Which two or more candidate archaeal-host / bacterial-partner genome pairs anchor S1 (e.g. Asgard + alphaproteobacterium selections from GTDB/NCBI), and under which redox / substrate regimes (anaerobic, micro-aerobic, oxygen-tolerant) are they first tested?

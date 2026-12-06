@@ -610,7 +610,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Claim</h2>
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="A self-maintaining protocell reproduces by metabolism-coupled growth and division into a lineage. Metabolism drives growth to division at measured geometry with viable daughters (beating a null where growth is decoupled or division imposed); net throughput grows the compartment to division rather than lysis or starvation, mass-conserved; and a dividing individual builds a &gt;=3-generation lineage with volume conserved. Qualified (coarse geometry/budget abstraction)." data-edit-multiline data-edit-label="Claim">A self-maintaining protocell reproduces by metabolism-coupled growth and division into a lineage. Metabolism drives growth to division at measured geometry with viable daughters (beating a null where growth is decoupled or division imposed); net throughput grows the compartment to division rather than lysis or starvation, mass-conserved; and a dividing individual builds a &gt;=3-generation lineage with volume conserved. Qualified (coarse geometry/budget abstraction).</p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="A self-maintaining protocell reproduces by metabolism-coupled growth and division into a lineage. Metabolism drives growth to a division at measured geometry with viable daughters, beating a null where growth is decoupled from metabolism or division is imposed (og-33, qualified); net throughput grows the compartment to division rather than lysis or starvation, mass-conserved, where a no-throughput ablation does not (og-growth-division, supported); and a growing, dividing individual builds a &gt;=3-generation lineage with volume conserved across division (og-growth-alt, supported). Headline verdict qualified (coarse-grained geometry/budget abstraction); every matched null and every arm verdict preserved." data-edit-multiline data-edit-label="Claim">A self-maintaining protocell reproduces by metabolism-coupled growth and division into a lineage. Metabolism drives growth to a division at measured geometry with viable daughters, beating a null where growth is decoupled from metabolism or division is imposed (og-33, qualified); net throughput grows the compartment to division rather than lysis or starvation, mass-conserved, where a no-throughput ablation does not (og-growth-division, supported); and a growing, dividing individual builds a &gt;=3-generation lineage with volume conserved across division (og-growth-alt, supported). Headline verdict qualified (coarse-grained geometry/budget abstraction); every matched null and every arm verdict preserved.</p>
       
     </div>
 
@@ -1413,6 +1413,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   
 </div>
 
+<div id="study-published-rerun" style="display:none;margin:0 0 16px 0"></div>
+
 <div class="overview-section" id="simulations-section">
   <div id="study-sim-table" style="overflow-x:auto"><div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading simulations…</span></div></div>
   <div id="study-run-detail" style="margin-top:14px"></div>
@@ -1483,6 +1485,9 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 <section class="study-tab-panel" data-kind="audit" id="panel-audit" hidden>
 
   
+  <div id="audit-status-strip" data-slug="og-reproduction" style="margin:0 0 16px 0"></div>
+
+  
   <div id="audit-readiness" data-slug="og-reproduction" style="margin:0 0 18px 0">
     <div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading readiness…</span></div>
   </div>
@@ -1512,11 +1517,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     <div class="tests-header">
       <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
         <button id="run-tests-btn" class="btn-primary">Run tests</button>
-        <div class="tests-summary muted" id="tests-summary">— no test results yet —</div>
-      </div>
-      <div class="tests-config" style="margin-top: 6px;">
-        <span class="badge">auto_discover: <code id="tests-auto-discover">true</code></span>
-        <span class="badge">data_source: <code id="tests-data-source">latest_run</code></span>
+        <div class="tests-summary muted" id="tests-summary">Not run yet</div>
       </div>
     </div>
 
@@ -1772,12 +1773,12 @@ pass_if: {"detail": "dividing-protocell handoff available", "op": "threshold"}</
         
         data-pytest-node="net-growth-to-division"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">net-growth-to-division</strong>
         
@@ -1785,6 +1786,26 @@ pass_if: {"detail": "dividing-protocell handoff available", "op": "threshold"}</
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">A matched network state drives sustained net osmotic growth to repeated DIVISION — the compartment&#39;s chemistry changes its physical fate (product accumulation → osmotic pressure → solvent influx → volume → division).</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 8.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 8 &gt; 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;net-growth-to-division&#39;, &#39;label&#39;: &#34;A matched network state drives sustained net osmotic growth to repeated DIVISION — the compartment&#39;s chemistry changes its physical fate (product accumulation → osmotic pressure → solvent influx → volume → division).&#34;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 8.0, &#39;meter&#39;: 1.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 8.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;muchowska2019synthesis; jordan2019promotion&#39;}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -1812,12 +1833,12 @@ cites:   ["muchowska2019synthesis", "jordan2019promotion"]</pre>
         
         data-pytest-node="mass-conserved-across-division"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">mass-conserved-across-division</strong>
         
@@ -1825,6 +1846,26 @@ cites:   ["muchowska2019synthesis", "jordan2019promotion"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Osmolyte mass is conserved to machine precision across growth AND division — division halves volume and contents exactly and the leak is capped at the amount present, so the balance residual (N0 + produced − N − leaked − daughter_mass) stays ~0.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 4.468e-32 &lt; 1e-18</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&lt;</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;mass-conserved-across-division&#39;, &#39;label&#39;: &#39;Osmolyte mass is conserved to machine precision across growth AND division — division halves volume and contents exactly and the leak is capped at the amount present, so the balance residual (N0 + produced − N − leaked − daughter_mass) stays ~0.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.0, &#39;meter&#39;: 1.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: &#39;1e-18&#39;, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&lt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: &#39;1e-18&#39;, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -1851,12 +1892,12 @@ pass_if: {"detail": "mass conserved across the growth/division cycle (residual b
         
         data-pytest-node="division-not-lysis-or-starvation"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">division-not-lysis-or-starvation</strong>
         
@@ -1864,6 +1905,22 @@ pass_if: {"detail": "mass conserved across the growth/division cycle (residual b
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The viable growth→division band is BOUNDED: at the same throughput, a too-permeable membrane starves (the product leaks out, the osmotic pressure never builds, the compartment does not grow) and a too-impermeable membrane lyses (the osmotic pressure spikes past the burst tension) — division is the intermediate, matched fate.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 8</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: cross_run</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: matched → 8 divisions (grow→divide); too-permeable → 0 divisions, net growth 1.00 (starvation, no osmotic build-up); too-impermeable → lysed=1 at peak pressure 150727 Pa (lysis) — the viable growth→division band is bounded between starvation and lysis</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -1891,12 +1948,12 @@ cites:   ["jordan2019promotion"]</pre>
         
         data-pytest-node="ablation-no-throughput-no-growth"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">ablation-no-throughput-no-growth</strong>
         
@@ -1904,6 +1961,22 @@ cites:   ["jordan2019promotion"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Feature ablation: with no autocatalytic/metabolic source (zero network throughput) there is no product, no osmotic pressure, and no growth or division — the growth is driven by the chemistry, not by the compartment physics alone.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: cross_run</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: favorable → 8 divisions; zero-throughput ablation → 0 divisions, net growth 1.040 (no autocatalytic source ⇒ no osmotic growth)</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -1930,12 +2003,12 @@ pass_if: {"detail": "favorable divides; zero-throughput ablation shows no divisi
         
         data-pytest-node="lineage-reaches-three-generations"
         data-classification="primary"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">lineage-reaches-three-generations</strong>
         
@@ -1943,26 +2016,6 @@ pass_if: {"detail": "favorable divides; zero-throughput ablation shows no divisi
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">A founder individual grows and divides, its daughters grow and divide in turn, so the lineage in the agents map reaches at least 3 generations.</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 5.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 5 &gt;= 3.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;lineage-reaches-three-generations&#39;, &#39;label&#39;: &#39;A founder individual grows and divides, its daughters grow and divide in turn, so the lineage in the agents map reaches at least 3 generations.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 5.0, &#39;meter&#39;: 0.8333333333333333, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 3.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 2.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -1989,12 +2042,12 @@ pass_if: {"detail": "a \u003e=3-generation lineage forms (peak reaches generatio
         
         data-pytest-node="division-conserves-volume"
         data-classification="primary"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">division-conserves-volume</strong>
         
@@ -2002,26 +2055,6 @@ pass_if: {"detail": "a \u003e=3-generation lineage forms (peak reaches generatio
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Every _divide conserves matter and volume — the daughters&#39; volumes sum to the mother&#39;s, so the total volume is constant across the lineage and the partition residual is 0.</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0 &lt;= 1e-09</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&lt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;division-conserves-volume&#39;, &#39;label&#39;: &#34;Every _divide conserves matter and volume — the daughters&#39; volumes sum to the mother&#39;s, so the total volume is constant across the lineage and the partition residual is 0.&#34;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.0, &#39;meter&#39;: 1.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: &#39;1e-09&#39;, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&lt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: &#39;1e-09&#39;, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2193,7 +2226,7 @@ pass_if: {"detail": "partition residual ~ 0 at every division (conserving split)
       <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
         <span class="gate-status-passed" style="padding:2px 12px;border-radius:9999px;font-weight:700;font-size:0.85em">passed</span>
         <span class="muted small">evaluated by code</span>
-        <span class="muted small">2/12 passed</span>
+        <span class="muted small">4/12 passed</span>
       </div>
       
     </div>
@@ -2248,8 +2281,8 @@ pass_if: {"detail": "partition residual ~ 0 at every division (conserving split)
       
       
       <p class="muted" style="margin:0;font-size:0.9em">
-        <strong>2</strong> test outcomes
-        — <span style="color:#065f46;font-weight:600">2 PASS</span> ·
+        <strong>4</strong> test outcomes
+        — <span style="color:#065f46;font-weight:600">4 PASS</span> ·
         <span style="color:#991b1b;font-weight:600">0 FAIL</span>.
         Per-test outcomes (measured value · evaluator · band) are canonical on the
         <a onclick="_setStudyTab('audit')" style="cursor:pointer;color:#3b82f6;text-decoration:underline">Tests (in Audit) →</a>.
@@ -2345,9 +2378,10 @@ pass_if: {"detail": "partition residual ~ 0 at every division (conserving split)
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "e65895e15a3d2e7bf385d1759f6110e258a072e4", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/e65895e15a3d2e7bf385d1759f6110e258a072e4", "branch": "main", "lockfile": "uv.lock@7332dc9d8bfd", "generated_at": "2026-11-29 03:41 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "36356775a62f5feb0a43dc8d8cf7ef1d058aee56", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/36356775a62f5feb0a43dc8d8cf7ef1d058aee56", "branch": "main", "generated_at": "2026-12-06 00:48 UTC"} };</script>
 <script src="/viva-genesis/workbench/assets/data-source.js"></script>
 <script src="/viva-genesis/workbench/assets/backend-features.js"></script>
+<script src="/viva-genesis/workbench/assets/rerun-link.js"></script>
 <script src="/viva-genesis/workbench/assets/toast.js"></script>
 <script>
 window._studyName = "og-reproduction";
@@ -2523,6 +2557,8 @@ window._seedFollowupProposal = _seedFollowupProposal;
     if (reproduceBtn) reproduceBtn.style.display = "none";
     var runCurrentBtn = document.getElementById("study-run-current-spec");
     if (runCurrentBtn) runCurrentBtn.style.display = "none";
+    // What a reader may re-run goes to compose-api's own run page (static/rerun-link.js).
+    if (window.RerunLink) window.RerunLink.mount(document.getElementById("study-published-rerun"), window._studyName);
   }
 })();
 </script>

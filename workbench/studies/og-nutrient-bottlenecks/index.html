@@ -610,7 +610,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Claim</h2>
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="Each non-carbon nutrient bottleneck clears on its own: ammonium is produced and sustained at a viable C:N (the ablation null makes none; nitrogen conserved), and reactive phosphorus is available and co-concentrates with carbon in the pore (open-pore control shows none; phosphorus conserved). Qualified: these are separate successes, not joint C/N/P feasibility - whether C, N and P are available together in compatible forms and the same regime is the harder open bar (carried by og-precursor-pool and og-operating-window)." data-edit-multiline data-edit-label="Claim">Each non-carbon nutrient bottleneck clears on its own: ammonium is produced and sustained at a viable C:N (the ablation null makes none; nitrogen conserved), and reactive phosphorus is available and co-concentrates with carbon in the pore (open-pore control shows none; phosphorus conserved). Qualified: these are separate successes, not joint C/N/P feasibility - whether C, N and P are available together in compatible forms and the same regime is the harder open bar (carried by og-precursor-pool and og-operating-window).</p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="Each non-carbon nutrient bottleneck clears individually: ammonium is produced and sustained, keeping pace with carbon fixation (a viable C:N) while the feature-ablation null produces none and nitrogen mass is conserved (nitrogen arm, supported); reactive phosphorus is available and co-concentrates with carbon in the pore while an open-pore no-enrichment control shows none and P mass is conserved (phosphorus arm, supported). Qualified overall: these are separate concentration successes, not a joint C/N/P feasibility — whether C, N and P are available together in compatible chemical forms and the same physical regime is the harder, open bar carried by og-precursor-pool and og-operating-window. Every matched null and arm verdict preserved." data-edit-multiline data-edit-label="Claim">Each non-carbon nutrient bottleneck clears individually: ammonium is produced and sustained, keeping pace with carbon fixation (a viable C:N) while the feature-ablation null produces none and nitrogen mass is conserved (nitrogen arm, supported); reactive phosphorus is available and co-concentrates with carbon in the pore while an open-pore no-enrichment control shows none and P mass is conserved (phosphorus arm, supported). Qualified overall: these are separate concentration successes, not a joint C/N/P feasibility — whether C, N and P are available together in compatible chemical forms and the same physical regime is the harder, open bar carried by og-precursor-pool and og-operating-window. Every matched null and arm verdict preserved.</p>
       
     </div>
 
@@ -1551,6 +1551,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   
 </div>
 
+<div id="study-published-rerun" style="display:none;margin:0 0 16px 0"></div>
+
 <div class="overview-section" id="simulations-section">
   <div id="study-sim-table" style="overflow-x:auto"><div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading simulations…</span></div></div>
   <div id="study-run-detail" style="margin-top:14px"></div>
@@ -1621,6 +1623,9 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 <section class="study-tab-panel" data-kind="audit" id="panel-audit" hidden>
 
   
+  <div id="audit-status-strip" data-slug="og-nutrient-bottlenecks" style="margin:0 0 16px 0"></div>
+
+  
   <div id="audit-readiness" data-slug="og-nutrient-bottlenecks" style="margin:0 0 18px 0">
     <div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading readiness…</span></div>
   </div>
@@ -1650,11 +1655,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     <div class="tests-header">
       <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
         <button id="run-tests-btn" class="btn-primary">Run tests</button>
-        <div class="tests-summary muted" id="tests-summary">— no test results yet —</div>
-      </div>
-      <div class="tests-config" style="margin-top: 6px;">
-        <span class="badge">auto_discover: <code id="tests-auto-discover">true</code></span>
-        <span class="badge">data_source: <code id="tests-data-source">latest_run</code></span>
+        <div class="tests-summary muted" id="tests-summary">Not run yet</div>
       </div>
     </div>
 
@@ -1676,12 +1677,12 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         
         data-pytest-node="ammonium-production-sustained"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">ammonium-production-sustained</strong>
         
@@ -1689,6 +1690,26 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">FeS-mediated reduction sustains a standing ammonium pool with FeS + H2.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 993.34495</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 993.3 &gt; 100.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;ammonium-production-sustained&#39;, &#39;label&#39;: &#39;FeS-mediated reduction sustains a standing ammonium pool with FeS + H2.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 993.34495, &#39;meter&#39;: 1.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 100.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 893.34495, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;dorr2003prebiotic; huber1997activated&#39;}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -1716,12 +1737,12 @@ cites:   ["dorr2003prebiotic", "huber1997activated"]</pre>
         
         data-pytest-node="reduced-nitrogen-source-exists"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">reduced-nitrogen-source-exists</strong>
         
@@ -1729,6 +1750,26 @@ cites:   ["dorr2003prebiotic", "huber1997activated"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">A nonzero reduced-nitrogen (ammonium) production rate exists (favourable arm).</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 4.2e-05</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 4.239e-05 &gt; 1e-06</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;reduced-nitrogen-source-exists&#39;, &#39;label&#39;: &#39;A nonzero reduced-nitrogen (ammonium) production rate exists (favourable arm).&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 4.2e-05, &#39;meter&#39;: 1.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: &#39;1e-06&#39;, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 4.1e-05, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -1755,12 +1796,12 @@ pass_if: {"detail": "peak NH4+ production \u003e 0 (viable reduced-N source)", "
         
         data-pytest-node="nitrogen-keeps-pace-with-carbon"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">nitrogen-keeps-pace-with-carbon</strong>
         
@@ -1768,6 +1809,26 @@ pass_if: {"detail": "peak NH4+ production \u003e 0 (viable reduced-N source)", "
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The settled C:N supply ratio sits in the viable (near-Redfield) band — reduced N keeps pace with carbon.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 4.968188</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 4.968 in [1.0, 8.0]</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/range</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;nitrogen-keeps-pace-with-carbon&#39;, &#39;label&#39;: &#39;The settled C:N supply ratio sits in the viable (near-Redfield) band — reduced N keeps pace with carbon.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 4.968188, &#39;meter&#39;: 0.68948825, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;band&#39;, &#39;value&#39;: None, &#39;low&#39;: 1.0, &#39;high&#39;: 8.0, &#39;op&#39;: &#39;~=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 3.0318120000000004, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;varma2018native&#39;}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -1795,12 +1856,12 @@ cites:   ["varma2018native"]</pre>
         
         data-pytest-node="nitrogen-mass-conserved"
         data-classification="diagnostic"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-diagnostic">diagnostic</span>
         <strong style="font-size: 0.9em;">nitrogen-mass-conserved</strong>
         
@@ -1808,6 +1869,26 @@ cites:   ["varma2018native"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The reduced-nitrogen reactor conserves nitrogen mass (feed - washout accounting).</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 6.776e-21 &lt;= 1e-09</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&lt;=</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;nitrogen-mass-conserved&#39;, &#39;label&#39;: &#39;The reduced-nitrogen reactor conserves nitrogen mass (feed - washout accounting).&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.0, &#39;meter&#39;: 1.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: &#39;1e-09&#39;, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&lt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: &#39;1e-09&#39;, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -1834,12 +1915,12 @@ pass_if: {"detail": "max |nitrogen-mass residual| at machine precision", "op": "
         
         data-pytest-node="feature-ablation-no-ammonium"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">feature-ablation-no-ammonium</strong>
         
@@ -1847,6 +1928,22 @@ pass_if: {"detail": "max |nitrogen-mass residual| at machine precision", "op": "
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Ammonium is present with FeS + H2 and ABSENT in each control (no FeS / no H2). Cross-run — graded by sims/run.py, which runs the two controls and checks ammonium collapses to &lt;1 uM in each (each feature is necessary, not correlated).</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 993.34</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: cross_run</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: favourable NH4+=993.3 µM; controls no-FeS=0.000, no-H2=0.000 µM (all &lt;1 =&gt; FeS + H2 are each necessary for ammonium)</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -1874,12 +1971,12 @@ cites:   ["dorr2003prebiotic"]</pre>
         
         data-pytest-node="nitrogen-supply-sets-cn"
         data-classification="diagnostic"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-diagnostic">diagnostic</span>
         <strong style="font-size: 0.9em;">nitrogen-supply-sets-cn</strong>
         
@@ -1887,6 +1984,22 @@ cites:   ["dorr2003prebiotic"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">DISCRIMINATING: does the nitrate supply decide whether reduced N keeps pace? Cross-run — sims/run.py compares the favourable arm (C:N keeps pace, &lt;=8) with a scarce-nitrate arm (C:N &gt; 8, nitrogen limiting) and reports the keeps-pace boundary.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 4.97</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: cross_run</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: favourable C:N=5.0 (keeps pace, &lt;=8) vs N-limited feed C:N=46.8 (&gt;8 =&gt; nitrogen limiting) =&gt; nitrate supply sets whether reduced N keeps pace with carbon</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -1914,12 +2027,12 @@ cites:   ["dorr2003prebiotic"]</pre>
         
         data-pytest-node="reactive-p-available"
         data-classification="primary"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">reactive-p-available</strong>
         
@@ -1927,26 +2040,6 @@ cites:   ["dorr2003prebiotic"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Reactive-P production outpaces precipitation/adsorption loss — net reactive-P availability settles positive in the favorable (enriched) pore (a window where reactive P is produced faster than it is lost).</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 2e-06</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1.801e-06 &gt; 0.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;reactive-p-available&#39;, &#39;label&#39;: &#39;Reactive-P production outpaces precipitation/adsorption loss — net reactive-P availability settles positive in the favorable (enriched) pore (a window where reactive P is produced faster than it is lost).&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: &#39;2e-06&#39;, &#39;meter&#39;: 0.500001, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: &#39;2e-06&#39;, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;pasek2017schreibersite&#39;}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -1974,12 +2067,12 @@ cites:   ["pasek2017schreibersite"]</pre>
         
         data-pytest-node="p-coconcentrates-with-carbon"
         data-classification="primary"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">p-coconcentrates-with-carbon</strong>
         
@@ -1987,22 +2080,6 @@ cites:   ["pasek2017schreibersite"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The real og-03 thermophoretic pore enriches phosphate alongside carbon (species-agnostic Soret+convection trap) — overlap reported as a boundary, not a fitted target.</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 23.336</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: cross_run</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: the real og-03 thermophoretic pore enriches ~23× (&gt;= carbon co-concentration floor 10×): the SAME pore regime concentrates carbon (og-03) AND phosphate; P reactive-availability at that enrichment is positive — P and C co-concentrate [arms_reported, overlap=yes]</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2030,12 +2107,12 @@ cites:   ["baaske2007extreme", "mast2010thermal"]</pre>
         
         data-pytest-node="open-pore-no-enrichment-control"
         data-classification="primary"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">open-pore-no-enrichment-control</strong>
         
@@ -2043,22 +2120,6 @@ cites:   ["baaske2007extreme", "mast2010thermal"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">An open pore / no thermal gradient (enrichment = 1) lets precipitation win — reactive-P availability collapses (net &lt; 0, phosphate precipitates before it is useful). The feature ablation.</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: -1.99416e-07</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: cross_run</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: favorable net availability=1.80e-06 mol/s (precipitated 6%) vs open-pore/no-gradient control net=-1.99e-07 mol/s (precipitated 96%) — without enrichment precipitation wins, reactive-P availability collapses</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2086,12 +2147,12 @@ cites:   ["pasek2017schreibersite"]</pre>
         
         data-pytest-node="p-mass-conserved"
         data-classification="diagnostic"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-diagnostic">diagnostic</span>
         <strong style="font-size: 0.9em;">p-mass-conserved</strong>
         
@@ -2099,26 +2160,6 @@ cites:   ["pasek2017schreibersite"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The closed P-speciation network conserves total phosphorus (|total P - supplied| / supplied ~ machine epsilon).</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1e-06</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 5.163e-07 &lt;= 1e-06</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&lt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;p-mass-conserved&#39;, &#39;label&#39;: &#39;The closed P-speciation network conserves total phosphorus (|total P - supplied| / supplied ~ machine epsilon).&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: &#39;1e-06&#39;, &#39;meter&#39;: 0.5, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: &#39;1e-06&#39;, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&lt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2290,7 +2331,7 @@ pass_if: {"detail": "P-mass residual small (P-atom-conserving network)", "op": "
       <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
         <span class="gate-status-passed" style="padding:2px 12px;border-radius:9999px;font-weight:700;font-size:0.85em">passed</span>
         <span class="muted small">evaluated by code</span>
-        <span class="muted small">4/10 passed</span>
+        <span class="muted small">6/10 passed</span>
       </div>
       
     </div>
@@ -2345,8 +2386,8 @@ pass_if: {"detail": "P-mass residual small (P-atom-conserving network)", "op": "
       
       
       <p class="muted" style="margin:0;font-size:0.9em">
-        <strong>4</strong> test outcomes
-        — <span style="color:#065f46;font-weight:600">4 PASS</span> ·
+        <strong>6</strong> test outcomes
+        — <span style="color:#065f46;font-weight:600">6 PASS</span> ·
         <span style="color:#991b1b;font-weight:600">0 FAIL</span>.
         Per-test outcomes (measured value · evaluator · band) are canonical on the
         <a onclick="_setStudyTab('audit')" style="cursor:pointer;color:#3b82f6;text-decoration:underline">Tests (in Audit) →</a>.
@@ -2452,9 +2493,10 @@ pass_if: {"detail": "P-mass residual small (P-atom-conserving network)", "op": "
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "e65895e15a3d2e7bf385d1759f6110e258a072e4", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/e65895e15a3d2e7bf385d1759f6110e258a072e4", "branch": "main", "lockfile": "uv.lock@7332dc9d8bfd", "generated_at": "2026-11-29 03:41 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "36356775a62f5feb0a43dc8d8cf7ef1d058aee56", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/36356775a62f5feb0a43dc8d8cf7ef1d058aee56", "branch": "main", "generated_at": "2026-12-06 00:48 UTC"} };</script>
 <script src="/viva-genesis/workbench/assets/data-source.js"></script>
 <script src="/viva-genesis/workbench/assets/backend-features.js"></script>
+<script src="/viva-genesis/workbench/assets/rerun-link.js"></script>
 <script src="/viva-genesis/workbench/assets/toast.js"></script>
 <script>
 window._studyName = "og-nutrient-bottlenecks";
@@ -2630,6 +2672,8 @@ window._seedFollowupProposal = _seedFollowupProposal;
     if (reproduceBtn) reproduceBtn.style.display = "none";
     var runCurrentBtn = document.getElementById("study-run-current-spec");
     if (runCurrentBtn) runCurrentBtn.style.display = "none";
+    // What a reader may re-run goes to compose-api's own run page (static/rerun-link.js).
+    if (window.RerunLink) window.RerunLink.mount(document.getElementById("study-published-rerun"), window._studyName);
   }
 })();
 </script>

@@ -610,7 +610,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Claim</h2>
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="Physical enclosure is a separate hurdle from metabolic benefit. Under favorable area and adhesion budgets, protrusion mechanics can reach stable wrapping across most of the partner-size range - but a beneficial symbiosis does not imply the ability to engulf, and enclosure fails without wrapping or when adhesion cannot pay the bending cost." data-edit-multiline data-edit-label="Claim">Physical enclosure is a separate hurdle from metabolic benefit. Under favorable area and adhesion budgets, protrusion mechanics can reach stable wrapping across most of the partner-size range - but a beneficial symbiosis does not imply the ability to engulf, and enclosure fails without wrapping or when adhesion cannot pay the bending cost.</p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="Physical enclosure is a separate hurdle from metabolic benefit (S1/S2): observed protrusion mechanics can, under favorable area and adhesion budgets, reach stable wrapping over a majority of the partner-size range — but a beneficial symbiosis need not imply ingestive ability, and enclosure fails without wrapping (no-enclosure) or when adhesion cannot pay the bending cost." data-edit-multiline data-edit-label="Claim">Physical enclosure is a separate hurdle from metabolic benefit (S1/S2): observed protrusion mechanics can, under favorable area and adhesion budgets, reach stable wrapping over a majority of the partner-size range — but a beneficial symbiosis need not imply ingestive ability, and enclosure fails without wrapping (no-enclosure) or when adhesion cannot pay the bending cost.</p>
       
     </div>
 
@@ -1143,6 +1143,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   
 </div>
 
+<div id="study-published-rerun" style="display:none;margin:0 0 16px 0"></div>
+
 <div class="overview-section" id="simulations-section">
   <div id="study-sim-table" style="overflow-x:auto"><div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading simulations…</span></div></div>
   <div id="study-run-detail" style="margin-top:14px"></div>
@@ -1211,6 +1213,9 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 
 
 <section class="study-tab-panel" data-kind="audit" id="panel-audit" hidden>
+
+  
+  <div id="audit-status-strip" data-slug="s3-protrusions-to-enclosure" style="margin:0 0 16px 0"></div>
 
   
   <div id="audit-readiness" data-slug="s3-protrusions-to-enclosure" style="margin:0 0 18px 0">
@@ -1288,11 +1293,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     <div class="tests-header">
       <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
         <button id="run-tests-btn" class="btn-primary">Run tests</button>
-        <div class="tests-summary muted" id="tests-summary">— no test results yet —</div>
-      </div>
-      <div class="tests-config" style="margin-top: 6px;">
-        <span class="badge">auto_discover: <code id="tests-auto-discover">true</code></span>
-        <span class="badge">data_source: <code id="tests-data-source">latest_run</code></span>
+        <div class="tests-summary muted" id="tests-summary">Not run yet</div>
       </div>
     </div>
 
@@ -1333,15 +1334,13 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.609756</code>
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.6098 &gt; 0.5</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived_scalar/&gt;</code>
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.6098 &gt; 0.5</code>
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;enclosure-geometrically-feasible&#39;, &#39;label&#39;: &#39;At least one topology reaches stable enclosure for a majority of the partner-size ensemble (enclosure probability &gt; 0.5). The threshold discriminates the wrapping topologies from the no-enclosure and weak-adhesion controls.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.609756, &#39;meter&#39;: 0.609756, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.5, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None, &#39;units&#39;: None}, &#39;margin&#39;: 0.10975599999999996, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;rodrigues-oliveira-nature-2023; radler-nature-2026&#39;}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
           
         
       </div>
@@ -1391,13 +1390,11 @@ cites:   ["rodrigues-oliveira-nature-2023", "radler-nature-2026"]</pre>
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.0</code>
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0 &lt; 0.0001</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived_scalar/&lt;</code>
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0 &lt; 0.0001</code>
           
         
       </div>
@@ -1459,25 +1456,25 @@ pass_if: {"op": "\u003c", "provenance": {"kind": "theory", "note": "Area conserv
       
       <span class="status-step set gate-status-passed">
         <span class="dot"></span>2 · Execution
-        <span class="step-val">ran</span>
+        <span class="step-val">not_run</span>
         
       </span>
       
       <span class="status-step set gate-status-passed">
         <span class="dot"></span>3 · Evidence
-        <span class="step-val">evaluated</span>
+        <span class="step-val">not_evaluated</span>
         
       </span>
       
       <span class="status-step set gate-status-passed">
         <span class="dot"></span>4 · Quality
-        <span class="step-val">evaluated</span>
+        <span class="step-val">not_evaluated</span>
         
       </span>
       
       <span class="status-step set gate-status-passed">
         <span class="dot"></span>5 · Decision
-        <span class="step-val">passed</span>
+        <span class="step-val">not_started</span>
         
       </span>
       
@@ -1699,9 +1696,10 @@ pass_if: {"op": "\u003c", "provenance": {"kind": "theory", "note": "Area conserv
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "e65895e15a3d2e7bf385d1759f6110e258a072e4", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/e65895e15a3d2e7bf385d1759f6110e258a072e4", "branch": "main", "lockfile": "uv.lock@7332dc9d8bfd", "generated_at": "2026-11-29 03:41 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "36356775a62f5feb0a43dc8d8cf7ef1d058aee56", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/36356775a62f5feb0a43dc8d8cf7ef1d058aee56", "branch": "main", "generated_at": "2026-12-06 00:48 UTC"} };</script>
 <script src="/viva-genesis/workbench/assets/data-source.js"></script>
 <script src="/viva-genesis/workbench/assets/backend-features.js"></script>
+<script src="/viva-genesis/workbench/assets/rerun-link.js"></script>
 <script src="/viva-genesis/workbench/assets/toast.js"></script>
 <script>
 window._studyName = "s3-protrusions-to-enclosure";
@@ -1877,6 +1875,8 @@ window._seedFollowupProposal = _seedFollowupProposal;
     if (reproduceBtn) reproduceBtn.style.display = "none";
     var runCurrentBtn = document.getElementById("study-run-current-spec");
     if (runCurrentBtn) runCurrentBtn.style.display = "none";
+    // What a reader may re-run goes to compose-api's own run page (static/rerun-link.js).
+    if (window.RerunLink) window.RerunLink.mount(document.getElementById("study-published-rerun"), window._studyName);
   }
 })();
 </script>

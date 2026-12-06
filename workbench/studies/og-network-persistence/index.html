@@ -610,7 +610,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Claim</h2>
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="The carbon-fixing network persists - it keeps net carbon flowing as a connected system under vent-realistic feed and washout. But its persistence is driven by the feed, not self-amplifying autocatalysis: in the rule-generated open chemistry (121 species, 413 balanced reactions) a 14-species network persists with no autocatalytic motif, because every C-C-forming route is uphill at the vent feed. Supported - the network persists; endogenous autocatalysis is refuted and tracked separately (og-autocatalysis)." data-edit-multiline data-edit-label="Claim">The carbon-fixing network persists - it keeps net carbon flowing as a connected system under vent-realistic feed and washout. But its persistence is driven by the feed, not self-amplifying autocatalysis: in the rule-generated open chemistry (121 species, 413 balanced reactions) a 14-species network persists with no autocatalytic motif, because every C-C-forming route is uphill at the vent feed. Supported - the network persists; endogenous autocatalysis is refuted and tracked separately (og-autocatalysis).</p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="Across fidelities the prebiotic carbon-fixing network persists — it sustains net carbon throughput as a connected system under vent-realistic feed + washout (og-02, canonical, supported) — but its persistence is driven, not autocatalytic self-amplification. Graded by a common detector, og-02&#39;s curated rTCA motif is imposed and element-unbalanced (the apparent gain an artifact); the rule-generated open universe (121 species, 413 balanced reactions) sustains a 14-species persistent network with NO autocatalytic motif at the vent feed, because every C-C-forming route is uphill, and the single motif that emerges (formose) requires an exogenous formaldehyde feed the vent chemistry does not make (og-02-alt, supported, p=0.04 vs 24 matched nulls). A versioned, provenance-tracked reaction atlas with a zero-leakage write gate supplies the balanced, confidence-tiered reactions both arms draw on (og-28, supported). Consolidated headline: supported — the network persists; endogenous autocatalysis is refuted at vent feed and tracked as the og-autocatalysis line. Every matched null and arm verdict kept." data-edit-multiline data-edit-label="Claim">Across fidelities the prebiotic carbon-fixing network persists — it sustains net carbon throughput as a connected system under vent-realistic feed + washout (og-02, canonical, supported) — but its persistence is driven, not autocatalytic self-amplification. Graded by a common detector, og-02&#39;s curated rTCA motif is imposed and element-unbalanced (the apparent gain an artifact); the rule-generated open universe (121 species, 413 balanced reactions) sustains a 14-species persistent network with NO autocatalytic motif at the vent feed, because every C-C-forming route is uphill, and the single motif that emerges (formose) requires an exogenous formaldehyde feed the vent chemistry does not make (og-02-alt, supported, p=0.04 vs 24 matched nulls). A versioned, provenance-tracked reaction atlas with a zero-leakage write gate supplies the balanced, confidence-tiered reactions both arms draw on (og-28, supported). Consolidated headline: supported — the network persists; endogenous autocatalysis is refuted at vent feed and tracked as the og-autocatalysis line. Every matched null and arm verdict kept.</p>
       
     </div>
 
@@ -1877,6 +1877,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   
 </div>
 
+<div id="study-published-rerun" style="display:none;margin:0 0 16px 0"></div>
+
 <div class="overview-section" id="simulations-section">
   <div id="study-sim-table" style="overflow-x:auto"><div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading simulations…</span></div></div>
   <div id="study-run-detail" style="margin-top:14px"></div>
@@ -1947,6 +1949,9 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 <section class="study-tab-panel" data-kind="audit" id="panel-audit" hidden>
 
   
+  <div id="audit-status-strip" data-slug="og-network-persistence" style="margin:0 0 16px 0"></div>
+
+  
   <div id="audit-readiness" data-slug="og-network-persistence" style="margin:0 0 18px 0">
     <div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading readiness…</span></div>
   </div>
@@ -1976,11 +1981,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     <div class="tests-header">
       <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
         <button id="run-tests-btn" class="btn-primary">Run tests</button>
-        <div class="tests-summary muted" id="tests-summary">— no test results yet —</div>
-      </div>
-      <div class="tests-config" style="margin-top: 6px;">
-        <span class="badge">auto_discover: <code id="tests-auto-discover">true</code></span>
-        <span class="badge">data_source: <code id="tests-data-source">latest_run</code></span>
+        <div class="tests-summary muted" id="tests-summary">Not run yet</div>
       </div>
     </div>
 
@@ -2119,12 +2120,12 @@ pass_if: {"detail": "bundle complete and typed (satisfies 28\u219229 handoff val
         
         data-pytest-node="network-ledger-closes"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">network-ledger-closes</strong>
         
@@ -2132,6 +2133,26 @@ pass_if: {"detail": "bundle complete and typed (satisfies 28\u219229 handoff val
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The NetworkLedgerProcess closes on the canonical run — exact element residual 0, integrated carbon balance at integrator tolerance, dissipation never negative.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1 &gt;= 1.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;network-ledger-closes&#39;, &#39;label&#39;: &#39;The NetworkLedgerProcess closes on the canonical run — exact element residual 0, integrated carbon balance at integrator tolerance, dissipation never negative.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 1.0, &#39;meter&#39;: 0.5, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 1.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2158,12 +2179,12 @@ pass_if: {"detail": "every ledger witness within tolerance", "op": "\u003e=", "v
         
         data-pytest-node="element-residual-exact"
         data-classification="diagnostic"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-diagnostic">diagnostic</span>
         <strong style="font-size: 0.9em;">element-residual-exact</strong>
         
@@ -2171,6 +2192,26 @@ pass_if: {"detail": "every ledger witness within tolerance", "op": "\u003e=", "v
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">max|E S| over the generated universe&#39;s 413 internal reactions is exactly zero.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0 &lt;= 1e-12</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&lt;=</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;element-residual-exact&#39;, &#39;label&#39;: &#34;max|E S| over the generated universe&#39;s 413 internal reactions is exactly zero.&#34;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.0, &#39;meter&#39;: 1.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: &#39;1e-12&#39;, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&lt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: &#39;1e-12&#39;, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2197,12 +2238,12 @@ pass_if: {"detail": "element balance exact by construction", "op": "\u003c=", "v
         
         data-pytest-node="free-energy-directionality"
         data-classification="diagnostic"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-diagnostic">diagnostic</span>
         <strong style="font-size: 0.9em;">free-energy-directionality</strong>
         
@@ -2210,6 +2251,26 @@ pass_if: {"detail": "element balance exact by construction", "op": "\u003c=", "v
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The dissipation -sum v dG is non-negative on every tick (second law; a real check because k_r / k_f = exp(dG/RT) exactly).</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1 &gt;= 1.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;free-energy-directionality&#39;, &#39;label&#39;: &#39;The dissipation -sum v dG is non-negative on every tick (second law; a real check because k_r / k_f = exp(dG/RT) exactly).&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 1.0, &#39;meter&#39;: 0.5, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 1.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2236,12 +2297,12 @@ pass_if: {"detail": "directionality witness holds through the run", "op": "\u003
         
         data-pytest-node="persistent-network-at-phase1-feed"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">persistent-network-at-phase1-feed</strong>
         
@@ -2249,6 +2310,26 @@ pass_if: {"detail": "directionality witness holds through the run", "op": "\u003
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The universe fed the vent posterior sustains a multi-species network (not a one-off product) — at least 10 organic species above 1e-9 M.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 14.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 14 &gt;= 10.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;persistent-network-at-phase1-feed&#39;, &#39;label&#39;: &#39;The universe fed the vent posterior sustains a multi-species network (not a one-off product) — at least 10 organic species above 1e-9 M.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 14.0, &#39;meter&#39;: 0.7, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 10.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 4.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2275,12 +2356,12 @@ pass_if: {"detail": "\u003e= 10 persistent species", "op": "\u003e=", "value": 1
         
         data-pytest-node="rtca-branch-emerges-from-rules"
         data-classification="supporting"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #3b82f6; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-supporting">supporting</span>
         <strong style="font-size: 0.9em;">rtca-branch-emerges-from-rules</strong>
         
@@ -2288,6 +2369,26 @@ pass_if: {"detail": "\u003e= 10 persistent species", "op": "\u003e=", "value": 1
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">og-02&#39;s curated reductive branch (pyruvate -&gt; OAA -&gt; malate) appears from the rules alone — settled malate above 1e-9 M — at the thermodynamically allowed level.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 8.832e-08 &gt; 1e-09</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;rtca-branch-emerges-from-rules&#39;, &#39;label&#39;: &#34;og-02&#39;s curated reductive branch (pyruvate -&gt; OAA -&gt; malate) appears from the rules alone — settled malate above 1e-9 M — at the thermodynamically allowed level.&#34;, &#39;verdict&#39;: &#39;mismatch&#39;, &#39;value&#39;: 0.0, &#39;meter&#39;: 0.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: &#39;1e-09&#39;, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: &#39;-1e-09&#39;, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;muchowska2019synthesis&#39;}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2315,12 +2416,12 @@ cites:   ["muchowska2019synthesis"]</pre>
         
         data-pytest-node="no-motif-at-phase1-feed"
         data-classification="diagnostic"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-diagnostic">diagnostic</span>
         <strong style="font-size: 0.9em;">no-motif-at-phase1-feed</strong>
         
@@ -2328,6 +2429,26 @@ cites:   ["muchowska2019synthesis"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Recorded, not required: the number of persistent autocatalytic motifs in the universe at the vent feed (0 = the C1 bottleneck is thermodynamic at vent activities).</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0 &gt;= 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;no-motif-at-phase1-feed&#39;, &#39;label&#39;: &#39;Recorded, not required: the number of persistent autocatalytic motifs in the universe at the vent feed (0 = the C1 bottleneck is thermodynamic at vent activities).&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.0, &#39;meter&#39;: 0.5, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2354,12 +2475,12 @@ pass_if: {"detail": "informative readout (any value passes)", "op": "\u003e=", "
         
         data-pytest-node="motifs-emerge-not-imposed"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">motifs-emerge-not-imposed</strong>
         
@@ -2367,6 +2488,26 @@ pass_if: {"detail": "informative readout (any value passes)", "op": "\u003e=", "
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Reaction-network exit gate: in the formose-feed arm the rule-generated universe must contain at least one persistent autocatalytic motif detected post hoc, and the count must be enriched over the 24 matched nulls (empirical one-sided p &lt;= 0.05). Declared after the exploratory (formaldehyde x washout) scan located the ignition region and BEFORE the null ensemble was run.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.04</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.04 &lt;= 0.05</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&lt;=</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;motifs-emerge-not-imposed&#39;, &#39;label&#39;: &#39;Reaction-network exit gate: in the formose-feed arm the rule-generated universe must contain at least one persistent autocatalytic motif detected post hoc, and the count must be enriched over the 24 matched nulls (empirical one-sided p &lt;= 0.05). Declared after the exploratory (formaldehyde x washout) scan located the ignition region and BEFORE the null ensemble was run.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.04, &#39;meter&#39;: 0.6, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.05, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&lt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.010000000000000002, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;blokhuis2020universal; breslow1959mechanism&#39;}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2394,12 +2535,12 @@ cites:   ["blokhuis2020universal", "breslow1959mechanism"]</pre>
         
         data-pytest-node="motif-present-formose-arm"
         data-classification="primary"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">motif-present-formose-arm</strong>
         
@@ -2407,6 +2548,26 @@ cites:   ["blokhuis2020universal", "breslow1959mechanism"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">At least one persistent autocatalytic motif in the universe under the formose feed (the gate&#39;s existence half).</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1 &gt;= 1.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;motif-present-formose-arm&#39;, &#39;label&#39;: &#34;At least one persistent autocatalytic motif in the universe under the formose feed (the gate&#39;s existence half).&#34;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 1.0, &#39;meter&#39;: 0.5, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 1.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2433,12 +2594,12 @@ pass_if: {"detail": "\u003e= 1 persistent motif", "op": "\u003e=", "value": 1.0}
         
         data-pytest-node="curated-rtca-fails-element-ledger"
         data-classification="diagnostic"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-diagnostic">diagnostic</span>
         <strong style="font-size: 0.9em;">curated-rtca-fails-element-ledger</strong>
         
@@ -2446,6 +2607,26 @@ pass_if: {"detail": "\u003e= 1 persistent motif", "op": "\u003e=", "value": 1.0}
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Recorded: the curated class&#39;s lumped turn OAA + 2 CO2 -&gt; 2 OAA + acetate is not element-balanced (max|E S| &gt; 0), so og-02&#39;s motif is imposed and non-conserving.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 8.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 8 &gt; 0.0</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;curated-rtca-fails-element-ledger&#39;, &#39;label&#39;: &#34;Recorded: the curated class&#39;s lumped turn OAA + 2 CO2 -&gt; 2 OAA + acetate is not element-balanced (max|E S| &gt; 0), so og-02&#39;s motif is imposed and non-conserving.&#34;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 8.0, &#39;meter&#39;: 1.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 8.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2472,12 +2653,12 @@ pass_if: {"detail": "residual \u003e 0 documents the violation (expected 8)", "o
         
         data-pytest-node="flux-control-summation-theorem"
         data-classification="diagnostic"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-diagnostic">diagnostic</span>
         <strong style="font-size: 0.9em;">flux-control-summation-theorem</strong>
         
@@ -2485,6 +2666,26 @@ pass_if: {"detail": "residual \u003e 0 documents the violation (expected 8)", "o
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">MCA summation theorem |sum_j C^J_ij - 1| on the dominant fluxes (&gt;= 1% of the largest) of the settled universe.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.003262</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.003262 &lt;= 0.01</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&lt;=</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;flux-control-summation-theorem&#39;, &#39;label&#39;: &#39;MCA summation theorem |sum_j C^J_ij - 1| on the dominant fluxes (&gt;= 1% of the largest) of the settled universe.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.003262, &#39;meter&#39;: 0.8369, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.01, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&lt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.006738, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;kacser1973control&#39;}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2512,12 +2713,12 @@ cites:   ["kacser1973control"]</pre>
         
         data-pytest-node="integrator-tolerance-insensitive"
         data-classification="diagnostic"
-        data-result="pending"
+        data-result="PASS"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
         <span class="classification-pill classification-diagnostic">diagnostic</span>
         <strong style="font-size: 0.9em;">integrator-tolerance-insensitive</strong>
         
@@ -2525,6 +2726,26 @@ cites:   ["kacser1973control"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Tightening / loosening the CVODE tolerances around libRoadRunner&#39;s defaults changes no species by more than 1% (stiffness check).</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.002801</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.002801 &lt;= 0.01</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&lt;=</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;integrator-tolerance-insensitive&#39;, &#39;label&#39;: &#34;Tightening / loosening the CVODE tolerances around libRoadRunner&#39;s defaults changes no species by more than 1% (stiffness check).&#34;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.002801, &#39;meter&#39;: 0.85995, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.01, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&lt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0071990000000000005, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;somogyi2015libroadrunner&#39;}</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          
+        
+      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2552,12 +2773,12 @@ cites:   ["somogyi2015libroadrunner"]</pre>
         
         data-pytest-node="sustained-carbon-throughput"
         data-classification="primary"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">sustained-carbon-throughput</strong>
         
@@ -2565,26 +2786,6 @@ cites:   ["somogyi2015libroadrunner"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Nonzero steady net carbon throughput under continuous feed + washout.</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.000897</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.0008971 &gt; 1e-06</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;sustained-carbon-throughput&#39;, &#39;label&#39;: &#39;Nonzero steady net carbon throughput under continuous feed + washout.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.000897, &#39;meter&#39;: 1.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: &#39;1e-06&#39;, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.000896, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2611,12 +2812,12 @@ pass_if: {"detail": "net throughput \u003e 0 (no imposed accumulation)", "op": "
         
         data-pytest-node="autocatalytic-gain-present"
         data-classification="primary"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">autocatalytic-gain-present</strong>
         
@@ -2624,26 +2825,6 @@ pass_if: {"detail": "net throughput \u003e 0 (no imposed accumulation)", "op": "
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">At least one reinforcing (autocatalytic) motif emerges (gain &gt;= 1).</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 29.459499</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 29.46 &gt;= 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;autocatalytic-gain-present&#39;, &#39;label&#39;: &#39;At least one reinforcing (autocatalytic) motif emerges (gain &gt;= 1).&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 29.459499, &#39;meter&#39;: 1.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 1.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 28.459499, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;muchowska2017metals; muchowska2019synthesis&#39;}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2671,12 +2852,12 @@ cites:   ["muchowska2017metals", "muchowska2019synthesis"]</pre>
         
         data-pytest-node="network-closure-vs-oneoff"
         data-classification="supporting"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #3b82f6; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-supporting">supporting</span>
         <strong style="font-size: 0.9em;">network-closure-vs-oneoff</strong>
         
@@ -2684,26 +2865,6 @@ cites:   ["muchowska2017metals", "muchowska2019synthesis"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Products connect into ONE reaction network, not disconnected one-offs.</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1 &gt;= 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;network-closure-vs-oneoff&#39;, &#39;label&#39;: &#39;Products connect into ONE reaction network, not disconnected one-offs.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 1.0, &#39;meter&#39;: 0.5, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 1.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2875,7 +3036,7 @@ pass_if: {"detail": "connected network (not one-offs)", "op": "\u003e=", "value"
       <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
         <span class="gate-status-passed" style="padding:2px 12px;border-radius:9999px;font-weight:700;font-size:0.85em">passed</span>
         <span class="muted small">evaluated by code</span>
-        <span class="muted small">3/17 passed</span>
+        <span class="muted small">11/17 passed</span>
       </div>
       
     </div>
@@ -2930,8 +3091,8 @@ pass_if: {"detail": "connected network (not one-offs)", "op": "\u003e=", "value"
       
       
       <p class="muted" style="margin:0;font-size:0.9em">
-        <strong>3</strong> test outcomes
-        — <span style="color:#065f46;font-weight:600">3 PASS</span> ·
+        <strong>11</strong> test outcomes
+        — <span style="color:#065f46;font-weight:600">11 PASS</span> ·
         <span style="color:#991b1b;font-weight:600">0 FAIL</span>.
         Per-test outcomes (measured value · evaluator · band) are canonical on the
         <a onclick="_setStudyTab('audit')" style="cursor:pointer;color:#3b82f6;text-decoration:underline">Tests (in Audit) →</a>.
@@ -3062,9 +3223,10 @@ pass_if: {"detail": "connected network (not one-offs)", "op": "\u003e=", "value"
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "e65895e15a3d2e7bf385d1759f6110e258a072e4", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/e65895e15a3d2e7bf385d1759f6110e258a072e4", "branch": "main", "lockfile": "uv.lock@7332dc9d8bfd", "generated_at": "2026-11-29 03:41 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "36356775a62f5feb0a43dc8d8cf7ef1d058aee56", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/36356775a62f5feb0a43dc8d8cf7ef1d058aee56", "branch": "main", "generated_at": "2026-12-06 00:48 UTC"} };</script>
 <script src="/viva-genesis/workbench/assets/data-source.js"></script>
 <script src="/viva-genesis/workbench/assets/backend-features.js"></script>
+<script src="/viva-genesis/workbench/assets/rerun-link.js"></script>
 <script src="/viva-genesis/workbench/assets/toast.js"></script>
 <script>
 window._studyName = "og-network-persistence";
@@ -3240,6 +3402,8 @@ window._seedFollowupProposal = _seedFollowupProposal;
     if (reproduceBtn) reproduceBtn.style.display = "none";
     var runCurrentBtn = document.getElementById("study-run-current-spec");
     if (runCurrentBtn) runCurrentBtn.style.display = "none";
+    // What a reader may re-run goes to compose-api's own run page (static/rerun-link.js).
+    if (window.RerunLink) window.RerunLink.mount(document.getElementById("study-published-rerun"), window._studyName);
   }
 })();
 </script>

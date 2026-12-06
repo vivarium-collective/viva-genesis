@@ -610,7 +610,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Claim</h2>
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="Protocell-era chemistry is ecological before it is cellular. A stochastic cross-feeding community out-produces the best single lineage - the margin causally due to cross-feeding, coexistence stabilized not assumed - though it is not more robust than monoculture and low counts materially change outcomes; a connected metacommunity beats an isolated control; and real metabolite exchange makes community function precede cell completeness and vanish without exchange. Qualified." data-edit-multiline data-edit-label="Claim">Protocell-era chemistry is ecological before it is cellular. A stochastic cross-feeding community out-produces the best single lineage - the margin causally due to cross-feeding, coexistence stabilized not assumed - though it is not more robust than monoculture and low counts materially change outcomes; a connected metacommunity beats an isolated control; and real metabolite exchange makes community function precede cell completeness and vanish without exchange. Qualified.</p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="Protocell-era chemistry is ecological before it is cellular. A stochastic cross-feeding community out-produces the best single lineage with the margin causally attributable to cross-feeding and coexistence stabilized (not assumed), though the community is NOT more robust than monoculture and low-count stochasticity materially changes outcomes (og-36, qualified); a connected metacommunity beats an isolated control with cross-feeding robustness and closed ledgers (og-07, supported); and real metabolite exchange makes community function PRECEDE cell completeness and VANISH without exchange, segregated placement keeping function (og-07-alt, supported). Headline verdict qualified; every matched null and every arm verdict preserved." data-edit-multiline data-edit-label="Claim">Protocell-era chemistry is ecological before it is cellular. A stochastic cross-feeding community out-produces the best single lineage with the margin causally attributable to cross-feeding and coexistence stabilized (not assumed), though the community is NOT more robust than monoculture and low-count stochasticity materially changes outcomes (og-36, qualified); a connected metacommunity beats an isolated control with cross-feeding robustness and closed ledgers (og-07, supported); and real metabolite exchange makes community function PRECEDE cell completeness and VANISH without exchange, segregated placement keeping function (og-07-alt, supported). Headline verdict qualified; every matched null and every arm verdict preserved.</p>
       
     </div>
 
@@ -1770,6 +1770,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   
 </div>
 
+<div id="study-published-rerun" style="display:none;margin:0 0 16px 0"></div>
+
 <div class="overview-section" id="simulations-section">
   <div id="study-sim-table" style="overflow-x:auto"><div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading simulations…</span></div></div>
   <div id="study-run-detail" style="margin-top:14px"></div>
@@ -1840,6 +1842,9 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 <section class="study-tab-panel" data-kind="audit" id="panel-audit" hidden>
 
   
+  <div id="audit-status-strip" data-slug="og-ecology" style="margin:0 0 16px 0"></div>
+
+  
   <div id="audit-readiness" data-slug="og-ecology" style="margin:0 0 18px 0">
     <div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading readiness…</span></div>
   </div>
@@ -1869,11 +1874,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     <div class="tests-header">
       <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
         <button id="run-tests-btn" class="btn-primary">Run tests</button>
-        <div class="tests-summary muted" id="tests-summary">— no test results yet —</div>
-      </div>
-      <div class="tests-config" style="margin-top: 6px;">
-        <span class="badge">auto_discover: <code id="tests-auto-discover">true</code></span>
-        <span class="badge">data_source: <code id="tests-data-source">latest_run</code></span>
+        <div class="tests-summary muted" id="tests-summary">Not run yet</div>
       </div>
     </div>
 
@@ -2226,15 +2227,15 @@ pass_if: {"detail": "handoff available", "op": "threshold"}</pre>
         
         
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.477376</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.646341</code>
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.4774 &gt; 0.3</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.6463 &gt; 0.5</code>
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;</code>
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;cross-feeding-robustness&#39;, &#39;label&#39;: &#34;og-07&#39;s gate name, recomputed from real agents: settled fraction of product classes held by &gt;= 2 agents (vocabulary of 28 classes, many unreachable at vent feed; reported, not graded at og-07&#39;s 0.5).&#34;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.477376, &#39;meter&#39;: 0.7956266666666667, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.3, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.17737600000000003, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;cross-feeding-robustness&#39;, &#39;label&#39;: &#39;The connected metacommunity develops functional redundancy (robustness) — a majority of protometabolic capabilities are held by &gt;= 2 compartments, so they survive a single-compartment loss — well above the sparse isolated floor. Auto-graded from the canonical connected run; the connected-vs-isolated verdict is the companion cross-run test connected-beats-isolated.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.646341, &#39;meter&#39;: 0.646341, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.5, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.14634100000000005, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
           
@@ -2285,17 +2286,13 @@ pass_if: {"detail": "a majority of capabilities are redundantly covered (robust 
         
         
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.071429</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.07143 &gt; 0.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.708</code>
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;connected-beats-isolated&#39;, &#39;label&#39;: &#34;og-07&#39;s gate name on the real community: metacommunity robustness of the shared community exceeds the private (no-sharing) arm&#39;s.&#34;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.071429, &#39;meter&#39;: 0.5357145, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.071429, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: cross_run</code>
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: connected robustness=0.708±0.083 vs isolated counterfactual=0.417 across 8 seeds, 8/8 pass (min gain 0.167) =&gt; cross-feeding/HGT build functional redundancy a single compartment cannot</code>
           
         
       </div>
@@ -2344,17 +2341,13 @@ pass_if: {"detail": "connected robustness strictly higher than isolated on every
         
         
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.786454</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.7865 &gt;= 0.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.7</code>
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;luca-capability-overlap&#39;, &#39;label&#39;: &#34;og-07&#39;s LUCA-core overlap read off the chemistry (H2 oxidation, CO2 fixation, FeS-type catalysis, acetate; ion pumping unreachable, ceiling 0.8). Reported as a boundary, not a target.&#34;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.786454, &#39;meter&#39;: 0.893227, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.786454, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;weiss2016physiology; moody2024nature&#39;}</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: arms_reported</code>
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: collective repertoire overlaps the anaerobic H2/CO2/FeS LUCA core at 0.700±0.141 across 8 seeds — reported as a far-end BOUNDARY the emergent set approaches, not a fitting target</code>
           
         
       </div>
@@ -2385,12 +2378,12 @@ cites:   ["weiss2016physiology", "moody2024nature"]</pre>
         
         data-pytest-node="cross-system-element-ledger-closes"
         data-classification="primary"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">cross-system-element-ledger-closes</strong>
         
@@ -2398,26 +2391,6 @@ cites:   ["weiss2016physiology", "moody2024nature"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The EcologyElementLedgerProcess closes C / N / P over every agent and field cell against pore inflow, washout and tar on the canonical run (C within 1e-4 — CVODE tolerance; N, P within 1e-9).</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1 &gt;= 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;cross-system-element-ledger-closes&#39;, &#39;label&#39;: &#39;The EcologyElementLedgerProcess closes C / N / P over every agent and field cell against pore inflow, washout and tar on the canonical run (C within 1e-4 — CVODE tolerance; N, P within 1e-9).&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 1.0, &#39;meter&#39;: 0.5, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 1.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2444,12 +2417,12 @@ pass_if: {"detail": "every residual within tolerance", "op": "\u003e=", "value":
         
         data-pytest-node="carbon-residual-at-integrator-tolerance"
         data-classification="diagnostic"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-diagnostic">diagnostic</span>
         <strong style="font-size: 0.9em;">carbon-residual-at-integrator-tolerance</strong>
         
@@ -2457,26 +2430,6 @@ pass_if: {"detail": "every residual within tolerance", "op": "\u003e=", "value":
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Recorded: worst-case carbon residual of the cross-system ledger (the agents&#39; CVODE tolerance, ~1e-9).</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1.58e-11 &lt;= 0.0001</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&lt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;carbon-residual-at-integrator-tolerance&#39;, &#39;label&#39;: &#34;Recorded: worst-case carbon residual of the cross-system ledger (the agents&#39; CVODE tolerance, ~1e-9).&#34;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.0, &#39;meter&#39;: 1.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.0001, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&lt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0001, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2503,12 +2456,12 @@ pass_if: {"detail": "integrator tolerance", "op": "\u003c=", "value": 0.0001}</p
         
         data-pytest-node="exchange-rules-fire"
         data-classification="supporting"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #3b82f6; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-supporting">supporting</span>
         <strong style="font-size: 0.9em;">exchange-rules-fire</strong>
         
@@ -2516,26 +2469,6 @@ pass_if: {"detail": "integrator tolerance", "op": "\u003c=", "value": 0.0001}</p
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The reactive system&#39;s rules (uptake, secretion, pore diffusion, feed / washout) fired on the canonical run — the firing count is a witness, not a diagnostic.</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 466668.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 4.667e+05 &gt; 1000.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;exchange-rules-fire&#39;, &#39;label&#39;: &#34;The reactive system&#39;s rules (uptake, secretion, pore diffusion, feed / washout) fired on the canonical run — the firing count is a witness, not a diagnostic.&#34;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 466668.0, &#39;meter&#39;: 1.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 1000.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 465668.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2562,12 +2495,12 @@ pass_if: {"detail": "rules fired", "op": "\u003e", "value": 1000.0}</pre>
         
         data-pytest-node="metabolites-cross-between-lineages"
         data-classification="supporting"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #3b82f6; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-supporting">supporting</span>
         <strong style="font-size: 0.9em;">metabolites-cross-between-lineages</strong>
         
@@ -2575,26 +2508,6 @@ pass_if: {"detail": "rules fired", "op": "\u003e", "value": 1000.0}</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Moles secreted by one lineage and taken up by the other in the same tick accumulate on the canonical run (real metabolite flux between lineages).</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 4.006e-22 &gt; 0.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;metabolites-cross-between-lineages&#39;, &#39;label&#39;: &#39;Moles secreted by one lineage and taken up by the other in the same tick accumulate on the canonical run (real metabolite flux between lineages).&#39;, &#39;verdict&#39;: &#39;mismatch&#39;, &#39;value&#39;: 0.0, &#39;meter&#39;: 0.5, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2621,12 +2534,12 @@ pass_if: {"detail": "non-zero cross-lineage flux", "op": "\u003e", "value": 0.0}
         
         data-pytest-node="no-cell-complete"
         data-classification="supporting"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #3b82f6; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-supporting">supporting</span>
         <strong style="font-size: 0.9em;">no-cell-complete</strong>
         
@@ -2634,26 +2547,6 @@ pass_if: {"detail": "non-zero cross-lineage flux", "op": "\u003e", "value": 0.0}
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">On the final tick of the canonical run no agent holds the whole community union (max completeness &lt; 1).</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.933333</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.9333 &lt; 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&lt;</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;no-cell-complete&#39;, &#39;label&#39;: &#39;On the final tick of the canonical run no agent holds the whole community union (max completeness &lt; 1).&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.933333, &#39;meter&#39;: 0.5333335, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 1.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&lt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.06666700000000003, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2680,12 +2573,12 @@ pass_if: {"detail": "no complete cell", "op": "\u003c", "value": 1.0}</pre>
         
         data-pytest-node="community-function-precedes-cell-completeness"
         data-classification="primary"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">community-function-precedes-cell-completeness</strong>
         
@@ -2693,26 +2586,6 @@ pass_if: {"detail": "no complete cell", "op": "\u003c", "value": 1.0}</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Ecology exit gate: at least one product class is held in the community (settled max concentration &gt;= 1 nM) that neither monoculture holds or produces, while no cell in the community is complete. Declared after the exploratory permeability scan was visible and evaluated on the deterministic committed artifact.</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1 &gt;= 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;community-function-precedes-cell-completeness&#39;, &#39;label&#39;: &#39;Ecology exit gate: at least one product class is held in the community (settled max concentration &gt;= 1 nM) that neither monoculture holds or produces, while no cell in the community is complete. Declared after the exploratory permeability scan was visible and evaluated on the deterministic committed artifact.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 1.0, &#39;meter&#39;: 0.5, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 1.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;wolos2020synthetic; weiss2016physiology&#39;}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2740,12 +2613,12 @@ cites:   ["wolos2020synthetic", "weiss2016physiology"]</pre>
         
         data-pytest-node="community-function-vanishes-without-exchange"
         data-classification="primary"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">community-function-vanishes-without-exchange</strong>
         
@@ -2753,26 +2626,6 @@ cites:   ["wolos2020synthetic", "weiss2016physiology"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Every community-only class is absent (&lt; 1 nM) in the private arm, where each agent exchanges only with its own copy of the background.</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1 &gt;= 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;community-function-vanishes-without-exchange&#39;, &#39;label&#39;: &#39;Every community-only class is absent (&lt; 1 nM) in the private arm, where each agent exchanges only with its own copy of the background.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 1.0, &#39;meter&#39;: 0.5, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 1.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2799,12 +2652,12 @@ pass_if: {"detail": "vanishes without sharing", "op": "\u003e=", "value": 1.0}</
         
         data-pytest-node="community-function-flux-sustained"
         data-classification="primary"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #10b981; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">community-function-flux-sustained</strong>
         
@@ -2812,26 +2665,6 @@ pass_if: {"detail": "vanishes without sharing", "op": "\u003e=", "value": 1.0}</
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Each community-only class vanishes without sharing AND a precursor its producing lineage cannot make in monoculture (from the universe&#39;s stoichiometry) crosses between the lineages with a non-zero flux — real metabolite flux, not symbolic transfer.</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1 &gt;= 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;community-function-flux-sustained&#39;, &#39;label&#39;: &#34;Each community-only class vanishes without sharing AND a precursor its producing lineage cannot make in monoculture (from the universe&#39;s stoichiometry) crosses between the lineages with a non-zero flux — real metabolite flux, not symbolic transfer.&#34;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 1.0, &#39;meter&#39;: 0.5, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 1.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2858,12 +2691,12 @@ pass_if: {"detail": "flux-sustained", "op": "\u003e=", "value": 1.0}</pre>
         
         data-pytest-node="community-max-cell-completeness"
         data-classification="supporting"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #3b82f6; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-supporting">supporting</span>
         <strong style="font-size: 0.9em;">community-max-cell-completeness</strong>
         
@@ -2871,26 +2704,6 @@ pass_if: {"detail": "flux-sustained", "op": "\u003e=", "value": 1.0}</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">In the community at the canonical point the best agent holds less than the whole union (the function precedes cell completeness).</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.933333</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.9333 &lt; 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&lt;</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;community-max-cell-completeness&#39;, &#39;label&#39;: &#39;In the community at the canonical point the best agent holds less than the whole union (the function precedes cell completeness).&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.933333, &#39;meter&#39;: 0.5333335, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 1.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&lt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.06666700000000003, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2917,12 +2730,12 @@ pass_if: {"detail": "no complete cell", "op": "\u003c", "value": 1.0}</pre>
         
         data-pytest-node="community-vs-complete-cell"
         data-classification="diagnostic"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-diagnostic">diagnostic</span>
         <strong style="font-size: 0.9em;">community-vs-complete-cell</strong>
         
@@ -2930,26 +2743,6 @@ pass_if: {"detail": "no complete cell", "op": "\u003c", "value": 1.0}</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Recorded: the community&#39;s level of its community-only class over the generalist (complete-cell) arm&#39;s level.</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.047025</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.04702 &gt;= 0.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;community-vs-complete-cell&#39;, &#39;label&#39;: &#34;Recorded: the community&#39;s level of its community-only class over the generalist (complete-cell) arm&#39;s level.&#34;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.047025, &#39;meter&#39;: 0.5235125, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.047025, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -2976,12 +2769,12 @@ pass_if: {"detail": "informative readout", "op": "\u003e=", "value": 0.0}</pre>
         
         data-pytest-node="emergence-boundary-resolved"
         data-classification="diagnostic"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-diagnostic">diagnostic</span>
         <strong style="font-size: 0.9em;">emergence-boundary-resolved</strong>
         
@@ -2989,26 +2782,6 @@ pass_if: {"detail": "informative readout", "op": "\u003e=", "value": 0.0}</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Recorded: the lowest diacid permeability at the nominal residence (100 s) at which the community-only function emerges; a boundary exists inside the swept decade range.</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 3e-09 &lt;= 1e-07</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&lt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;emergence-boundary-resolved&#39;, &#39;label&#39;: &#39;Recorded: the lowest diacid permeability at the nominal residence (100 s) at which the community-only function emerges; a boundary exists inside the swept decade range.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.0, &#39;meter&#39;: 1.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: &#39;1e-07&#39;, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&lt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: &#39;1e-07&#39;, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;jordan2019promotion; mast2010thermal&#39;}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -3036,12 +2809,12 @@ cites:   ["jordan2019promotion", "mast2010thermal"]</pre>
         
         data-pytest-node="null-community-only-count"
         data-classification="diagnostic"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-diagnostic">diagnostic</span>
         <strong style="font-size: 0.9em;">null-community-only-count</strong>
         
@@ -3049,26 +2822,6 @@ cites:   ["jordan2019promotion", "mast2010thermal"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Recorded: the maximum number of community-only classes the rewired null universe yields over two seeds (how much of the split is the partition rather than the chemistry).</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1 &gt;= 0.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;null-community-only-count&#39;, &#39;label&#39;: &#39;Recorded: the maximum number of community-only classes the rewired null universe yields over two seeds (how much of the split is the partition rather than the chemistry).&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 1.0, &#39;meter&#39;: 1.0, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 1.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;maslov2002specificity&#39;}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -3096,12 +2849,12 @@ cites:   ["maslov2002specificity"]</pre>
         
         data-pytest-node="segregated-placement-keeps-function"
         data-classification="supporting"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #3b82f6; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-supporting">supporting</span>
         <strong style="font-size: 0.9em;">segregated-placement-keeps-function</strong>
         
@@ -3109,26 +2862,6 @@ cites:   ["maslov2002specificity"]</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">With the lineages in separate blocks of the pore the community-only function is still present (pore diffusion carries the intermediate).</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1 &gt;= 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;segregated-placement-keeps-function&#39;, &#39;label&#39;: &#39;With the lineages in separate blocks of the pore the community-only function is still present (pore diffusion carries the intermediate).&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 1.0, &#39;meter&#39;: 0.5, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 1.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -3155,12 +2888,12 @@ pass_if: {"detail": "function kept", "op": "\u003e=", "value": 1.0}</pre>
         
         data-pytest-node="map-ledgers-close"
         data-classification="diagnostic"
-        data-result="PASS"
+        data-result="pending"
         style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #f8fafc; border-radius: 4px;">
       
         
       <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #f1f5f9; color: #475569">⏳ pending</span>
         <span class="classification-pill classification-diagnostic">diagnostic</span>
         <strong style="font-size: 0.9em;">map-ledgers-close</strong>
         
@@ -3168,26 +2901,6 @@ pass_if: {"detail": "function kept", "op": "\u003e=", "value": 1.0}</pre>
         
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The C / N / P ledger stayed within tolerance on every one of the 98 arm / map runs.</div>
-      
-      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
-        <strong>Latest result:</strong>
-        
-        
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1 &gt;= 1.0</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived/&gt;=</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;map-ledgers-close&#39;, &#39;label&#39;: &#39;The C / N / P ledger stayed within tolerance on every one of the 98 arm / map runs.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 1.0, &#39;meter&#39;: 0.5, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 1.0, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;=&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None}, &#39;margin&#39;: 0.0, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: None}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
-          
-        
-      </div>
       
       
       <details style="margin-top: 6px; font-size: 0.82em;">
@@ -3359,7 +3072,7 @@ pass_if: {"detail": "all runs within tolerance", "op": "\u003e=", "value": 1.0}<
       <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
         <span class="gate-status-passed" style="padding:2px 12px;border-radius:9999px;font-weight:700;font-size:0.85em">passed</span>
         <span class="muted small">evaluated by code</span>
-        <span class="muted small">17/25 passed</span>
+        <span class="muted small">3/25 passed</span>
       </div>
       
     </div>
@@ -3414,8 +3127,8 @@ pass_if: {"detail": "all runs within tolerance", "op": "\u003e=", "value": 1.0}<
       
       
       <p class="muted" style="margin:0;font-size:0.9em">
-        <strong>17</strong> test outcomes
-        — <span style="color:#065f46;font-weight:600">17 PASS</span> ·
+        <strong>3</strong> test outcomes
+        — <span style="color:#065f46;font-weight:600">3 PASS</span> ·
         <span style="color:#991b1b;font-weight:600">0 FAIL</span>.
         Per-test outcomes (measured value · evaluator · band) are canonical on the
         <a onclick="_setStudyTab('audit')" style="cursor:pointer;color:#3b82f6;text-decoration:underline">Tests (in Audit) →</a>.
@@ -3536,9 +3249,10 @@ pass_if: {"detail": "all runs within tolerance", "op": "\u003e=", "value": 1.0}<
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "e65895e15a3d2e7bf385d1759f6110e258a072e4", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/e65895e15a3d2e7bf385d1759f6110e258a072e4", "branch": "main", "lockfile": "uv.lock@7332dc9d8bfd", "generated_at": "2026-11-29 03:41 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "36356775a62f5feb0a43dc8d8cf7ef1d058aee56", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/36356775a62f5feb0a43dc8d8cf7ef1d058aee56", "branch": "main", "generated_at": "2026-12-06 00:48 UTC"} };</script>
 <script src="/viva-genesis/workbench/assets/data-source.js"></script>
 <script src="/viva-genesis/workbench/assets/backend-features.js"></script>
+<script src="/viva-genesis/workbench/assets/rerun-link.js"></script>
 <script src="/viva-genesis/workbench/assets/toast.js"></script>
 <script>
 window._studyName = "og-ecology";
@@ -3714,6 +3428,8 @@ window._seedFollowupProposal = _seedFollowupProposal;
     if (reproduceBtn) reproduceBtn.style.display = "none";
     var runCurrentBtn = document.getElementById("study-run-current-spec");
     if (runCurrentBtn) runCurrentBtn.style.display = "none";
+    // What a reader may re-run goes to compose-api's own run page (static/rerun-link.js).
+    if (window.RerunLink) window.RerunLink.mount(document.getElementById("study-published-rerun"), window._studyName);
   }
 })();
 </script>

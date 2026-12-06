@@ -610,7 +610,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 
     <div class="ctr-block">
       <h2 class="overview-label ctr-h">Claim</h2>
-      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="An archaeal-bacterial partnership can become mutually beneficial under restricted redox and substrate conditions: a connected cross-feeding community develops functional redundancy that an isolated (no-exchange) control does not, on mass-balanced exchange. But the benefit is not necessarily stable or obligate, and it disappears outside the feasible regime." data-edit-multiline data-edit-label="Claim">An archaeal-bacterial partnership can become mutually beneficial under restricted redox and substrate conditions: a connected cross-feeding community develops functional redundancy that an isolated (no-exchange) control does not, on mass-balanced exchange. But the benefit is not necessarily stable or obligate, and it disappears outside the feasible regime.</p>
+      <p class="ctr-text" data-edit-kind="study" data-edit-field="claim" data-edit-value="An archaeal-bacterial association can become mutually beneficial under restricted redox and substrate regimes — a connected cross-feeding community develops functional redundancy that an isolated (no-exchange) control does not, on mass-balanced exchange — but the benefit is not necessarily stable or obligate and disappears outside the feasible regime." data-edit-multiline data-edit-label="Claim">An archaeal-bacterial association can become mutually beneficial under restricted redox and substrate regimes — a connected cross-feeding community develops functional redundancy that an isolated (no-exchange) control does not, on mass-balanced exchange — but the benefit is not necessarily stable or obligate and disappears outside the feasible regime.</p>
       
     </div>
 
@@ -670,13 +670,13 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
       
       <div class="ov-metrics">
         
-        <div class="ov-metric ov-metric-warn">
-          <div class="ov-metric-v">SKIP</div>
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
           <div class="ov-metric-k">community-redundancy-develops</div>
         </div>
         
-        <div class="ov-metric ov-metric-warn">
-          <div class="ov-metric-v">SKIP</div>
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
           <div class="ov-metric-k">exchange-mass-balanced</div>
         </div>
         
@@ -1078,6 +1078,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
   
 </div>
 
+<div id="study-published-rerun" style="display:none;margin:0 0 16px 0"></div>
+
 <div class="overview-section" id="simulations-section">
   <div id="study-sim-table" style="overflow-x:auto"><div class="viv-loading"><span class="viv-loading-spin" aria-hidden="true"></span><span>Loading simulations…</span></div></div>
   <div id="study-run-detail" style="margin-top:14px"></div>
@@ -1146,6 +1148,9 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
 
 
 <section class="study-tab-panel" data-kind="audit" id="panel-audit" hidden>
+
+  
+  <div id="audit-status-strip" data-slug="s1-metabolic-partnership" style="margin:0 0 16px 0"></div>
 
   
   <div id="audit-readiness" data-slug="s1-metabolic-partnership" style="margin:0 0 18px 0">
@@ -1223,11 +1228,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
     <div class="tests-header">
       <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
         <button id="run-tests-btn" class="btn-primary">Run tests</button>
-        <div class="tests-summary muted" id="tests-summary">— no test results yet —</div>
-      </div>
-      <div class="tests-config" style="margin-top: 6px;">
-        <span class="badge">auto_discover: <code id="tests-auto-discover">true</code></span>
-        <span class="badge">data_source: <code id="tests-data-source">latest_run</code></span>
+        <div class="tests-summary muted" id="tests-summary">Not run yet</div>
       </div>
     </div>
 
@@ -1268,15 +1269,13 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 0.535714</code>
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.5357 &gt; 0.5</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived_scalar/&gt;</code>
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 0.5357 &gt; 0.5</code>
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">axis: {&#39;id&#39;: &#39;community-redundancy-develops&#39;, &#39;label&#39;: &#39;The connected community develops functional redundancy — a majority of protometabolic capabilities held by &gt;= 2 compartments (robust to a single-compartment loss). This only rises above the ~0.46 seeded floor when cross-feeding fills in capabilities, so the &gt;0.5 threshold discriminates the connected community from the isolated (no-exchange) control: the partner dependence IS the gap between the two arms.&#39;, &#39;verdict&#39;: &#39;within_tol&#39;, &#39;value&#39;: 0.535714, &#39;meter&#39;: 0.535714, &#39;detail&#39;: None, &#39;expected&#39;: {&#39;kind&#39;: &#39;value&#39;, &#39;value&#39;: 0.5, &#39;low&#39;: None, &#39;high&#39;: None, &#39;op&#39;: &#39;&gt;&#39;, &#39;tol&#39;: 0.05, &#39;statement&#39;: None, &#39;units&#39;: None}, &#39;margin&#39;: 0.035714000000000024, &#39;severity&#39;: &#39;hard&#39;, &#39;units&#39;: None, &#39;knob&#39;: None, &#39;citation&#39;: &#39;imachi-nature-2020; santana-molina-nee-2025&#39;}</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
           
         
       </div>
@@ -1326,13 +1325,11 @@ cites:   ["imachi-nature-2020", "santana-molina-nee-2025"]</pre>
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1.57985e-11</code>
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1.58e-11 &lt; 1e-06</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
           
           <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: derived_scalar/&lt;</code>
           
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
-          
-          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">auto_evaluated: True</code>
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: 1.58e-11 &lt; 1e-06</code>
           
         
       </div>
@@ -1394,25 +1391,25 @@ pass_if: {"op": "\u003c", "provenance": {"kind": "theory", "note": "Exchange flu
       
       <span class="status-step set gate-status-passed">
         <span class="dot"></span>2 · Execution
-        <span class="step-val">ran</span>
+        <span class="step-val">not_run</span>
         
       </span>
       
       <span class="status-step set gate-status-passed">
         <span class="dot"></span>3 · Evidence
-        <span class="step-val">evaluated</span>
+        <span class="step-val">not_evaluated</span>
         
       </span>
       
       <span class="status-step set gate-status-passed">
         <span class="dot"></span>4 · Quality
-        <span class="step-val">evaluated</span>
+        <span class="step-val">not_evaluated</span>
         
       </span>
       
       <span class="status-step set gate-status-passed">
         <span class="dot"></span>5 · Decision
-        <span class="step-val">passed</span>
+        <span class="step-val">not_started</span>
         
       </span>
       
@@ -1639,9 +1636,10 @@ pass_if: {"op": "\u003c", "provenance": {"kind": "theory", "note": "Exchange flu
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "e65895e15a3d2e7bf385d1759f6110e258a072e4", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/e65895e15a3d2e7bf385d1759f6110e258a072e4", "branch": "main", "lockfile": "uv.lock@7332dc9d8bfd", "generated_at": "2026-11-29 03:41 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", basePath: "/viva-genesis/workbench", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "36356775a62f5feb0a43dc8d8cf7ef1d058aee56", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/36356775a62f5feb0a43dc8d8cf7ef1d058aee56", "branch": "main", "generated_at": "2026-12-06 00:48 UTC"} };</script>
 <script src="/viva-genesis/workbench/assets/data-source.js"></script>
 <script src="/viva-genesis/workbench/assets/backend-features.js"></script>
+<script src="/viva-genesis/workbench/assets/rerun-link.js"></script>
 <script src="/viva-genesis/workbench/assets/toast.js"></script>
 <script>
 window._studyName = "s1-metabolic-partnership";
@@ -1817,6 +1815,8 @@ window._seedFollowupProposal = _seedFollowupProposal;
     if (reproduceBtn) reproduceBtn.style.display = "none";
     var runCurrentBtn = document.getElementById("study-run-current-spec");
     if (runCurrentBtn) runCurrentBtn.style.display = "none";
+    // What a reader may re-run goes to compose-api's own run page (static/rerun-link.js).
+    if (window.RerunLink) window.RerunLink.mount(document.getElementById("study-published-rerun"), window._studyName);
   }
 })();
 </script>

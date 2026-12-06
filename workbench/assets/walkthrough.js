@@ -2618,35 +2618,24 @@
       body = '<div class="tool-foot"><span class="muted tool-empty">' +
         _esc(t.unmatched_reason || 'No compatible results.') + '</span></div>';
     } else {
-      var control;
-      if (items.length > 1) {
-        control = '<select class="tool-select" id="tool-sel-' + id + '">' +
-          items.map(function(m, i) {
-            return '<option value="' + i + '">' + _esc(_toolItemLabel(m)) + '</option>';
-          }).join('') + '</select>';
-      } else {
-        control = '<span class="tool-one muted">' + _esc(_toolItemLabel(items[0])) + '</span>';
-      }
+      // Always a dropdown — even for a single result — so every launcher card
+      // reads the same way (pick a result, Open). A one-option select is a
+      // stable, unambiguous control; the old single-item static line made the
+      // card look different and offered nothing to pick.
+      var control = '<select class="tool-select" id="tool-sel-' + id + '">' +
+        items.map(function(m, i) {
+          return '<option value="' + i + '">' + _esc(_toolItemLabel(m)) + '</option>';
+        }).join('') + '</select>';
       body = '<div class="tool-foot">' + control +
         '<button class="btn-mini tool-open" onclick="_openTool(\'' + id + '\', this)">' +
         'Open &#8599;</button></div>';
     }
-    // Explore → study back-link: a module's targets carry the study they belong
-    // to, so link back to each distinct study's detail page (works live + snapshot
-    // via _studyHref). This is the "reach the study results from Explore" direction.
-    var _seenStudy = {}, _studyLinks = '';
-    items.forEach(function (m) {
-      var s = m && m.study;
-      if (s && !_seenStudy[s]) {
-        _seenStudy[s] = 1;
-        _studyLinks += '<a class="tool-study-link" href="' + _esc(_studyHref(s)) +
-          '" target="_blank" rel="noopener" title="Open this study">&#8592; ' +
-          _esc(m.study_label || s) + '</a>';
-      }
-    });
-    var studies = _studyLinks ? '<div class="tool-studies">' + _studyLinks + '</div>' : '';
+    // No per-study back-link list under the card: the result dropdown already
+    // names each result (and its study, via _toolItemLabel's "label — detail"),
+    // so the separate "&#8592; study" row was redundant clutter. Reaching a
+    // study's detail page is the Studies panel's job, not the launcher card's.
     return '<div class="analyses-card tool-card" data-tool="' + id + '">' +
-      head + desc + body + studies + '</div>';
+      head + desc + body + '</div>';
   }
 
   // Open a tool's selected result full-window in a new tab. Per kind:
@@ -3447,7 +3436,7 @@
       registry: (window._registryZoom === 'grid'),
       composites: ((window._compositesZoom || 'cards') === 'cards'),
       modules: ((window._catalogZoom || 'cards') === 'cards'),
-      market: ((window._marketZoom || 'cards') === 'cards'),
+      market: ((window._marketZoom || 'list') === 'cards'),
       isets: ((window._isetZoom || 'cards') === 'cards'),
     };
     Object.keys(show).forEach(function (s) {
@@ -6578,13 +6567,17 @@
   // (only counts are available without an ecosystem index).
   window._marketItems = null;
   window._marketFacet = 'repo';   // land on the Repositories overview
-  window._marketZoom = 'cards';
+  window._marketZoom = 'list';   // default to the dense List view
   // The Registry defaults to THIS repository's own artifacts ('workspace',
   // shown as "Repository"); 'external' ("Other repos") is opt-in. The legacy
   // 'all' scope was retired, so only the two valid values are honored from
   // storage (anything else — incl. a stored 'all' — falls back to the default).
   window._marketOrigin = 'all';   // All | workspace | imported | available
-  try { var _mz = localStorage.getItem('viv.market-zoom'); if (_mz) window._marketZoom = _mz; } catch (e) {}
+  window._marketType = 'all';     // Artifacts-tab type filter: all | process | composite | study | investigation
+  try { var _mt = localStorage.getItem('viv.market-type'); if (['all', 'process', 'composite', 'study', 'investigation'].indexOf(_mt) !== -1) window._marketType = _mt; } catch (e) {}
+  // Only List and Cards remain; the old "Detail" view was removed, so a stored
+  // 'detail' (or anything invalid) falls back to the List default.
+  try { var _mz = localStorage.getItem('viv.market-zoom'); if (_mz === 'list' || _mz === 'cards') window._marketZoom = _mz; } catch (e) {}
   try { var _mo = localStorage.getItem('viv.market-origin'); if (['all', 'workspace', 'imported', 'available'].indexOf(_mo) !== -1) window._marketOrigin = _mo; } catch (e) {}
 
   var _MARKET_TYPES = [
@@ -6839,7 +6832,7 @@
   window._setMarketFacet = _setMarketFacet;
 
   function _setMarketZoom(z) {
-    window._marketZoom = z || 'cards';
+    window._marketZoom = (z === 'list' || z === 'cards') ? z : 'list';
     try { localStorage.setItem('viv.market-zoom', window._marketZoom); } catch (e) {}
     document.querySelectorAll('[data-mkzoom]').forEach(function (b) {
       b.classList.toggle('active', b.dataset.mkzoom === window._marketZoom);
@@ -6847,6 +6840,16 @@
     _renderMarket();
   }
   window._setMarketZoom = _setMarketZoom;
+
+  function _setMarketType(t) {
+    window._marketType = t || 'all';
+    try { localStorage.setItem('viv.market-type', window._marketType); } catch (e) {}
+    document.querySelectorAll('.market-type-chip').forEach(function (b) {
+      b.classList.toggle('active', b.dataset.type === window._marketType);
+    });
+    _renderMarket();
+  }
+  window._setMarketType = _setMarketType;
 
   function _setMarketOrigin(o) {
     window._marketOrigin = o || 'all';
@@ -6968,10 +6971,10 @@
   // has no row in the Processes tab, so opening it there just 404s the search).
   // Use the explicit "Open ↗" button to jump to where an installed item lives.
   function _marketZoomTo(key) {
-    var order = ['list', 'cards', 'detail'];
-    var i = order.indexOf(window._marketZoom || 'cards');
-    if (i < 0) i = 1;
-    var next = order[Math.min(order.length - 1, i + 1)];   // clamp at detail
+    var order = ['list', 'cards'];
+    var i = order.indexOf(window._marketZoom || 'list');
+    if (i < 0) i = 0;
+    var next = order[Math.min(order.length - 1, i + 1)];   // clamp at cards
     if (next !== window._marketZoom) _setMarketZoom(next);   // re-renders the facet
     setTimeout(function () {
       var host = document.getElementById('market-results'); if (!host) return;
@@ -7438,12 +7441,31 @@
     var items = window._marketItems || [];
     var q = ((document.getElementById('market-search') || {}).value || '').trim().toLowerCase();
     var facet = window._marketFacet || 'all';
-    var zoom = window._marketZoom || 'cards';
+    var zoom = window._marketZoom || 'list';
     var cat = window._marketOrigin || 'all';   // All | workspace | imported | available
     var pageMarket = document.getElementById('page-market');
     if (pageMarket) pageMarket.classList.toggle('market-facet-repo', facet === 'repo');
+    if (pageMarket) pageMarket.classList.toggle('market-facet-map', facet === 'map');
+    if (pageMarket) pageMarket.classList.toggle('market-facet-methods', facet === 'methods');
+    if (pageMarket) pageMarket.classList.toggle('market-facet-all', facet === 'all');
+    // Type filter applies only on the Artifacts (all) tab.
+    var typeFilter = (facet === 'all') ? (window._marketType || 'all') : 'all';
     document.querySelectorAll('[data-mkzoom]').forEach(function (b) { b.classList.toggle('active', b.dataset.mkzoom === zoom); });
     document.querySelectorAll('.market-origin-chip').forEach(function (b) { b.classList.toggle('active', b.dataset.origin === cat); });
+    document.querySelectorAll('.market-type-chip').forEach(function (b) { b.classList.toggle('active', b.dataset.type === typeFilter); });
+    // Map facet: the ecosystem graph (its own controls); mounts into the results
+    // host and lazy-loads cytoscape + the ledger on first open.
+    if (facet === 'map') {
+      if (window.EcoMap) window.EcoMap.init(host);
+      else host.innerHTML = '<p class="empty-state">Ecosystem map unavailable.</p>';
+      return;
+    }
+    // Methods facet: simulators grouped by simulation method, from the ledger.
+    if (facet === 'methods') {
+      if (window.EcoMethods) window.EcoMethods.render(host);
+      else host.innerHTML = '<p class="empty-state">Methods view unavailable.</p>';
+      return;
+    }
     // Repositories facet: whole-ecosystem repo browse with its own List/Cards/
     // Detail zoom, filtered by the same category toggle. Rendered before the
     // per-artifact filtering below.
@@ -7458,6 +7480,7 @@
     }
     var match = function (it) {
       if (facet !== 'all' && it.type !== facet) return false;
+      if (typeFilter !== 'all' && it.type !== typeFilter) return false;
       if (cat !== 'all' && _marketCatOf(it) !== cat) return false;
       if (!q) return true;
       return (it.name + ' ' + (it.title || '') + ' ' + it.desc + ' ' + it.repo).toLowerCase().indexOf(q) !== -1;
@@ -7472,12 +7495,12 @@
     }
     var html = '';
     if (zoom === 'list') {
-      // One sortable table; a Type column appears only in the All facet.
-      html = _marketTable(filtered, facet === 'all');
+      // One sortable table; a Type column appears only when showing all types.
+      html = _marketTable(filtered, facet === 'all' && typeFilter === 'all');
     } else {
       var render = zoom === 'detail' ? _marketDetail : _marketCard;
       var wrap = function (arr) { return '<div class="market-grid market-grid-' + zoom + '">' + arr.map(render).join('') + '</div>'; };
-      if (facet === 'all') {
+      if (facet === 'all' && typeFilter === 'all') {
         _MARKET_TYPES.forEach(function (t) {
           var group = filtered.filter(function (it) { return it.type === t.key; });
           if (!group.length) return;
@@ -8463,14 +8486,13 @@
   window._vivInitRailFlyoutPositioning = _vivInitRailFlyoutPositioning;
 
   // ---- Rail resize (drag the right edge to NARROW the rail; drag it in past the
-  //      floor to snap into the collapsed icon bar) --------------------------
-  // The handle drags the rail narrower to reclaim space and, pulled all the way in,
-  // collapses it. It can widen a little past normal for long names, but is capped
-  // well short of eating the viewport (the old 560px cap felt "too wide").
-  var _RAIL_NORMAL = 240;      // the "normal" snap width (matches CSS default)
-  var _RAIL_MIN = 160;         // expanded floor (~2/3 of normal) — narrower than this collapses
-  var _RAIL_MAX = 320;         // modest widen cap — keep the rail from getting too wide
-  var _RAIL_SNAP = 28;         // within this of normal → snap to exactly normal
+  //      floor to collapse into the icon bar) ---------------------------------
+  // The default width is ALSO the maximum: the handle only drags the rail narrower
+  // (to reclaim space or, pulled all the way in, to collapse) — it never widens past
+  // the default, and there are no snap points, so the drag is smooth.
+  var _RAIL_NORMAL = 190;      // the default width (matches CSS default) — and the max
+  var _RAIL_MIN = 160;         // expanded floor — narrower than this collapses
+  var _RAIL_MAX = 190;         // max == default: dragging can only narrow, never widen
 
   function _vivRailSavedWidth() {
     var raw = null;
@@ -8526,8 +8548,7 @@
       if (collapsed) {
         _pending = { collapsed: true };
       } else {
-        var w = Math.min(_RAIL_MAX, Math.max(_RAIL_MIN, raw));
-        if (Math.abs(w - _RAIL_NORMAL) <= _RAIL_SNAP) w = _RAIL_NORMAL;  // snap to normal
+        var w = Math.min(_RAIL_MAX, Math.max(_RAIL_MIN, raw));  // clamp to [min, default]; no snap
         lastW = w;
         _pending = { collapsed: false, w: w };
       }
