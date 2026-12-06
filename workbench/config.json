@@ -1,6 +1,6 @@
 {
   "mode": "snapshot",
-  "repo": "https://github.com/vivarium-collective/viva-genesis.git",
-  "commit": "be52c4faf4ba11f22083f95c4ebf7eb880767741",
-  "generated_from_ref": "runs/eukaryogenesis-evidence"
+  "repo": "https://github.com/vivarium-collective/viva-genesis",
+  "commit": "40cbfb728a0a60e25b5d832627a7243ff4d0e7eb",
+  "generated_from_ref": "main"
 }
