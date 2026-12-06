@@ -919,7 +919,7 @@ cycle_02:
 critique_reports:
 - id: cr:e08cb2484b06
   target: s06-individuality
-  status: open
+  status: addressed
   unsupported_claims:
   - claim: Mean adhesion rises +0.22 on held-out seeds, beating the selection-off drift null.
     why: On held-out seeds 4-6 the drift null itself rises +0.101, a boundary reflection of the [0,0.6]
@@ -975,6 +975,12 @@ critique_reports:
     source: opportunities
     by: viva:reason/critique
   at: '2026-12-06'
+  resolution: 'Addressed in s06-individuality: the claim now leads with the +0.12 net-of-drift held-out
+    margin (measured_value 0.1225), not the +0.22 gross; drops the near-tautological toughness as corroboration;
+    reframes clonality''s role as the selection response rather than the structural heritability encoding;
+    and restates the result as the among-group COMPONENT of individuality, explicitly noting the within-group
+    Price term is 0.0000 so no conflict suppression is demonstrated. conclusion_logic + finding evidence/provenance
+    added; verdict stays qualified/provisional.'
 decision_log:
 - policy_version: '1'
   actor: orchestrator
