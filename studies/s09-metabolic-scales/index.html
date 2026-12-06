@@ -630,7 +630,7 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
       <div class="ctr-meta">
         <div class="ctr-meta-row"><span class="ctr-meta-k">Model</span> <code>baseline</code><a class="ov-tablink" href="#" onclick="_setStudyTab('compose');return false;">model →</a></div>
         
-        <div class="ctr-meta-row"><span class="ctr-meta-k">Measures</span> <span class="ctr-meta-item">3 behavior tests</span><a class="ov-tablink" href="#" onclick="_setStudyTab('audit');return false;">see Tests →</a></div>
+        <div class="ctr-meta-row"><span class="ctr-meta-k">Measures</span> <span class="ctr-meta-item">4 behavior tests</span><a class="ov-tablink" href="#" onclick="_setStudyTab('audit');return false;">see Tests →</a></div>
         
       </div>
     </div>
@@ -683,6 +683,11 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         <div class="ov-metric ov-metric-pass">
           <div class="ov-metric-v">PASS</div>
           <div class="ov-metric-k">s09-fermentation-frees-size</div>
+        </div>
+        
+        <div class="ov-metric ov-metric-pass">
+          <div class="ov-metric-v">PASS</div>
+          <div class="ov-metric-k">s09-oxygen-size-trend</div>
         </div>
         
       </div>
@@ -1435,6 +1440,62 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
       
     </li>
     
+    
+    
+    
+    
+    
+    
+    
+    <li class="expected-behavior-item" id="bt-s09-oxygen-size-trend"
+        data-test-kind="behavioral"
+        
+        data-pytest-node="s09-oxygen-size-trend"
+        data-classification="discriminating"
+        data-result="PASS"
+        style="margin: 0 0 10px 0; padding: 10px 12px; border-left: 4px solid #cbd5e1; background: #f8fafc; border-radius: 4px;">
+      
+        
+      <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
+        <span class="bt-result" style="font-size: 0.75em; font-family: monospace; padding: 2px 8px; border-radius: 9999px; background: #d1fae5; color: #065f46">✓ PASS</span>
+        <span class="classification-pill classification-discriminating">discriminating</span>
+        <strong style="font-size: 0.9em;">s09-oxygen-size-trend</strong>
+        
+      </div>
+      <div style="margin-top: 6px; font-size: 0.95em;">Under respiration (the real Yeast9 v9.1.1 FBA growth-vs-oxygen law), accessible viable body size increases with surface oxygen: the diffusion-limited interior is O2-starved at low oxygen, so raising surface O2 lets oxygen penetrate further and supports a larger respiring body. The test formalizes the oxygen-size trend — the ratio of viable size at high surface O2 (surface_o2=1.0) to viable size at low surface O2 (surface_o2=0.1) exceeds 1, so the high-O2 respiring body is strictly larger than the low-O2 one. It is a direction-only band carrying no fabricated magnitude; the O2-independent fermentation and the diffusion-only phenomenological controls show no such trend, which is what distinguishes metabolic-mode scaling from geometry alone.</div>
+      
+      <div style="margin-top:6px;font-size:0.85em;padding:6px 10px;background:#fff;border:1px solid #e2e8f0;border-radius:3px">
+        <strong>Latest result:</strong>
+        
+        
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">measured_value: 1.4153</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">operator: s09-oxygen-size-trend</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">evaluated_by: code</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">detail: viable_size ratio high-O2/low-O2 = 22.56/15.94 = 1.4153 &gt; 1.0 (monotone O2-&gt;size trend: 22.56&gt;20.69&gt;15.94)</code>
+          
+          <code style="font-family:ui-monospace,monospace;color:#475569;margin-right:8px">reconcile: from_run_provenance</code>
+          
+        
+      </div>
+      
+      
+      <details style="margin-top: 6px; font-size: 0.82em;">
+        <summary class="muted" style="cursor: pointer;">Assertion</summary>
+        
+        <pre style="background:#fff; padding:8px; margin:4px 0 0 0; border:1px solid #e2e8f0; border-radius:3px; overflow-x:auto;">measure: {"denominator_arm": "respiration-low-o2", "kind": "ratio", "numerator_arm": "respiration-high-o2", "path": "viable_size"}
+pass_if: {"op": "\u003e", "provenance": {"basis": "Respiration across O2 treatments gives a monotone viable-size trend: 22.56 (high O2, surface_o2=1.0) \u003e 20.69 (intermediate, 0.5) \u003e 15.94 (low O2, 0.1). The band is the trend direction only (ratio \u003e 1); magnitudes are the runs\u0027 recorded viable sizes, not invented thresholds.", "cites": ["bozdag2021oxygen", "zhang2024yeast9"], "run_ids": ["viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580715__37c979", "viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580688__7fd740", "viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580724__902b78"]}, "value": 1.0}
+cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
+      </details>
+      
+      
+      
+      
+    </li>
+    
   </ul>
   
   </div>
@@ -1592,7 +1653,7 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
       <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
         <span class="gate-status-passed" style="padding:2px 12px;border-radius:9999px;font-weight:700;font-size:0.85em">passed</span>
         <span class="muted small">evaluated by code</span>
-        <span class="muted small">3/3 passed</span>
+        <span class="muted small">4/4 passed</span>
       </div>
       
     </div>
@@ -1672,8 +1733,8 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
       
       
       <p class="muted" style="margin:0;font-size:0.9em">
-        <strong>3</strong> test outcomes
-        — <span style="color:#065f46;font-weight:600">3 PASS</span> ·
+        <strong>4</strong> test outcomes
+        — <span style="color:#065f46;font-weight:600">4 PASS</span> ·
         <span style="color:#991b1b;font-weight:600">0 FAIL</span>.
         Per-test outcomes (measured value · evaluator · band) are canonical on the
         <a onclick="_setStudyTab('audit')" style="cursor:pointer;color:#3b82f6;text-decoration:underline">Tests (in Audit) →</a>.
@@ -1744,7 +1805,7 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "6142c1e19b43a6c7aa7ea3308bb2ccf51c0d8cf2", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/6142c1e19b43a6c7aa7ea3308bb2ccf51c0d8cf2", "branch": "main", "lockfile": "uv.lock@4e35baed2923", "generated_at": "2026-12-06 19:44 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "3fed692c0ca4dd5d3258bc2548294e9f8298f939", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/3fed692c0ca4dd5d3258bc2548294e9f8298f939", "branch": "main", "lockfile": "uv.lock@4e35baed2923", "generated_at": "2026-12-06 20:14 UTC"} };</script>
 <script src="/assets/data-source.js"></script>
 <script src="/assets/backend-features.js"></script>
 <script src="/assets/rerun-link.js"></script>

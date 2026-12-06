@@ -1139,6 +1139,7 @@ _save_viz('s09-metabolic-scales', 'oxygen-size-accessibility', _render_one('', {
 # | s09-oxygen-responsive-growth _(primary)_ | oxygen_responsiveness | op >= value 0.5 |
 # | s09-mass-balance _(primary)_ | mass_balance_residual | op <= value 1e-06 |
 # | s09-fermentation-frees-size _(discriminating)_ | viable_size | op > value 1.0 |
+# | s09-oxygen-size-trend _(discriminating)_ | kind=ratio path=viable_size numerator_arm=respiration-high-o2 denominator_arm=respiration-low-o2 | op > value 1.0 provenance {'basis': "Respiration across O2 treatments gives a monotone viable-size trend: 22.56 (high O2, surface_o2=1.0) > 20.69 (intermediate, 0.5) > 15.94 (low O2, 0.1). The band is the trend direction only (ratio > 1); magnitudes are the runs' recorded viable sizes, not invented thresholds.", 'cites': ['bozdag2021oxygen', 'zhang2024yeast9'], 'run_ids': ['viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580715__37c979', 'viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580688__7fd740', 'viva_genesis.composites.multicellularity_metabolism.multicellularity_metabolism__1796580724__902b78']} |
 
 # ## Study: Metabolic cooperation and cellular conflict (`s10-cooperation`)
 #
@@ -1564,8 +1565,3 @@ _save_viz('s14-diversification', 'coexistence-reciprocal-invasion', _render_one(
 # | s14-stable-coexistence _(primary)_ | reciprocal_invasion_when_rare | op > value 0.0 |
 # | s14-frequency-dependent _(primary)_ | frequency_dependence | op < value 0.0 |
 # | s14-stable-not-transient _(discriminating)_ | min_lineage_frequency | op > value 0.05 |
-
-# ## Open decisions
-# - Anchor the primary reconstruction in snowflake yeast (MuLTEE) and build S07/S08 around one shared autonomous life-cycle model?
-# - Which model backend anchors S08's 3D architecture — extend the imported viva-cpm (CPM) arm, or build a 3D branching particle/mechanics backend?
-# - Set quantitative error tolerances and replicate counts after the empirical inventory and pilot variance estimates — before held-out testing?
