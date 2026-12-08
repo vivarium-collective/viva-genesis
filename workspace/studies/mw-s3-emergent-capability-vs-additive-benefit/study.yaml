@@ -3,8 +3,8 @@ name: mw-s3-emergent-capability-vs-additive-benefit
 title: Does the partnership create a capability neither free-living partner sustains alone, or only an additive benefit?
 investigation: eukaryogenesis
 simulator:
-  package: viva-genesis-sim
-  ref: 0.1.5
+  package: viva-genesis
+  ref: 0.2.0
   registry: git
 question: Does the partnership create a capability neither free-living partner sustains alone, or only an additive benefit?
 claim: "Baseline multimetabolite exchange delivers a positive mutual benefit — the Liebig-limited minimum of the two reciprocally exchanged settled fluxes is 1.52 — a realized bidirectional exchange, not merely additive. Investigating: baseline arm only; the free-living and one-way controls that would separate emergent from additive capability are not yet run."

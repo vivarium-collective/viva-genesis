@@ -3,8 +3,8 @@ name: mw-s5-division-sync-and-conflict-suppression
 title: Do division synchronization, copy-number segregation, and conflict suppression make host and partner a single heritable individual?
 investigation: eukaryogenesis
 simulator:
-  package: viva-genesis-sim
-  ref: 0.1.5
+  package: viva-genesis
+  ref: 0.2.0
   registry: git
 question: Do division synchronization, copy-number segregation, and conflict suppression make host and partner a single heritable individual?
 claim: "Faithful co-inheritance is retained at baseline — the settled symbiont-bearing lineage fraction is 0.61, above the 0.5 majority-retention bound — consistent with host and symbiont behaving as one heritable individual under default fidelity and loss. Investigating: baseline arm only; division-synchronization and conflict-suppression contrasts are not yet run."

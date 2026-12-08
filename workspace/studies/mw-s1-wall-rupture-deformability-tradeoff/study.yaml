@@ -3,8 +3,8 @@ name: mw-s1-wall-rupture-deformability-tradeoff
 title: Across wall-present, wall-attenuated, wall-free-with-cortex, and wall-free-without-cortex arms, where does the cell gain the deformability to enclose a partner without osmotic rupture?
 investigation: eukaryogenesis
 simulator:
-  package: viva-genesis-sim
-  ref: 0.1.5
+  package: viva-genesis
+  ref: 0.2.0
   registry: git
 question: Across wall-present, wall-attenuated, wall-free-with-cortex, and wall-free-without-cortex arms, where does the cell gain the deformability to enclose a partner without osmotic rupture?
 claim: "Membrane-intact enclosure is the majority baseline outcome (settled sealed fraction 0.64), but the lysis test fails honestly — the ruptured fraction is 0.27, above the 0.1 safe bound — so physical enclosure is achievable yet not low-lysis-safe at the default unwrap rate. Investigating: only the baseline arm has run; the matched wall-present/attenuated/free arms are not yet executed."

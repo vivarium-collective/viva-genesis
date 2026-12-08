@@ -3,8 +3,8 @@ name: og-energetics
 plan_id: 35   # takes the canonical arm's (og-35) plan slot so the 34->35->37 handoff chain resolves to this consolidated study
 investigation: origins-of-life-vent
 simulator:
-  package: viva-genesis-sim
-  ref: 0.1.5
+  package: viva-genesis
+  ref: 0.2.0
   registry: git
 created: '2026-10-18'
 phase: Evaluate
