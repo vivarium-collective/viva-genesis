@@ -1,4 +1,6 @@
-import json, pathlib, jsonschema, pytest
+import json, pathlib, pytest
+
+jsonschema = pytest.importorskip("jsonschema")  # [workspace]/[dev] dep; skip on core-only
 
 SCHEMA = json.loads((pathlib.Path(__file__).resolve().parents[1]
                      / ".pbg/schemas/study.schema.json").read_text())

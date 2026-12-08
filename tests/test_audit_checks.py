@@ -3,7 +3,56 @@ from viva_genesis.audit_checks import (
     check_baseline_params,
     check_unguarded_optional_imports,
     check_used_imports_declared,
+    study_diff_is_pin_only,
 )
+
+
+# --------------------------------------------------------------------------- #
+# study_diff_is_pin_only — readiness-gate scoping exemption
+# --------------------------------------------------------------------------- #
+_BASE_STUDY = (
+    "title: Demo\n"
+    "simulator:\n"
+    "  package: viva-genesis\n"
+    "  ref: '0.1.5'\n"
+    "baseline:\n"
+    "  - name: b1\n"
+    "    composite: viva_genesis.composites.x\n"
+    "findings:\n"
+    "  - id: f1\n"
+)
+
+
+def test_pin_only_simulator_bump_is_exempt():
+    head = _BASE_STUDY.replace("0.1.5", "0.2.0")
+    assert study_diff_is_pin_only(_BASE_STUDY, head) is True
+
+
+def test_pin_only_with_package_and_ref_change_is_exempt():
+    head = (_BASE_STUDY
+            .replace("package: viva-genesis", "package: viva-genesis")
+            .replace("ref: '0.1.5'", "ref: '0.2.0'"))
+    assert study_diff_is_pin_only(_BASE_STUDY, head) is True
+
+
+def test_substantive_change_is_not_exempt():
+    head = _BASE_STUDY.replace("0.1.5", "0.2.0").replace("id: f1", "id: f1_CHANGED")
+    assert study_diff_is_pin_only(_BASE_STUDY, head) is False
+
+
+def test_baseline_edit_alongside_pin_is_not_exempt():
+    head = _BASE_STUDY.replace("0.1.5", "0.2.0").replace("composite: viva_genesis.composites.x",
+                                                          "composite: viva_genesis.composites.y")
+    assert study_diff_is_pin_only(_BASE_STUDY, head) is False
+
+
+def test_identical_is_not_pin_only():
+    # No change at all → not a pin-only *change* (there is nothing to exempt).
+    assert study_diff_is_pin_only(_BASE_STUDY, _BASE_STUDY) is False
+
+
+def test_unparseable_is_not_exempt():
+    assert study_diff_is_pin_only(_BASE_STUDY, "::: not: yaml: [") is False
 
 
 # --------------------------------------------------------------------------- #

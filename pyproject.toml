@@ -35,7 +35,10 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=7.4"]
+# Dev pulls in the full investigation stack (the [workspace] extra) so the
+# template-generated CI, which installs `.[dev]`, exercises the framework-backed
+# studies. The DEFAULT install (`pip install viva-genesis`) stays framework-free.
+dev = ["pytest>=7.4", "viva-genesis[workspace]"]
 # Investigation framework + workspace report tooling. NOT needed to import the
 # package or run most composites — only for: the workspace-tooling helpers
 # (lint_checks / build_hook, lazily imported BY the framework), the viz classes,

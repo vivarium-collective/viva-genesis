@@ -23,6 +23,41 @@ from typing import Callable, Dict, Iterable, List, Set, Tuple
 _PASSED_TOKENS = {"passed", "complete", "completed", "ran", "evaluated", "done"}
 
 
+def study_diff_is_pin_only(base_text: str, head_text: str) -> bool:
+    """True iff two ``study.yaml`` texts differ ONLY in the top-level ``simulator:``
+    block (the simulator pin), and do differ there.
+
+    Used by the readiness-gate scoping in ``scripts/lint-workspace.py``: a branch
+    that merely repoints a study's simulator pin (e.g. an un-split version bump
+    across the whole workspace) should NOT make every touched study count as
+    "changed" and drag the full pre-existing incompleteness backlog into the
+    blocking gate. A study whose only edit is its ``simulator:`` pin is exempt;
+    any substantive edit (findings, baseline, verdicts, …) is not.
+
+    Returns False when either text fails to parse, or when the non-``simulator``
+    content is unchanged (nothing to exempt), so the caller never drops a study on
+    a parse error or a no-op diff.
+    """
+    import yaml  # lazy: pyyaml is a [workspace] dep, not part of the core install
+
+    def _without_sim(text: str):
+        data = yaml.safe_load(text)
+        if not isinstance(data, dict):
+            raise ValueError("study.yaml is not a mapping")
+        sim = data.get("simulator")
+        rest = {k: v for k, v in data.items() if k != "simulator"}
+        return rest, sim
+
+    try:
+        base_rest, base_sim = _without_sim(base_text)
+        head_rest, head_sim = _without_sim(head_text)
+    except Exception:
+        return False
+    # Pin-only means: everything OUTSIDE simulator is identical, AND the simulator
+    # block actually changed (otherwise there is no change to exempt).
+    return base_rest == head_rest and base_sim != head_sim
+
+
 def _primary_tests(spec: dict) -> List[dict]:
     return [t for t in (spec.get("behavior_tests") or [])
             if isinstance(t, dict) and t.get("classification") == "primary"]
