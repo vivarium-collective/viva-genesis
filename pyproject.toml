@@ -1,33 +1,66 @@
 [project]
 name = "viva-genesis"
-version = "0.0.0"
-description = "Origins-of-life / eukaryogenesis / multicellularity investigation workspace — the scientific content (studies, investigations, reports) referencing a pinned viva-genesis-sim simulator."
+version = "0.2.0"
+description = "viva-genesis — origins-of-life / eukaryogenesis / multicellularity: the process-bigraph composites, processes, and genuine-engine bridges (installs as the viva_genesis package) that compose the separate real-engine simulator repos (PHREEQC, FiPy, FEniCS, Tellurium, eQuilibrator, OpenMM, CPM), AND the investigation workspace of studies built on them. The simulator/composition core installs without the investigation framework, which lives behind the [workspace] extra."
 requires-python = ">=3.12"
 dependencies = [
-    # The simulator — the viva_genesis composites/processes, now extracted to its
-    # own version-controlled repo and pinned by tag (see [tool.uv.sources]). This
-    # provides the `viva_genesis` import, so study.yaml `composite:` dotted paths
-    # (viva_genesis.composites.<…>) resolve exactly as before.
-    "viva-genesis-sim",
-    # Core process-bigraph substrate used directly by the workspace/dashboard.
     "process-bigraph",
     "bigraph-schema",
     "bigraph-viz>=2.0.3",
-    # Workspace + report tooling (study.yaml handling, schema validation, report
-    # rendering).
     "pyyaml>=6.0",
+    "plotly",
+    "networkx>=3.0",
+    # Real geochemistry + reactive-transport engines (vent reactor, serpentinization):
+    # phreeqpython bridges the genuine USGS PHREEQC (IPhreeqc) speciation engine;
+    # fipy is the finite-volume PDE solver for the spatial vent reactor.
+    "phreeqpython>=1.6",
+    # Genuine PHREEQC/IPhreeqc engine as a reusable config-driven bridge.
+    "viva-phreeqc",
+    "fipy>=4.0",
+    # Genuine FiPy FVM engine as reusable primitives + a general transport process.
+    "viva-fipy",
+    # Genuine-simulator wrappers this campaign REUSES (pinned in [tool.uv.sources]):
+    #   viva-equilibrator — eQuilibrator component-contribution ΔG' engine
+    #   viva-tellurium    — Tellurium/libRoadRunner SBML engine
+    #   viva-fenics       — dolfinx advection–diffusion–Soret FEM solver
+    "viva-equilibrator",
+    "viva-tellurium",
+    "viva-fenics",
+    # Shared process library used by several composites.
+    "viva-basic-processes",
+    # Transitional direct deps (remaining `import tellurium` / `import equilibrator_api`
+    # call sites migrate to the wrappers in a follow-up audit):
+    "equilibrator-api>=0.6",
+    "tellurium>=2.2",
+]
+
+[project.optional-dependencies]
+# Dev pulls in the full investigation stack (the [workspace] extra) so the
+# template-generated CI, which installs `.[dev]`, exercises the framework-backed
+# studies. The DEFAULT install (`pip install viva-genesis`) stays framework-free.
+dev = ["pytest>=7.4", "viva-genesis[workspace]"]
+# Investigation framework + workspace report tooling. NOT needed to import the
+# package or run most composites — only for: the workspace-tooling helpers
+# (lint_checks / build_hook, lazily imported BY the framework), the viz classes,
+# 2 of ~60 composites (endogenous_boundary, physical_reproduction) that build via
+# viva_superpowers.composite_generator, and the study.yaml/schema/report renderers.
+# Install this extra to serve/publish dashboards, grade studies, and run the full
+# (framework-coupled) suite. The compute/composition core imports none of it.
+workspace = [
+    "vivarium-workbench",
+    "viva-superpowers",
+    "viva-discovery-engine",
     "jsonschema[format-nongpl]>=4.21",
     "jinja2>=3.1",
     "pypdf>=4.0",
     "matplotlib",
-    "plotly",
-    # Web-based workspace dashboard (server + templates + assets + lib helpers);
-    # provides the `vivarium-workbench serve` CLI invoked by scripts/serve.sh.
-    "vivarium-workbench",
 ]
-
-[project.optional-dependencies]
-dev = ["pytest>=7.4"]
+# Membrane-closure composites — real Martini 3 CG MD. OpenMM is heavy, so this is
+# OPT-IN: core.build_core() registers OpenMMMartiniProcess only when installed.
+membrane = ["viva-openmm"]
+# Spatial enclosure composites — the real Rust Cellular Potts engine from viva-cpm
+# (top-level `cpm` import). OPT-IN like the membrane extra.
+spatial = ["viva-cpm"]
 
 [build-system]
 requires = ["hatchling"]
@@ -38,15 +71,23 @@ build-backend = "hatchling.build"
 [tool.hatch.metadata]
 allow-direct-references = true
 
-# This repo is now an investigation workspace, not a Python package — the simulator
-# lives in viva-genesis-sim. Build a metadata-only wheel (deps resolve for
-# `uv pip install -e .`) without selecting any package files.
 [tool.hatch.build.targets.wheel]
-bypass-selection = true
+# hatchling bundles every file under the selected package by default, so the
+# PHREEQC database (data/llnl.dat) and curated YAML (data/vg_data/*.yaml) ship
+# automatically — no force-include needed (it would double-add them).
+packages = ["viva_genesis"]
 
 [tool.uv.sources]
-# The extracted simulator, pinned by tag. Bump this tag (and the matching
-# `simulator: ref` in each study.yaml) to adopt a new simulator version.
-viva-genesis-sim = { git = "https://github.com/vivarium-collective/viva-genesis-sim.git", tag = "0.1.7" }
+viva-phreeqc = { git = "https://github.com/vivarium-collective/viva-phreeqc.git", tag = "0.1.0" }
+viva-fipy = { git = "https://github.com/vivarium-collective/viva-fipy.git", tag = "0.1.0" }
 process-bigraph = { git = "https://github.com/vivarium-collective/process-bigraph.git", branch = "main" }
+viva-basic-processes = { git = "https://github.com/vivarium-collective/viva-basic-processes.git", branch = "main" }
+# Sources for the optional `workspace` extra:
 vivarium-workbench = { git = "https://github.com/vivarium-collective/vivarium-workbench.git", branch = "main" }
+viva-superpowers = { git = "https://github.com/vivarium-collective/viva-superpowers.git", branch = "main" }
+# Genuine-simulator wrappers (pinned to releases).
+viva-equilibrator = { git = "https://github.com/vivarium-collective/viva-equilibrator.git", tag = "v0.1.0" }
+viva-tellurium = { git = "https://github.com/vivarium-collective/viva-tellurium.git", tag = "0.2.4" }
+viva-fenics = { git = "https://github.com/vivarium-collective/viva-fenics.git", tag = "v0.1.0" }
+# viva-openmm has no release tag yet — pin to the pushed rename commit on main.
+viva-openmm = { git = "https://github.com/vivarium-collective/viva-openmm.git", rev = "7b7cb6a" }

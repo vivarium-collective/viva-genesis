@@ -2,8 +2,8 @@ schema_version: 4
 name: s07-life-cycle
 investigation: multicellularity
 simulator:
-  package: viva-genesis-sim
-  ref: 0.1.7
+  package: viva-genesis
+  ref: 0.2.0
   registry: git
 created: '2026-12-06'
 title: Emergence of a multicellular life cycle

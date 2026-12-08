@@ -3,8 +3,8 @@ name: study-enclosure-mechanics
 title: Can selected contact transition to stable enclosure under physical constraints?
 investigation: eukaryogenesis
 simulator:
-  package: viva-genesis-sim
-  ref: 0.1.5
+  package: viva-genesis
+  ref: 0.2.0
   registry: git
 question: Can selected contact transition to stable enclosure under physical constraints?
 claim: "Stable, persistent enclosure is the majority outcome (P=0.95) only in the geometry-first regime where adhesion overcomes the bending neck-closure barrier and survives perturbation; under conflict it falls to P=0.14 (seals but unwraps) — supporting geometry-first conditionally rather than parasitism-first. Investigating."

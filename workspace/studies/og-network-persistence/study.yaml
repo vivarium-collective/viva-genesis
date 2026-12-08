@@ -3,8 +3,8 @@ name: og-network-persistence
 plan_id: 2
 investigation: origins-of-life-vent
 simulator:
-  package: viva-genesis-sim
-  ref: 0.1.5
+  package: viva-genesis
+  ref: 0.2.0
   registry: git
 created: '2026-10-18'
 phase: Evaluate

@@ -91,6 +91,22 @@ imports:
     mode: reference
     package: viva_basic_processes
     description: Intervention process used by the multicellularity composites.
+  viva-fipy:
+    source: https://github.com/vivarium-collective/viva-fipy.git
+    ref: '0.1.0'
+    mode: reference
+    package: viva_fipy
+    description: >-
+      FiPy finite-volume reaction-advection-diffusion engine — the generic FVM
+      reused by the vent-reactor transport composites (FipyReactiveTransportProcess).
+  viva-phreeqc:
+    source: https://github.com/vivarium-collective/viva-phreeqc.git
+    ref: '0.1.0'
+    mode: reference
+    package: viva_phreeqc
+    description: >-
+      PHREEQC geochemical speciation engine — the serpentinization recipe bridge
+      (PhreeqcSerpentinizationProcess) for the Lost City vent geochemistry.
 
 # Expert documents — source dossiers that ground the campaign. Rendered on the
 # Resources page (workspace-inputs) and searchable via the expert-doc tools.

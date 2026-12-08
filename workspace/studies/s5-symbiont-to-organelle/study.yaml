@@ -2,8 +2,8 @@ schema_version: 4
 name: s5-symbiont-to-organelle
 investigation: eukaryogenesis
 simulator:
-  package: viva-genesis-sim
-  ref: 0.1.5
+  package: viva-genesis
+  ref: 0.2.0
   registry: git
 created: '2026-10-27'
 title: 'S5 — From symbiont to organelle: when does integration become heritable?'

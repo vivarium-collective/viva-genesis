@@ -3,8 +3,8 @@ name: study-selection-for-proximity
 title: Does exchange increase the fitness of contact-seeking phenotypes?
 investigation: eukaryogenesis
 simulator:
-  package: viva-genesis-sim
-  ref: 0.1.5
+  package: viva-genesis
+  ref: 0.2.0
   registry: git
 question: Does exchange increase the fitness of contact-seeking phenotypes?
 claim: "Metabolic exchange is necessary to select for contact — a heritable adhesion propensity is positively selected (selection coefficient +0.63, contact fixes) with exchange on, but negatively selected (-0.36, contact eliminated) in the matched no-exchange control. Investigating."

@@ -1,8 +1,8 @@
 slug: study-bidirectional-syntrophy
 name: study-bidirectional-syntrophy
 simulator:
-  package: viva-genesis-sim
-  ref: 0.1.5
+  package: viva-genesis
+  ref: 0.2.0
   registry: git
 title: Does obligate bidirectional syntrophy add a constraint beyond proximity?
 question: The syntrophy/hydrogen hypotheses are obligate two-metabolite mutualisms. Does Liebig-limited reciprocal exchange require metabolic BALANCE, not just contact?

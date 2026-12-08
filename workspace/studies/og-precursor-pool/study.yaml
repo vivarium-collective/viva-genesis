@@ -2,8 +2,8 @@ schema_version: 4
 name: og-precursor-pool
 investigation: origins-of-life-vent
 simulator:
-  package: viva-genesis-sim
-  ref: 0.1.5
+  package: viva-genesis
+  ref: 0.2.0
   registry: git
 created: '2026-10-19'
 phase: Evaluate

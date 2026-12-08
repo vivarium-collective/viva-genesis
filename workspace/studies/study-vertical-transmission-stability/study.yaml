@@ -1,8 +1,8 @@
 slug: study-vertical-transmission-stability
 name: study-vertical-transmission-stability
 simulator:
-  package: viva-genesis-sim
-  ref: 0.1.5
+  package: viva-genesis
+  ref: 0.2.0
   registry: git
 title: Is the established endosymbiosis evolutionarily stable?
 question: Once contact+enclosure establish the symbiosis (M3), is the symbiont heritably retained across generations, or does conflict/partner-loss decay it?

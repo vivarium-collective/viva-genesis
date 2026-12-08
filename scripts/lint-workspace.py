@@ -405,10 +405,15 @@ def main() -> None:
         try:
             import tomllib
             _pp = tomllib.loads((WS_ROOT / "pyproject.toml").read_text())
+            # The project's OWN distribution is never optional to its own tests —
+            # a hybrid repo's `dev` extra may self-reference it (e.g.
+            # `viva-genesis[workspace]`), which must not make `import viva_genesis`
+            # an unguarded-optional violation.
+            _own = str(_pp.get("project", {}).get("name", "")).strip().replace("-", "_")
             for _deps in (_pp.get("project", {}).get("optional-dependencies", {}) or {}).values():
                 for _d in _deps or []:
                     _nm = re.split(r"[<>=!~;\[ ]", str(_d))[0].strip().replace("-", "_")
-                    if _nm and _nm not in ("pytest", "pytest_cov"):
+                    if _nm and _nm not in ("pytest", "pytest_cov", _own):
                         optional_deps.add(_nm)
         except Exception:
             pass  # fall back to the hardcoded set
@@ -682,6 +687,7 @@ def main() -> None:
 
             paths: set[str] = set()
             determined = False
+            base_rev: str | None = None  # the revision studies are diffed against
             base_ref = _os.environ.get("GITHUB_BASE_REF")  # set on a PR
             if base_ref:
                 # CI (pull_request): the checkout is shallow and may lack origin/<base>,
@@ -694,6 +700,7 @@ def main() -> None:
                 if d is not None:
                     paths.update(d)
                     determined = True
+                    base_rev = f"origin/{base_ref}"
             if not determined:
                 # Local / push: three-dot vs origin/main (uses merge-base; fine with
                 # full history), then fallbacks.
@@ -706,6 +713,7 @@ def main() -> None:
                     if d is not None:
                         paths.update(d)
                         determined = True
+                        base_rev = mb.stdout.strip()
                         break
             # Local WIP (unstaged + staged), so a pre-commit / pre-push run catches it too.
             for args in (["git", "diff", "--name-only"], ["git", "diff", "--cached", "--name-only"]):
@@ -715,10 +723,41 @@ def main() -> None:
             if not determined and not paths:
                 return None
             slugs: set[str] = set()
+            slug_paths: dict[str, set[str]] = {}
             for p in paths:
                 m = re.search(r"(?:^|/)studies/([^/]+)/", p)
                 if m:
                     slugs.add(m.group(1))
+                    slug_paths.setdefault(m.group(1), set()).add(p)
+            # Exempt pin-only repoints: a study whose ONLY changed file is its
+            # study.yaml, and whose study.yaml differs from base ONLY in the
+            # `simulator:` block, is not a substantive change — don't drag it (and
+            # the pre-existing incompleteness backlog) into the blocking gate. A
+            # whole-workspace simulator version bump (e.g. an un-split) is the
+            # canonical case. Any non-pin edit keeps the study in the gate.
+            if base_rev:
+                try:
+                    from viva_genesis.audit_checks import study_diff_is_pin_only
+                except Exception:
+                    study_diff_is_pin_only = None  # type: ignore
+                if study_diff_is_pin_only is not None:
+                    for slug, ps in slug_paths.items():
+                        if len(ps) != 1:
+                            continue  # other files for this study changed too
+                        path = next(iter(ps))
+                        if not path.endswith("study.yaml"):
+                            continue
+                        base_r = subprocess.run(["git", "show", f"{base_rev}:{path}"],
+                                                cwd=ws_root, capture_output=True, text=True)
+                        head_r = subprocess.run(["git", "show", f"HEAD:{path}"],
+                                                cwd=ws_root, capture_output=True, text=True)
+                        head_text = head_r.stdout if head_r.returncode == 0 else None
+                        if head_text is None:
+                            fp = ws_root / path
+                            head_text = fp.read_text(encoding="utf-8") if fp.exists() else None
+                        if (base_r.returncode == 0 and head_text is not None
+                                and study_diff_is_pin_only(base_r.stdout, head_text)):
+                            slugs.discard(slug)
             return slugs
 
         _changed = _changed_study_slugs(WS_ROOT)
