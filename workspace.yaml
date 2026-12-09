@@ -1,5 +1,6 @@
 schema_version: 2
 name: viva-genesis
+hub: true  # publish in hub mode → vivaworkbench.org/?ws=<repo>
 avatar: assets/avatar.png  # rail icon in the workbench
 created: "2026-10-11"
 plugin_version: 0.4.16
