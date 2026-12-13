@@ -22,6 +22,10 @@
 <header class="study-header">
   
   <div class="study-head-bar">
+    
+    <button type="button" id="study-back-embed" class="btn-mini" title="Back to all studies"
+            aria-label="Back to all studies"
+            style="display:none; margin-right:auto; align-items:center; gap:4px">&larr; Back</button>
     <span id="study-axis-markers" data-slug="og-self-compartmentation" style="display:inline-flex; gap:8px; align-items:center; flex-wrap:wrap"></span>
     
     <span class="study-dl study-export-wrap" style="position:relative; display:inline-flex; align-self:center">
@@ -1990,6 +1994,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="vesicles-form-in-window" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Mixed single-chain amphiphiles form viable vesicles in the alkaline / seawater-salt window (the broadened Jordan-2019 stability map).</div>
       
@@ -2050,6 +2056,8 @@ cites:   ["jordan2019promotion"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="retention-without-isolation" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Compartments retain internal chemistry AND keep external-gradient access — individuality without isolation (retention × access &gt; 0).</div>
       
@@ -2110,6 +2118,8 @@ cites:   ["jordan2019promotion", "sutherland2017opinion"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="mixed-amphiphile-advantage-over-single" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Discriminating (Jordan 2019): at seawater salt the mixed amphiphiles form vesicles where a single fatty acid fails — the mixed-amphiphile tolerance advantage.</div>
       
@@ -2166,6 +2176,8 @@ cites:   ["jordan2019promotion"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="membrane-transition-robust" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Discriminating: extreme salt / acidic pH destroy the membranes — a bounded survival region exists, not an always-on membrane.</div>
       
@@ -2222,6 +2234,8 @@ cites:   ["jordan2019promotion"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="boundary-forms-from-chemistry" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">A new individual appears in the agents map (0 -&gt; &gt;=1) when amphiphile is synthesised from acetate+formate and clears cac; with synthesis ablated (k_synth -&gt; 0) the amphiphile stays below cac and NO individual forms.</div>
       
@@ -2262,6 +2276,8 @@ cites:   ["jordan2019promotion"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="rewrite-conserves-matter" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Every _add boundary-formation rewrite conserves matter — the parcel withdrawn from the localized pool exactly equals the new individual&#39;s internal amounts (rewrite_ok).</div>
       
@@ -2301,6 +2317,8 @@ pass_if: {"detail": "rewrite_residual_max == 0 at every structural rewrite", "op
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="receives-30-handoff-bundle" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Study 31 receives the full 30→31 bundle — spatially local precursor concentrations, T, pH, residence time and competing sinks — as typed inputs, verified complete before the amphiphile chemistry.</div>
       
@@ -2340,6 +2358,8 @@ pass_if: {"detail": "bundle received complete and typed", "op": "threshold"}</pr
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="no-untracked-amphiphile-feed" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Every amphiphile in the model is produced from the study-30 product pool via explicit chain-extension/headgroup chemistry; no exogenous amphiphile is fed, and hydrolysis/dilution losses are tracked.</div>
       
@@ -2379,6 +2399,8 @@ pass_if: {"detail": "no untracked amphiphile feed; losses tracked", "op": "thres
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="reaches-measured-assembly-window" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The modeled chain-length/headgroup distribution either reaches the experimentally measured critical aggregation concentration and a stable phase window, or it falls short; the finding reports which, with the distributions, concentrations and losses. (The &#34;makes a membrane&#34; half — demonstrated by og-31&#39;s Martini-MD cohesion composite; secondary to this PR&#39;s benefit test.)</div>
       
@@ -2418,6 +2440,8 @@ pass_if: {"detail": "concentration reaches the measured assembly window (else a 
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="handoff-31-to-32-complete" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The study emits the 31→32 transfer bundle — structure-resolved amphiphile pools with composition-dependent assembly and permeability — as the typed input study 32 consumes.</div>
       
@@ -2457,6 +2481,8 @@ pass_if: {"detail": "bundle complete and typed (satisfies 31\u219232 handoff val
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="membrane-benefit-persistence" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">On the Gate-B pore-concentrated network, an endogenous membrane (reduced retention/access coupling, Jordan-2019 vent-calibrated) raises the standing metabolite pool (total organic carbon) above a matched no-endogenous-membrane ablation at equal external feed — the membrane pays for itself on persistence (the Gate C benefit criterion, retention branch).</div>
       
@@ -2496,6 +2522,8 @@ pass_if: {"detail": "membrane TOC exceeds the ablation TOC (else no persistence 
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="membrane-benefit-access-window" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The persistence benefit is located as a window in membrane access — it holds for access down to ~0.45 and inverts below (a too-tight membrane starves the feed; the retained pool drops below the open system). The vent-calibrated access sits inside the window.</div>
       
@@ -2535,6 +2563,8 @@ pass_if: {"detail": "a bounded access window where membrane TOC exceeds ablation
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="membrane-benefit-throughput" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Net carbon-fixation flux (throughput) under the membrane vs the ablation — expected to be flat/lower (feed-limited), not improved. Reported to make the persistence-vs-throughput split explicit.</div>
       
@@ -2574,6 +2604,8 @@ pass_if: {"detail": "reported either way (the physically-expected null is not a 
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="permeability-md-informed" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Membrane permeability is informed by short molecular dynamics of the amphiphile composition (real Martini CG-MD bilayer thickness) rather than a free parameter - the longer-chain bilayer is thicker, mapping to lower permeability and higher retention.</div>
       
@@ -2613,6 +2645,8 @@ pass_if: {"detail": "permeability/retention derived from MD thickness", "moving 
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="self-maintenance-membrane-integrity" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Net amphiphile production matches or exceeds degradation at input fluxes held equal to the ablation - the metabolism rebuilds its own membrane at least as fast as it degrades (integrity half).</div>
       
@@ -2652,6 +2686,8 @@ pass_if: {"detail": "net production \u003e= degradation", "op": "threshold"}</pr
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="beats-ablation-flux-or-persistence" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The compartmented system exceeds the matched no-endogenous-membrane ablation on productive flux OR persistence (standing metabolite pool) at input fluxes held equal - the benefit half of self-maintenance.</div>
       
@@ -2691,6 +2727,8 @@ pass_if: {"detail": "membrane beats the ablation on flux or persistence", "op": 
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="matched-null-equal-feeds" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The no-endogenous-membrane ablation (permeability open, retention 0) is fed exactly the same external fluxes, so any Gate C benefit is a margin over the control, not more input.</div>
       
@@ -2730,6 +2768,8 @@ pass_if: {"detail": "input fluxes equal across arms", "op": "threshold"}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="self-maintenance-windowed" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The self-maintenance result is windowed, not a single favorable point - integrity holds only up to a located degradation-rate boundary, and the persistence benefit tracks the MD composition.</div>
       
@@ -2769,6 +2809,8 @@ pass_if: {"detail": "a real upper k_deg boundary is bracketed", "op": "threshold
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="protonated-vesicle-stable" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Protonated fatty-acid vesicles retain a closed bilayer shell (populated inner leaflet + coherent head shell) across the C10-C16 chain-length window, over independent MD seeds.</div>
       
@@ -2808,6 +2850,8 @@ pass_if: {"detail": "inner_leaflet_fraction mean \u003e= 0.20 AND head_radial_cv
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="charged-null-destabilises" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The matched charged-only null (same chain, fully-ionised SQ5n heads) destabilises toward a micelle at the short-chain corner - the control that should FAIL the bilayer criterion.</div>
       
@@ -2847,6 +2891,8 @@ pass_if: {"detail": "at least the shortest charged chain micellises (cv mean \u0
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="real-fatty-acid-not-standin" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The amphiphile is the real single-chain fatty acid (viva-openmm Martini 3 fatty-acid defs + vesicle builder), replacing og-32&#39;s DLPC/DPPC phospholipid planar-bilayer stand-in.</div>
       
@@ -2886,6 +2932,8 @@ pass_if: {"detail": "real fatty-acid vesicle builds + integrates (finite energy)
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="multi-seed-robust" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Each arm&#39;s verdict is taken on the mean of &gt;= 3 independent MD replicates with the spread reported, not a single trajectory - so a near-threshold arm is not a coin-flip.</div>
       
@@ -2904,6 +2952,28 @@ pass_if: {"detail": "at least 3 seeds per arm with reported mean +/- std", "op":
     
   </ul>
   
+
+  
+  <div id="study-behavior-test-authoring" style="margin-top:14px">
+    <h3 class="overview-label" style="font-size:0.95em">Declare a behavior test</h3>
+    <form class="study-behavior-test-add-form" onsubmit="return _submitStudyBehaviorTestAdd(this)" style="display:flex;flex-direction:column;gap:8px;max-width:680px">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end">
+        <label style="font-size:0.78em;color:#475569;flex:1;min-width:220px">Test name<br>
+          <input name="name" required placeholder="e.g. daughters-hydrated"
+                 style="width:100%;font-size:0.82em;padding:3px 6px"></label>
+        <label style="font-size:0.78em;color:#475569">Classification<br>
+          <select name="classification" style="font-size:0.82em;padding:3px 6px">
+            <option value="primary">primary</option>
+            <option value="secondary">secondary</option>
+          </select></label>
+      </div>
+      <textarea name="description" rows="2"
+                placeholder="What behavior do you expect? (the test's intent — the measure is added later via /tests)"
+                style="font-size:0.9em;padding:6px 8px;resize:vertical"></textarea>
+      <div><button type="submit" class="action-btn" style="font-size:0.82em">+ Declare a behavior test</button></div>
+    </form>
+    <div class="study-behavior-test-add-status muted" style="font-size:0.8em;margin-top:4px"></div>
+  </div>
   </div>
   </div>
 
@@ -3256,7 +3326,7 @@ pass_if: {"detail": "at least 3 seeds per arm with reported mean +/- std", "op":
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "c587e9539a4fdb101f7d604172608ff5f69d2dcd", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/c587e9539a4fdb101f7d604172608ff5f69d2dcd", "branch": "main", "lockfile": "uv.lock@bc97807c0b6e", "generated_at": "2026-12-11 04:20 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "811e059344ff18b4ebc46dad69088aad41f75c6e", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/811e059344ff18b4ebc46dad69088aad41f75c6e", "branch": "main", "lockfile": "uv.lock@e51adfd29817", "generated_at": "2026-12-13 03:46 UTC"} };</script>
 <script src="/assets/data-source.js"></script>
 <script src="/assets/backend-features.js"></script>
 <script src="/assets/rerun-link.js"></script>

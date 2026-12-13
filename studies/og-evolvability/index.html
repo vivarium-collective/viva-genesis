@@ -22,6 +22,10 @@
 <header class="study-header">
   
   <div class="study-head-bar">
+    
+    <button type="button" id="study-back-embed" class="btn-mini" title="Back to all studies"
+            aria-label="Back to all studies"
+            style="display:none; margin-right:auto; align-items:center; gap:4px">&larr; Back</button>
     <span id="study-axis-markers" data-slug="og-evolvability" style="display:inline-flex; gap:8px; align-items:center; flex-wrap:wrap"></span>
     
     <span class="study-dl study-export-wrap" style="position:relative; display:inline-flex; align-self:center">
@@ -1274,6 +1278,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="receives-33-handoff-bundle" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Study 34 consumes study 33&#39;s dividing protocell (area-doubling budding division + inherited content partition) as the population substrate selection runs on.</div>
       
@@ -1313,6 +1319,8 @@ pass_if: {"detail": "population runs on the study-33 division substrate", "op": 
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="inherited-difference-reproducible-fitness" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">An inherited network-composition difference produces a reproducible parent-offspring fitness correlation above the no-inheritance control (daughters reset to a common composition), permutation-significant.</div>
       
@@ -1364,6 +1372,8 @@ pass_if: {"detail": "correlation above the null (perm p \u003c 0.05)", "op": "th
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="population-shifts-under-selection" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">A population under the vent feed shifts composition measurably under selection (toward higher retention) rather than drifting, versus the no-inheritance control - the vasas-2010 caveat tested.</div>
       
@@ -1415,6 +1425,8 @@ pass_if: {"detail": "the population shifts above the null (perm p \u003c 0.05)",
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="matched-null-no-inheritance" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The no-inheritance control (daughters reset to a common composition) is fed the same external fluxes, so any heritable difference is a margin over the control, not an artifact of more input.</div>
       
@@ -1466,6 +1478,8 @@ pass_if: {"detail": "null correlation ~ 0 and null drift ~ 0", "op": "threshold"
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="handoff-34-to-35-36-37-complete" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The study emits the 34-&gt;{35,36,37} bundle - a heritable population with selectable composition variation and the fitness-composition map - for the Gate E extensions.</div>
       
@@ -1484,6 +1498,28 @@ pass_if: {"detail": "heritable-population handoff available", "op": "threshold"}
     
   </ul>
   
+
+  
+  <div id="study-behavior-test-authoring" style="margin-top:14px">
+    <h3 class="overview-label" style="font-size:0.95em">Declare a behavior test</h3>
+    <form class="study-behavior-test-add-form" onsubmit="return _submitStudyBehaviorTestAdd(this)" style="display:flex;flex-direction:column;gap:8px;max-width:680px">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end">
+        <label style="font-size:0.78em;color:#475569;flex:1;min-width:220px">Test name<br>
+          <input name="name" required placeholder="e.g. daughters-hydrated"
+                 style="width:100%;font-size:0.82em;padding:3px 6px"></label>
+        <label style="font-size:0.78em;color:#475569">Classification<br>
+          <select name="classification" style="font-size:0.82em;padding:3px 6px">
+            <option value="primary">primary</option>
+            <option value="secondary">secondary</option>
+          </select></label>
+      </div>
+      <textarea name="description" rows="2"
+                placeholder="What behavior do you expect? (the test's intent — the measure is added later via /tests)"
+                style="font-size:0.9em;padding:6px 8px;resize:vertical"></textarea>
+      <div><button type="submit" class="action-btn" style="font-size:0.82em">+ Declare a behavior test</button></div>
+    </form>
+    <div class="study-behavior-test-add-status muted" style="font-size:0.8em;margin-top:4px"></div>
+  </div>
   </div>
   </div>
 
@@ -1771,7 +1807,7 @@ pass_if: {"detail": "heritable-population handoff available", "op": "threshold"}
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "c587e9539a4fdb101f7d604172608ff5f69d2dcd", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/c587e9539a4fdb101f7d604172608ff5f69d2dcd", "branch": "main", "lockfile": "uv.lock@bc97807c0b6e", "generated_at": "2026-12-11 04:20 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "811e059344ff18b4ebc46dad69088aad41f75c6e", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/811e059344ff18b4ebc46dad69088aad41f75c6e", "branch": "main", "lockfile": "uv.lock@e51adfd29817", "generated_at": "2026-12-13 03:46 UTC"} };</script>
 <script src="/assets/data-source.js"></script>
 <script src="/assets/backend-features.js"></script>
 <script src="/assets/rerun-link.js"></script>

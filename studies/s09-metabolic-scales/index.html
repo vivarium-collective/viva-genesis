@@ -22,6 +22,10 @@
 <header class="study-header">
   
   <div class="study-head-bar">
+    
+    <button type="button" id="study-back-embed" class="btn-mini" title="Back to all studies"
+            aria-label="Back to all studies"
+            style="display:none; margin-right:auto; align-items:center; gap:4px">&larr; Back</button>
     <span id="study-axis-markers" data-slug="s09-metabolic-scales" style="display:inline-flex; gap:8px; align-items:center; flex-wrap:wrap"></span>
     
     <span class="study-dl study-export-wrap" style="position:relative; display:inline-flex; align-self:center">
@@ -1296,6 +1300,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">s09-oxygen-responsive-growth</strong>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="s09-oxygen-responsive-growth" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Under respiration (Yeast9 FBA growth law), body growth tracks interior oxygen as the body grows and its interior becomes O2-limited: the within-run correlation of growth rate with interior O2 is at least 0.5. Collapses toward 0 under O2-independent fermentation.</div>
       
@@ -1352,6 +1358,8 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
         <span class="classification-pill classification-primary">primary</span>
         <strong style="font-size: 0.9em;">s09-mass-balance</strong>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="s09-mass-balance" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The metabolic core respects mass balance (the Yeast9 FBA growth law is stoichiometrically balanced); the mass-balance residual is ~0.</div>
       
@@ -1408,6 +1416,8 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
         <span class="classification-pill classification-discriminating">discriminating</span>
         <strong style="font-size: 0.9em;">s09-fermentation-frees-size</strong>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="s09-fermentation-frees-size" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Metabolic mode changes accessible body size: at low oxygen the O2-independent fermentation mode reaches a larger viable size than respiration (whose interior is O2-diffusion-starved), and the diffusion-only phenomenological control shows no such metabolic dependence.</div>
       
@@ -1464,6 +1474,8 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
         <span class="classification-pill classification-discriminating">discriminating</span>
         <strong style="font-size: 0.9em;">s09-oxygen-size-trend</strong>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="s09-oxygen-size-trend" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Under respiration (the real Yeast9 v9.1.1 FBA growth-vs-oxygen law), accessible viable body size increases with surface oxygen: the diffusion-limited interior is O2-starved at low oxygen, so raising surface O2 lets oxygen penetrate further and supports a larger respiring body. The test formalizes the oxygen-size trend — the ratio of viable size at high surface O2 (surface_o2=1.0) to viable size at low surface O2 (surface_o2=0.1) exceeds 1, so the high-O2 respiring body is strictly larger than the low-O2 one. It is a direction-only band carrying no fabricated magnitude; the O2-independent fermentation and the diffusion-only phenomenological controls show no such trend, which is what distinguishes metabolic-mode scaling from geometry alone.</div>
       
@@ -1501,6 +1513,28 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
     
   </ul>
   
+
+  
+  <div id="study-behavior-test-authoring" style="margin-top:14px">
+    <h3 class="overview-label" style="font-size:0.95em">Declare a behavior test</h3>
+    <form class="study-behavior-test-add-form" onsubmit="return _submitStudyBehaviorTestAdd(this)" style="display:flex;flex-direction:column;gap:8px;max-width:680px">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end">
+        <label style="font-size:0.78em;color:#475569;flex:1;min-width:220px">Test name<br>
+          <input name="name" required placeholder="e.g. daughters-hydrated"
+                 style="width:100%;font-size:0.82em;padding:3px 6px"></label>
+        <label style="font-size:0.78em;color:#475569">Classification<br>
+          <select name="classification" style="font-size:0.82em;padding:3px 6px">
+            <option value="primary">primary</option>
+            <option value="secondary">secondary</option>
+          </select></label>
+      </div>
+      <textarea name="description" rows="2"
+                placeholder="What behavior do you expect? (the test's intent — the measure is added later via /tests)"
+                style="font-size:0.9em;padding:6px 8px;resize:vertical"></textarea>
+      <div><button type="submit" class="action-btn" style="font-size:0.82em">+ Declare a behavior test</button></div>
+    </form>
+    <div class="study-behavior-test-add-status muted" style="font-size:0.8em;margin-top:4px"></div>
+  </div>
   </div>
   </div>
 
@@ -1808,7 +1842,7 @@ cites:   ["bozdag2021oxygen", "zhang2024yeast9"]</pre>
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "c587e9539a4fdb101f7d604172608ff5f69d2dcd", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/c587e9539a4fdb101f7d604172608ff5f69d2dcd", "branch": "main", "lockfile": "uv.lock@bc97807c0b6e", "generated_at": "2026-12-11 04:20 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "811e059344ff18b4ebc46dad69088aad41f75c6e", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/811e059344ff18b4ebc46dad69088aad41f75c6e", "branch": "main", "lockfile": "uv.lock@e51adfd29817", "generated_at": "2026-12-13 03:46 UTC"} };</script>
 <script src="/assets/data-source.js"></script>
 <script src="/assets/backend-features.js"></script>
 <script src="/assets/rerun-link.js"></script>

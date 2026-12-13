@@ -22,6 +22,10 @@
 <header class="study-header">
   
   <div class="study-head-bar">
+    
+    <button type="button" id="study-back-embed" class="btn-mini" title="Back to all studies"
+            aria-label="Back to all studies"
+            style="display:none; margin-right:auto; align-items:center; gap:4px">&larr; Back</button>
     <span id="study-axis-markers" data-slug="og-ecology" style="display:inline-flex; gap:8px; align-items:center; flex-wrap:wrap"></span>
     
     <span class="study-dl study-export-wrap" style="position:relative; display:inline-flex; align-self:center">
@@ -1910,6 +1914,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="receives-handoff-bundle" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Study 36 builds on the og-07 cross-feeding ecology and the study-32/34 heritable protocell population.</div>
       
@@ -1949,6 +1955,8 @@ pass_if: {"detail": "composite builds + runs", "op": "threshold"}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="community-out-produces-best-single" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">At equal shared feed, the SSA cross-feeding community out-produces the BEST single lineage (cumulative productivity), in the mean and in most seeds - the community-function margin.</div>
       
@@ -1988,6 +1996,8 @@ pass_if: {"detail": "community productivity \u003e best single lineage; margin p
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="margin-causally-cross-feeding" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Knocking out cross-feeding (mu_cross to 0, same feed) collapses the margin toward zero - the benefit is causally cross-feeding, not mere diversity.</div>
       
@@ -2027,6 +2037,8 @@ pass_if: {"detail": "knockout recovers \u003c 15% of the community margin", "op"
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="coexistence-stabilized-not-assumed" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Deterministically all K lineages coexist (depletable byproduct pools give negative frequency dependence), and the cross-feeding knockout excludes down - coexistence is produced, not assumed.</div>
       
@@ -2066,6 +2078,8 @@ pass_if: {"detail": "community n_alive == K; knockout n_alive \u003c K", "op": "
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="stochastic-materially-changes-low-count" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Low-count stochastic dynamics differ materially from the mean-field, and the divergence (extinctions, margin erosion) GROWS as counts fall in a system-size (Omega) sweep. The honest low-count point of the study.</div>
       
@@ -2105,6 +2119,8 @@ pass_if: {"detail": "nominal extinction fraction \u003e 0; divergence grows as c
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="community-not-more-robust-than-monoculture" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The honest result - the community is NOT more robust than the best single lineage; it is MORE variable under demographic noise (productivity, not robustness). Reported, not tuned.</div>
       
@@ -2144,6 +2160,8 @@ pass_if: {"detail": "community CV \u003e best-single CV (community_more_robust F
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="matched-null-equal-feeds" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Community, best-single and knockout arms all see the SAME shared feed budget, so any benefit is a margin over the control, not more input.</div>
       
@@ -2183,6 +2201,8 @@ pass_if: {"detail": "feed budget equal across arms", "op": "threshold"}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="handoff-36-to-37-complete" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The study emits the 36-&gt;37 bundle - the cross-feeding community function, the productivity margin and the stochastic robustness profile - for study 37.</div>
       
@@ -2222,6 +2242,8 @@ pass_if: {"detail": "handoff available", "op": "threshold"}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="cross-feeding-robustness" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The connected metacommunity develops functional redundancy (robustness) — a majority of protometabolic capabilities are held by &gt;= 2 compartments, so they survive a single-compartment loss — well above the sparse isolated floor. Auto-graded from the canonical connected run; the connected-vs-isolated verdict is the companion cross-run test connected-beats-isolated.</div>
       
@@ -2281,6 +2303,8 @@ pass_if: {"detail": "a majority of capabilities are redundantly covered (robust 
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="connected-beats-isolated" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Connectivity, not the assignment, builds robustness: the connected metacommunity robustness is strictly higher than the isolated counterfactual (same seeded capability assignment, no cross-feeding/HGT) on every seed of an 8-seed sweep.</div>
       
@@ -2336,6 +2360,8 @@ pass_if: {"detail": "connected robustness strictly higher than isolated on every
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="luca-capability-overlap" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The metacommunity&#39;s collective capability repertoire overlaps the anaerobic H2/CO2/FeS LUCA reconstruction — reported as a far-end boundary the emergent set approaches, NOT a target the model is tuned to hit.</div>
       
@@ -2392,6 +2418,8 @@ cites:   ["weiss2016physiology", "moody2024nature"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="cross-system-element-ledger-closes" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The EcologyElementLedgerProcess closes C / N / P over every agent and field cell against pore inflow, washout and tar on the canonical run (C within 1e-4 — CVODE tolerance; N, P within 1e-9).</div>
       
@@ -2431,6 +2459,8 @@ pass_if: {"detail": "every residual within tolerance", "op": "\u003e=", "value":
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="carbon-residual-at-integrator-tolerance" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Recorded: worst-case carbon residual of the cross-system ledger (the agents&#39; CVODE tolerance, ~1e-9).</div>
       
@@ -2470,6 +2500,8 @@ pass_if: {"detail": "integrator tolerance", "op": "\u003c=", "value": 0.0001}</p
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="exchange-rules-fire" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The reactive system&#39;s rules (uptake, secretion, pore diffusion, feed / washout) fired on the canonical run — the firing count is a witness, not a diagnostic.</div>
       
@@ -2509,6 +2541,8 @@ pass_if: {"detail": "rules fired", "op": "\u003e", "value": 1000.0}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="metabolites-cross-between-lineages" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Moles secreted by one lineage and taken up by the other in the same tick accumulate on the canonical run (real metabolite flux between lineages).</div>
       
@@ -2548,6 +2582,8 @@ pass_if: {"detail": "non-zero cross-lineage flux", "op": "\u003e", "value": 0.0}
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="no-cell-complete" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">On the final tick of the canonical run no agent holds the whole community union (max completeness &lt; 1).</div>
       
@@ -2587,6 +2623,8 @@ pass_if: {"detail": "no complete cell", "op": "\u003c", "value": 1.0}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="community-function-precedes-cell-completeness" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Ecology exit gate: at least one product class is held in the community (settled max concentration &gt;= 1 nM) that neither monoculture holds or produces, while no cell in the community is complete. Declared after the exploratory permeability scan was visible and evaluated on the deterministic committed artifact.</div>
       
@@ -2627,6 +2665,8 @@ cites:   ["wolos2020synthetic", "weiss2016physiology"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="community-function-vanishes-without-exchange" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Every community-only class is absent (&lt; 1 nM) in the private arm, where each agent exchanges only with its own copy of the background.</div>
       
@@ -2666,6 +2706,8 @@ pass_if: {"detail": "vanishes without sharing", "op": "\u003e=", "value": 1.0}</
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="community-function-flux-sustained" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Each community-only class vanishes without sharing AND a precursor its producing lineage cannot make in monoculture (from the universe&#39;s stoichiometry) crosses between the lineages with a non-zero flux — real metabolite flux, not symbolic transfer.</div>
       
@@ -2705,6 +2747,8 @@ pass_if: {"detail": "flux-sustained", "op": "\u003e=", "value": 1.0}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="community-max-cell-completeness" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">In the community at the canonical point the best agent holds less than the whole union (the function precedes cell completeness).</div>
       
@@ -2744,6 +2788,8 @@ pass_if: {"detail": "no complete cell", "op": "\u003c", "value": 1.0}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="community-vs-complete-cell" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Recorded: the community&#39;s level of its community-only class over the generalist (complete-cell) arm&#39;s level.</div>
       
@@ -2783,6 +2829,8 @@ pass_if: {"detail": "informative readout", "op": "\u003e=", "value": 0.0}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="emergence-boundary-resolved" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Recorded: the lowest diacid permeability at the nominal residence (100 s) at which the community-only function emerges; a boundary exists inside the swept decade range.</div>
       
@@ -2823,6 +2871,8 @@ cites:   ["jordan2019promotion", "mast2010thermal"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="null-community-only-count" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Recorded: the maximum number of community-only classes the rewired null universe yields over two seeds (how much of the split is the partition rather than the chemistry).</div>
       
@@ -2863,6 +2913,8 @@ cites:   ["maslov2002specificity"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="segregated-placement-keeps-function" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">With the lineages in separate blocks of the pore the community-only function is still present (pore diffusion carries the intermediate).</div>
       
@@ -2902,6 +2954,8 @@ pass_if: {"detail": "function kept", "op": "\u003e=", "value": 1.0}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="map-ledgers-close" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The C / N / P ledger stayed within tolerance on every one of the 98 arm / map runs.</div>
       
@@ -2920,6 +2974,28 @@ pass_if: {"detail": "all runs within tolerance", "op": "\u003e=", "value": 1.0}<
     
   </ul>
   
+
+  
+  <div id="study-behavior-test-authoring" style="margin-top:14px">
+    <h3 class="overview-label" style="font-size:0.95em">Declare a behavior test</h3>
+    <form class="study-behavior-test-add-form" onsubmit="return _submitStudyBehaviorTestAdd(this)" style="display:flex;flex-direction:column;gap:8px;max-width:680px">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end">
+        <label style="font-size:0.78em;color:#475569;flex:1;min-width:220px">Test name<br>
+          <input name="name" required placeholder="e.g. daughters-hydrated"
+                 style="width:100%;font-size:0.82em;padding:3px 6px"></label>
+        <label style="font-size:0.78em;color:#475569">Classification<br>
+          <select name="classification" style="font-size:0.82em;padding:3px 6px">
+            <option value="primary">primary</option>
+            <option value="secondary">secondary</option>
+          </select></label>
+      </div>
+      <textarea name="description" rows="2"
+                placeholder="What behavior do you expect? (the test's intent — the measure is added later via /tests)"
+                style="font-size:0.9em;padding:6px 8px;resize:vertical"></textarea>
+      <div><button type="submit" class="action-btn" style="font-size:0.82em">+ Declare a behavior test</button></div>
+    </form>
+    <div class="study-behavior-test-add-status muted" style="font-size:0.8em;margin-top:4px"></div>
+  </div>
   </div>
   </div>
 
@@ -3252,7 +3328,7 @@ pass_if: {"detail": "all runs within tolerance", "op": "\u003e=", "value": 1.0}<
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "c587e9539a4fdb101f7d604172608ff5f69d2dcd", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/c587e9539a4fdb101f7d604172608ff5f69d2dcd", "branch": "main", "lockfile": "uv.lock@bc97807c0b6e", "generated_at": "2026-12-11 04:20 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "811e059344ff18b4ebc46dad69088aad41f75c6e", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/811e059344ff18b4ebc46dad69088aad41f75c6e", "branch": "main", "lockfile": "uv.lock@e51adfd29817", "generated_at": "2026-12-13 03:46 UTC"} };</script>
 <script src="/assets/data-source.js"></script>
 <script src="/assets/backend-features.js"></script>
 <script src="/assets/rerun-link.js"></script>

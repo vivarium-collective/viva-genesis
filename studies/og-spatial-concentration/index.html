@@ -22,6 +22,10 @@
 <header class="study-header">
   
   <div class="study-head-bar">
+    
+    <button type="button" id="study-back-embed" class="btn-mini" title="Back to all studies"
+            aria-label="Back to all studies"
+            style="display:none; margin-right:auto; align-items:center; gap:4px">&larr; Back</button>
     <span id="study-axis-markers" data-slug="og-spatial-concentration" style="display:inline-flex; gap:8px; align-items:center; flex-wrap:wrap"></span>
     
     <span class="study-dl study-export-wrap" style="position:relative; display:inline-flex; align-self:center">
@@ -1220,6 +1224,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="thermophoretic-enrichment-reproduces-baaske" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The thermophoretic trap concentrates the dilute feed. The reduced accumulation column reaches the Baaske-2007 extreme figure (~10^8-fold, Pe_acc ≈ 18.4) in the favorable pore, but that sits ABOVE the demonstrated solver-convergence range: the resolved dolfinx FEM saturates (~10^2-fold) past Pe_acc ≈ 13 (spatial-transport-solver-comparison), so the &gt;10^6 figure is a flow-through reduced-column exp(Pe) extrapolation / closed-cell figure, not a resolved result. Per &#34;no acceptance gate outside demonstrated convergence&#34; the magnitude is REPORTED here, not gated as a pass; localization within the resolvable range (Pe_acc ≲ 13) is the gated claim (see enrichment-resolved-within-convergence).</div>
       
@@ -1280,6 +1286,8 @@ cites:   ["baaske2007extreme", "mast2010thermal"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="enrichment-resolved-within-convergence" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Within the FEM-trustworthy / convergence-verified Péclet range (Pe_acc ≲ 13, spatial-transport-solver-comparison), the resolved thermophoretic field DOES concentrate the feed above its inflow — a bounded individual forms. This is the honest, solver-agnostic localization claim (both FiPy and dolfinx agree in this range); the far larger reduced-column figure above Pe_acc ≈ 13 is reported separately (thermophoretic-enrichment-reproduces-baaske), not gated.</div>
       
@@ -1320,6 +1328,8 @@ cites:   ["baaske2007extreme", "mast2010thermal"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="retention-beats-destruction" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">A net-accumulation region exists where the trap concentrates enough that synthesis outruns hydrolysis/leakage. The ≥10^6-fold figure is the reduced-model (closed-cell) extrapolation; the gated claim is the resolved net-accumulation within the convergence-verified Péclet range (Pe_acc ≲ 13, spatial-transport-solver-comparison), so the magnitude is REPORTED, not gated on the un-converged ≥10^6 value.</div>
       
@@ -1380,6 +1390,8 @@ cites:   ["baaske2007extreme"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="open-pore-control-does-not-concentrate" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">An open pore (porosity → 1) lets the dilute feed wash through — no individual forms (enrichment ~1). The washout-wins region mapped by the control.</div>
       
@@ -1436,6 +1448,8 @@ cites:   ["baaske2007extreme"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="enrichment-exponential-in-pore-length" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Enrichment is exponential in pore length (Baaske&#39;s geometry threshold) — a 10× shorter pore drops far below the favorable accumulation.</div>
       
@@ -1492,6 +1506,8 @@ cites:   ["baaske2007extreme"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="spatial-flux-conserved" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The FiPy accumulation column conserves flux (FVM balance residual ~ machine epsilon).</div>
       
@@ -1530,6 +1546,28 @@ pass_if: {"detail": "FVM residual small (direct LU solve)", "op": "\u003c=", "va
     
   </ul>
   
+
+  
+  <div id="study-behavior-test-authoring" style="margin-top:14px">
+    <h3 class="overview-label" style="font-size:0.95em">Declare a behavior test</h3>
+    <form class="study-behavior-test-add-form" onsubmit="return _submitStudyBehaviorTestAdd(this)" style="display:flex;flex-direction:column;gap:8px;max-width:680px">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end">
+        <label style="font-size:0.78em;color:#475569;flex:1;min-width:220px">Test name<br>
+          <input name="name" required placeholder="e.g. daughters-hydrated"
+                 style="width:100%;font-size:0.82em;padding:3px 6px"></label>
+        <label style="font-size:0.78em;color:#475569">Classification<br>
+          <select name="classification" style="font-size:0.82em;padding:3px 6px">
+            <option value="primary">primary</option>
+            <option value="secondary">secondary</option>
+          </select></label>
+      </div>
+      <textarea name="description" rows="2"
+                placeholder="What behavior do you expect? (the test's intent — the measure is added later via /tests)"
+                style="font-size:0.9em;padding:6px 8px;resize:vertical"></textarea>
+      <div><button type="submit" class="action-btn" style="font-size:0.82em">+ Declare a behavior test</button></div>
+    </form>
+    <div class="study-behavior-test-add-status muted" style="font-size:0.8em;margin-top:4px"></div>
+  </div>
   </div>
   </div>
 
@@ -1812,7 +1850,7 @@ pass_if: {"detail": "FVM residual small (direct LU solve)", "op": "\u003c=", "va
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "c587e9539a4fdb101f7d604172608ff5f69d2dcd", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/c587e9539a4fdb101f7d604172608ff5f69d2dcd", "branch": "main", "lockfile": "uv.lock@bc97807c0b6e", "generated_at": "2026-12-11 04:20 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "811e059344ff18b4ebc46dad69088aad41f75c6e", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/811e059344ff18b4ebc46dad69088aad41f75c6e", "branch": "main", "lockfile": "uv.lock@e51adfd29817", "generated_at": "2026-12-13 03:46 UTC"} };</script>
 <script src="/assets/data-source.js"></script>
 <script src="/assets/backend-features.js"></script>
 <script src="/assets/rerun-link.js"></script>

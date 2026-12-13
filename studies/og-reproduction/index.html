@@ -22,6 +22,10 @@
 <header class="study-header">
   
   <div class="study-head-bar">
+    
+    <button type="button" id="study-back-embed" class="btn-mini" title="Back to all studies"
+            aria-label="Back to all studies"
+            style="display:none; margin-right:auto; align-items:center; gap:4px">&larr; Back</button>
     <span id="study-axis-markers" data-slug="og-reproduction" style="display:inline-flex; gap:8px; align-items:center; flex-wrap:wrap"></span>
     
     <span class="study-dl study-export-wrap" style="position:relative; display:inline-flex; align-self:center">
@@ -1553,6 +1557,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="receives-32-handoff-bundle" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Study 33 consumes study 32&#39;s self-maintaining protocell (the real A1 reaction universe + MD-informed membrane) as the substrate the growth/division layer runs on.</div>
       
@@ -1592,6 +1598,8 @@ pass_if: {"detail": "composite builds + runs on the study-32 protocell", "op": "
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="growth-from-metabolism" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Membrane area grows from metabolism-supplied amphiphiles - division rate increases with metabolic flux - versus a growth-decoupled control (fixed external amphiphile supply) at equal feeds.</div>
       
@@ -1631,6 +1639,8 @@ pass_if: {"detail": "coupled division rate rises with flux (slope \u003e 0) whil
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="division-at-measured-geometry" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Division occurs at a measured area-doubling budding geometry with no imposed division event.</div>
       
@@ -1670,6 +1680,8 @@ pass_if: {"detail": "division triggers at the measured geometry", "no imposed ev
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="daughters-viable" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Daughters resume the study-32 self-maintenance criterion (production &gt;= degradation) across the flux sweep - division yields viable daughters, not merely fragments.</div>
       
@@ -1709,6 +1721,8 @@ pass_if: {"detail": "daughters resume self-maintenance (viable)", "op": "thresho
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="beats-null-growth-decoupled-or-imposed" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Emergent growth/division (metabolism + geometry) is compared against the matched null - growth decoupled from metabolism, or an imposed-division-rule control - at input fluxes held equal, so emergence is a margin over the control.</div>
       
@@ -1748,6 +1762,8 @@ pass_if: {"detail": "metabolism-coupled growth/division exceeds the matched null
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="handoff-33-to-34-complete" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The study emits the 33-&gt;34 bundle - a dividing protocell with division events and the inherited content partition - for study 34 (heredity &amp; selection).</div>
       
@@ -1787,6 +1803,8 @@ pass_if: {"detail": "dividing-protocell handoff available", "op": "threshold"}</
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="net-growth-to-division" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">A matched network state drives sustained net osmotic growth to repeated DIVISION — the compartment&#39;s chemistry changes its physical fate (product accumulation → osmotic pressure → solvent influx → volume → division).</div>
       
@@ -1847,6 +1865,8 @@ cites:   ["muchowska2019synthesis", "jordan2019promotion"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="mass-conserved-across-division" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Osmolyte mass is conserved to machine precision across growth AND division — division halves volume and contents exactly and the leak is capped at the amount present, so the balance residual (N0 + produced − N − leaked − daughter_mass) stays ~0.</div>
       
@@ -1906,6 +1926,8 @@ pass_if: {"detail": "mass conserved across the growth/division cycle (residual b
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="division-not-lysis-or-starvation" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The viable growth→division band is BOUNDED: at the same throughput, a too-permeable membrane starves (the product leaks out, the osmotic pressure never builds, the compartment does not grow) and a too-impermeable membrane lyses (the osmotic pressure spikes past the burst tension) — division is the intermediate, matched fate.</div>
       
@@ -1962,6 +1984,8 @@ cites:   ["jordan2019promotion"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="ablation-no-throughput-no-growth" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Feature ablation: with no autocatalytic/metabolic source (zero network throughput) there is no product, no osmotic pressure, and no growth or division — the growth is driven by the chemistry, not by the compartment physics alone.</div>
       
@@ -2017,6 +2041,8 @@ pass_if: {"detail": "favorable divides; zero-throughput ablation shows no divisi
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="lineage-reaches-three-generations" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">A founder individual grows and divides, its daughters grow and divide in turn, so the lineage in the agents map reaches at least 3 generations.</div>
       
@@ -2056,6 +2082,8 @@ pass_if: {"detail": "a \u003e=3-generation lineage forms (peak reaches generatio
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="division-conserves-volume" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Every _divide conserves matter and volume — the daughters&#39; volumes sum to the mother&#39;s, so the total volume is constant across the lineage and the partition residual is 0.</div>
       
@@ -2074,6 +2102,28 @@ pass_if: {"detail": "partition residual ~ 0 at every division (conserving split)
     
   </ul>
   
+
+  
+  <div id="study-behavior-test-authoring" style="margin-top:14px">
+    <h3 class="overview-label" style="font-size:0.95em">Declare a behavior test</h3>
+    <form class="study-behavior-test-add-form" onsubmit="return _submitStudyBehaviorTestAdd(this)" style="display:flex;flex-direction:column;gap:8px;max-width:680px">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end">
+        <label style="font-size:0.78em;color:#475569;flex:1;min-width:220px">Test name<br>
+          <input name="name" required placeholder="e.g. daughters-hydrated"
+                 style="width:100%;font-size:0.82em;padding:3px 6px"></label>
+        <label style="font-size:0.78em;color:#475569">Classification<br>
+          <select name="classification" style="font-size:0.82em;padding:3px 6px">
+            <option value="primary">primary</option>
+            <option value="secondary">secondary</option>
+          </select></label>
+      </div>
+      <textarea name="description" rows="2"
+                placeholder="What behavior do you expect? (the test's intent — the measure is added later via /tests)"
+                style="font-size:0.9em;padding:6px 8px;resize:vertical"></textarea>
+      <div><button type="submit" class="action-btn" style="font-size:0.82em">+ Declare a behavior test</button></div>
+    </form>
+    <div class="study-behavior-test-add-status muted" style="font-size:0.8em;margin-top:4px"></div>
+  </div>
   </div>
   </div>
 
@@ -2381,7 +2431,7 @@ pass_if: {"detail": "partition residual ~ 0 at every division (conserving split)
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "c587e9539a4fdb101f7d604172608ff5f69d2dcd", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/c587e9539a4fdb101f7d604172608ff5f69d2dcd", "branch": "main", "lockfile": "uv.lock@bc97807c0b6e", "generated_at": "2026-12-11 04:20 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "811e059344ff18b4ebc46dad69088aad41f75c6e", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/811e059344ff18b4ebc46dad69088aad41f75c6e", "branch": "main", "lockfile": "uv.lock@e51adfd29817", "generated_at": "2026-12-13 03:46 UTC"} };</script>
 <script src="/assets/data-source.js"></script>
 <script src="/assets/backend-features.js"></script>
 <script src="/assets/rerun-link.js"></script>

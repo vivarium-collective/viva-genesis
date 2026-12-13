@@ -22,6 +22,10 @@
 <header class="study-header">
   
   <div class="study-head-bar">
+    
+    <button type="button" id="study-back-embed" class="btn-mini" title="Back to all studies"
+            aria-label="Back to all studies"
+            style="display:none; margin-right:auto; align-items:center; gap:4px">&larr; Back</button>
     <span id="study-axis-markers" data-slug="og-heredity" style="display:inline-flex; gap:8px; align-items:center; flex-wrap:wrap"></span>
     
     <span class="study-dl study-export-wrap" style="position:relative; display:inline-flex; align-self:center">
@@ -1764,6 +1768,8 @@ h1.study-title{font-size:1.35em;line-height:1.26;font-weight:700}
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="inheritance-beats-noninheritance" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The RNA-like heredity module retains functional information and outscores the non-heritable control (whose function degrades away).</div>
       
@@ -1824,6 +1830,8 @@ cites:   ["huber1998peptides"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="information-retained-above-error-threshold" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The RNA-like module sits above the Eigen error threshold — functional information is retained (C/(C+E) high), not lost to the error catastrophe.</div>
       
@@ -1884,6 +1892,8 @@ cites:   ["huber1998peptides", "muchowska2019synthesis"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="heredity-modules-compared" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Two viable heredity modules compared head-to-head: RNA-like (long, high-fidelity) outscores the cheaper, lower-fidelity peptide module — an evidence-based ranking, not assumed.</div>
       
@@ -1940,6 +1950,8 @@ cites:   ["huber1998peptides"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="error-catastrophe-below-threshold" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Discriminating (Eigen): below the error threshold (low fidelity × long sequence) functional information is lost — retention collapses and inheritance fails.</div>
       
@@ -1996,6 +2008,8 @@ cites:   ["huber1998peptides"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="replication-feasible-budget" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Inheritance pays within a feasible replication budget — net-positive fitness after the replication cost, not idealized.</div>
       
@@ -2055,6 +2069,8 @@ pass_if: {"detail": "net-positive within the replication budget", "op": "\u003e"
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="heredity-lineage-compositional-persists" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Do NOT presume RNA. In the agent-based lineage model, compositional (GARD) heredity retains functional information across generations — length-independent — above the non-heritable control, so heredity need not be a long high-fidelity template.</div>
       
@@ -2111,6 +2127,8 @@ cites:   ["sutherland2017opinion"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="information-ledger-closes" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The InformationLedgerProcess&#39;s exact energy-store audit holds on the canonical run — |stored_work - (W0 + in - used)| / in within 1e-9 on every tick.</div>
       
@@ -2150,6 +2168,8 @@ pass_if: {"detail": "energy audit at float round-off", "op": "\u003c=", "value":
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="mi-estimator-converged" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The parent-offspring MI estimator converged on the canonical run (prefix ladder within 0.05 bit / 15 % and bootstrap SE &lt;= 0.05 bit).</div>
       
@@ -2190,6 +2210,8 @@ cites:   ["kraskov2004estimating", "miller1955note"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="information-ledger-certifies" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The ledger&#39;s own verdict on the final tick (energy residual within tolerance AND the convergence flag it read).</div>
       
@@ -2229,6 +2251,8 @@ pass_if: {"detail": "certified", "op": "\u003e=", "value": 1.0}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="heredity-attached-under-nominal-budget" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Under the nominal matched budgets the step attaches the rna_like class (latched once the precursor, energy and Eigen conditions all hold).</div>
       
@@ -2268,6 +2292,8 @@ pass_if: {"detail": "attached", "op": "\u003e=", "value": 1.0}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="canonical-heritable-bits" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The canonical rna_like lineage transmits converged parent-offspring information (&gt;= 0.5 bit; the frontier&#39;s seed mean is 1.46).</div>
       
@@ -2307,6 +2333,8 @@ pass_if: {"detail": "\u003e= 0.5 bit", "op": "\u003e=", "value": 0.5}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="function-sustained-by-heredity" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Recorded: settled mean function of the canonical lineage (the unattached control settles at 0.00).</div>
       
@@ -2346,6 +2374,8 @@ pass_if: {"detail": "function kept above the control\u0027s 0.00", "op": "\u003e
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="ancestry-predicts-phenotype" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Heredity exit gate: at least four of the six heredity classes transmit parent-offspring mutual information their unattached controls do not — per class, MI converged on every seed, &gt;= 0.1 bit, and &gt;= 0.05 bit above the class&#39;s own control (6 seeds x 100 ticks). Declared after the exploratory scans were visible and evaluated on the deterministic committed artifact.</div>
       
@@ -2386,6 +2416,8 @@ cites:   ["eigen1971selforganization", "segre2000compositional"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="information-per-cost-frontier-resolved" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The classes separate on the information-per-cost axis — bits per joule span at least one decade across classes (a frontier, not a tie).</div>
       
@@ -2425,6 +2457,8 @@ pass_if: {"detail": "\u003e= 1 decade", "op": "\u003e=", "value": 1.0}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="heredity-need-not-presume-rna" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Class substitution — among certified classes, some non-RNA class is at least as information-efficient per joule as the RNA-like template (ratio &gt;= 1).</div>
       
@@ -2465,6 +2499,8 @@ cites:   ["segre2000compositional", "vasas2010lack"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="nonrna-bits-per-offspring-fraction" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Recorded: best certified non-RNA class&#39;s bits per offspring over the RNA-like class&#39;s (the capacity half of og-06&#39;s claim; &lt; 1 means RNA carries more per offspring).</div>
       
@@ -2504,6 +2540,8 @@ pass_if: {"detail": "informative readout (any value passes)", "op": "\u003e=", "
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="attachment-is-conditional" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Attachment depends on the budget — over classes the Eigen floor admits, the attached fraction rises by &gt;= 0.5 from the lowest (1 %) to the highest (300 %) matched budget.</div>
       
@@ -2543,6 +2581,8 @@ pass_if: {"detail": "\u003e= 0.5 span", "op": "\u003e=", "value": 0.5}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="templated-takeover-fidelity" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Recorded: the lowest per-site fidelity at which rna_like is attached and carries more bits than the organic attractor classes (the transition to templated heredity).</div>
       
@@ -2583,6 +2623,8 @@ cites:   ["johnston2001rna", "rajamani2010effect"]</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="frontier-pareto-size" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Recorded: number of certified classes on the (bits up, energy down) Pareto front.</div>
       
@@ -2622,6 +2664,8 @@ pass_if: {"detail": "informative readout", "op": "\u003e=", "value": 1.0}</pre>
         
         <span class="muted" style="font-size:0.78em">requires: <code>yes</code></span>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="frontier-energy-ledger-closes" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The energy-store residual stayed within 1e-9 on every one of the 252 frontier / map / transition runs.</div>
       
@@ -2640,6 +2684,28 @@ pass_if: {"detail": "all runs within tolerance", "op": "\u003e=", "value": 1.0}<
     
   </ul>
   
+
+  
+  <div id="study-behavior-test-authoring" style="margin-top:14px">
+    <h3 class="overview-label" style="font-size:0.95em">Declare a behavior test</h3>
+    <form class="study-behavior-test-add-form" onsubmit="return _submitStudyBehaviorTestAdd(this)" style="display:flex;flex-direction:column;gap:8px;max-width:680px">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end">
+        <label style="font-size:0.78em;color:#475569;flex:1;min-width:220px">Test name<br>
+          <input name="name" required placeholder="e.g. daughters-hydrated"
+                 style="width:100%;font-size:0.82em;padding:3px 6px"></label>
+        <label style="font-size:0.78em;color:#475569">Classification<br>
+          <select name="classification" style="font-size:0.82em;padding:3px 6px">
+            <option value="primary">primary</option>
+            <option value="secondary">secondary</option>
+          </select></label>
+      </div>
+      <textarea name="description" rows="2"
+                placeholder="What behavior do you expect? (the test's intent — the measure is added later via /tests)"
+                style="font-size:0.9em;padding:6px 8px;resize:vertical"></textarea>
+      <div><button type="submit" class="action-btn" style="font-size:0.82em">+ Declare a behavior test</button></div>
+    </form>
+    <div class="study-behavior-test-add-status muted" style="font-size:0.8em;margin-top:4px"></div>
+  </div>
   </div>
   </div>
 
@@ -2957,7 +3023,7 @@ pass_if: {"detail": "all runs within tolerance", "op": "\u003e=", "value": 1.0}<
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "c587e9539a4fdb101f7d604172608ff5f69d2dcd", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/c587e9539a4fdb101f7d604172608ff5f69d2dcd", "branch": "main", "lockfile": "uv.lock@bc97807c0b6e", "generated_at": "2026-12-11 04:20 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-genesis", inputsDownloadBase: "https://github.com/vivarium-collective/viva-genesis/raw/main/workspace", provenance: {"repo_slug": "vivarium-collective/viva-genesis", "repo_url": "https://github.com/vivarium-collective/viva-genesis", "commit": "811e059344ff18b4ebc46dad69088aad41f75c6e", "commit_url": "https://github.com/vivarium-collective/viva-genesis/commit/811e059344ff18b4ebc46dad69088aad41f75c6e", "branch": "main", "lockfile": "uv.lock@e51adfd29817", "generated_at": "2026-12-13 03:46 UTC"} };</script>
 <script src="/assets/data-source.js"></script>
 <script src="/assets/backend-features.js"></script>
 <script src="/assets/rerun-link.js"></script>
