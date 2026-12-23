@@ -83,7 +83,15 @@ def test_package_thermo_matches_live_equilibrator():
     live = float(cc.standard_dg_prime(cc.parse_reaction_formula("kegg:C00022 + kegg:C00011 = kegg:C00036")).value.to("kJ/mol").magnitude)
     pyr, oaa = U.species_id(("A", "K", "M")), U.species_id(("A", "C", "K", "A"))
     r = next(r for r in u.reactions if r.reactants == {pyr: 1, "CO2": 1} and r.products == {oaa: 1})
-    assert abs(r.dg0 - live) < 1e-6
+    delta = abs(r.dg0 - live)
+    assert delta < 1e-6, (
+        f"committed dG'° {r.dg0:.6f} vs live eQuilibrator {live:.6f} kJ/mol "
+        f"(|Δ|={delta:.3g}). The committed thermo table is reproducible only against "
+        f"the equilibrator-api snapshot pinned in pyproject.toml. A drift this size "
+        f"means the installed eQuilibrator data moved off that snapshot (e.g. the pin "
+        f"was bumped) — regenerate the committed table (universe.build_package) and "
+        f"re-commit, don't loosen this tolerance."
+    )
 
 
 def test_package_provenance_and_bib():
