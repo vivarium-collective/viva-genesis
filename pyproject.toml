@@ -30,7 +30,16 @@ dependencies = [
     "viva-basic-processes",
     # Transitional direct deps (remaining `import tellurium` / `import equilibrator_api`
     # call sites migrate to the wrappers in a follow-up audit):
-    "equilibrator-api>=0.6",
+    # equilibrator-api is PINNED to the data family the committed thermo snapshot
+    # (viva_genesis/data/vg_data/reaction_universe.yaml) was built against. The
+    # package's dG'° potentials, and test_package_thermo_matches_live_equilibrator
+    # (which recomputes the pyruvate+CO2->OAA reaction live and asserts 1e-6
+    # agreement), are only reproducible against this snapshot. eq 0.8.1 pulls
+    # component-contribution~=0.8.0 + equilibrator-cache 0.8.x; eq 0.9.0 switched to
+    # equilibrator-cache~=0.10.0, whose refreshed training data shifts that estimate
+    # by ~0.16 kJ/mol and turned CI red. To adopt newer eQuilibrator data, bump this
+    # pin AND regenerate the committed table (universe.build_package), then re-commit.
+    "equilibrator-api==0.8.1",
     "tellurium>=2.2",
 ]
 
